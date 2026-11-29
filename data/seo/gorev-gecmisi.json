@@ -2057,5 +2057,21 @@
     "topic": "beyinde leke nedir",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-11-29",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "retinoid tedavisi",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-11-29",
+    "type": "yeni-yazi",
+    "slug": "cilt-yaslanmasini-onlemek-icin-ne-yapilmali",
+    "topic": "cilt yaşlanmasını önlemek için ne yapılmalı",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

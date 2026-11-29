@@ -3279,6 +3279,27 @@
       "preparedAt": "2026-11-29T10:11:05.244Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-11-29T10:11:08.399Z"
+    },
+    {
+      "day": "2026-11-29",
+      "slug": "cilt-yaslanmasini-onlemek-icin-ne-yapilmali",
+      "sourceArticleSha256": "da8b009f313eb1bd29de7579a0848b05e68ee31cd7bc4d23f3106c43086d5737",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/cilt-yaslanmasini-onlemek-icin-ne-yapilmali",
+        "htmlTitle": "Cilt Yaşlanmasını Önlemek İçin Ne Yapılmalı? Kanıt Sırası",
+        "metaDescription": "Cilt yaşlanmasını önlemek için ne yapılmalı? Güneş, sigara, şeker, bakım ve retinoidi kanıt gücüne göre sıraladık; neyin işe yaradığını ve sınırını görün.",
+        "headline": "Cilt Yaşlanmasını Önlemek İçin Ne Yapılmalı? Kanıta Göre Sıralı Rehber",
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29",
+        "wordCount": 1362,
+        "bodyTextSha256": "3cd51c2c970bd10ac84ef249e546bf0813b47b0b231cdcc332b0601055ba94be",
+        "htmlSha256": "18ec27d60ef8d7987876639af8c2852789ad2474898d52918025ce3559d5ae22"
+      },
+      "commit": "224cee3a7880878b83b438dd30da7f1a6beb3df8",
+      "parent": "2df36969e6e242b015b2cfd8db9e0f4d851d261e",
+      "preparedAt": "2026-11-29T14:09:18.164Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-11-29T14:09:21.267Z"
     }
   ],
   "ctrChanges": [

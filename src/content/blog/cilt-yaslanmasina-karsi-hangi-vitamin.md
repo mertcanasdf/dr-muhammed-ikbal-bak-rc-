@@ -83,7 +83,7 @@ Biotin gibi içerikler de bazı laboratuvar testlerini etkileyebilir. [AAD'nin 2
 
 ## Vitamin aramak güneşten korunmayı erteletmemeli
 
-Kırışıklık kaygısı için bir takviye araştırırken temel cilt bakımını gözden kaçırmayın. [AAD'nin erken yaşlanma önerileri](https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/reduce-premature-aging-skin), güneşten korunma, sigaradan uzak durma ve nazik bakım gibi adımları öne çıkarır. Antioksidan sözcüğü, güneş koruyucunun yerine geçebileceğini göstermez.
+Kırışıklık kaygısı için bir takviye araştırırken temel cilt bakımını gözden kaçırmayın. [AAD'nin erken yaşlanma önerileri](https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/reduce-premature-aging-skin), güneşten korunma, sigaradan uzak durma ve nazik bakım gibi adımları öne çıkarır. Antioksidan sözcüğü, güneş koruyucunun yerine geçebileceğini göstermez. Güneş, sigara, şeker ve bakım adımlarının hangisinin ne kadar kanıta dayandığını [cilt yaşlanmasını önleme rehberimizde](/blog/cilt-yaslanmasini-onlemek-icin-ne-yapilmali) bir arada bulabilirsiniz.
 
 Gölge ve koruyucu kıyafetlerle birlikte ürün seçiminin ayrıntıları [güneş kremi nasıl seçilir yazısında](/blog/gunes-kremi-nasil-secilir) bulunur. Daha çok serum veya vitamin kullanmak, temel korumanın tamamlandığı anlamına gelmez.
 

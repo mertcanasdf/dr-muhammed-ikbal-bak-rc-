@@ -93,7 +93,7 @@ Var olan çizgiyi silmekten daha kolayı, yenisinin gelişini ertelemektir. Kan�
 - [ ] Sebze ve meyvesi bol, şekeri ve rafine karbonhidratı az bir beslenme ([cilt ve vitaminler](/blog/cilt-yaslanmasina-karsi-hangi-vitamin) yazımızda ayrıntısı var)
 - [ ] Alkolü azaltmak ve haftanın çoğu günü hareket etmek
 
-Son iki maddenin cilt üzerindeki kanıtı ilk üçten zayıftır; yine de genel sağlık için zaten önerilen alışkanlıklardır.
+Son iki maddenin cilt üzerindeki kanıtı ilk üçten zayıftır; yine de genel sağlık için zaten önerilen alışkanlıklardır. Bu önlemlerin her birinin neye dayandığını [cilt yaşlanmasını önlemek için ne yapılmalı](/blog/cilt-yaslanmasini-onlemek-icin-ne-yapilmali) rehberinde kanıt gücüne göre sıraladık.
 
 ## Yüzde ani çizgi ya da sarkma: hangisi kırışıklık değildir?
 

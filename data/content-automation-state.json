@@ -3258,6 +3258,27 @@
       "preparedAt": "2026-11-29T07:53:35.944Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-11-29T07:53:39.361Z"
+    },
+    {
+      "day": "2026-11-29",
+      "slug": "beyinde-leke-nedir",
+      "sourceArticleSha256": "1bc0ce428331b895313d2d73fe4b553d7f63ee73374a20b3ef119ad071b1be81",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/beyinde-leke-nedir",
+        "htmlTitle": "Beyinde Leke Nedir? MR'da Beyaz Leke Zararları ve Nedenleri",
+        "metaDescription": "Beyinde leke nedir? MR raporundaki beyaz cevher odaklarının nedenleri, MS ve tümörden farkı, olası zararları ve acil belirtiler kaynaklarıyla burada.",
+        "headline": "Beyinde Leke Nedir? MR'daki Beyaz Lekeler Ne Anlama Gelir?",
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29",
+        "wordCount": 1330,
+        "bodyTextSha256": "766b4c01b67a5709daa48775b7faa730ec52a8ee44328d749de4daf3ac0f8c6b",
+        "htmlSha256": "f22fbb9e975a47e61d9ba6a35703de11ba2eb09e16c26f34711bf7a11e8ea86d"
+      },
+      "commit": "2df36969e6e242b015b2cfd8db9e0f4d851d261e",
+      "parent": "0114c80b40ee4200bb88167f4eb2d6e44bb92f04",
+      "preparedAt": "2026-11-29T10:11:05.244Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-11-29T10:11:08.399Z"
     }
   ],
   "ctrChanges": [

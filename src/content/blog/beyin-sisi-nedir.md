@@ -138,7 +138,7 @@ Neden uykusuzluk, yoğun bir dönem ya da geçirilmiş bir enfeksiyonsa çoğu z
 
 ### Beyin sisi için hangi tahliller yapılır?
 
-Beyin sisine özgü bir test yoktur. Hangi tahlillerin isteneceği belirtilere ve öyküye göre değişir; tam kan sayımı, tiroid ve B12 sık bakılanlardır. Her şeye birden bakmak çoğu zaman yol göstermez.
+Beyin sisine özgü bir test yoktur. Hangi tahlillerin isteneceği belirtilere ve öyküye göre değişir; tam kan sayımı, tiroid ve B12 sık bakılanlardır. Her şeye birden bakmak çoğu zaman yol göstermez. Daha önce çekilmiş bir MR raporunda "beyaz leke" ya da "hiperintens odak" yazıyorsa, bu bulgunun ne anlama gelebileceği [beyinde leke yazısında](/blog/beyinde-leke-nedir) anlatılıyor.
 
 ### Kahve beyin sisine iyi gelir mi?
 

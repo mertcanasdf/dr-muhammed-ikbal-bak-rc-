@@ -89,7 +89,7 @@ Enfeksiyon düşünülürse idrar tahlili de eklenir. [B12 eksikliği](/blog/b12
 
 ## Beyin MR'ı ve diğer görüntülemeler ne zaman gerekir?
 
-NHS'ye göre beyin görüntülemesi genellikle daha basit testler başka nedenleri dışladıktan sonra yapılır ve herkese gerekmez. MR, demans tanısını ve türünü desteklemeye, damarsal demanstaki damar hasarını görmeye ve belirli bölgelerdeki küçülmeyi göstermeye yardım eder. Örneğin Alzheimer'ın erken döneminde genellikle şakak lobları, frontotemporal demansta ise ön ve şakak lobları etkilenir. BT ise daha çok felç ya da tümör gibi nedenleri ayırmakta kullanılır.
+NHS'ye göre beyin görüntülemesi genellikle daha basit testler başka nedenleri dışladıktan sonra yapılır ve herkese gerekmez. MR, demans tanısını ve türünü desteklemeye, damarsal demanstaki damar hasarını görmeye ve belirli bölgelerdeki küçülmeyi göstermeye yardım eder. Örneğin Alzheimer'ın erken döneminde genellikle şakak lobları, frontotemporal demansta ise ön ve şakak lobları etkilenir. BT ise daha çok felç ya da tümör gibi nedenleri ayırmakta kullanılır. MR raporunda sık geçen "beyaz cevher odakları" ifadesinin ne anlattığını [beyinde leke yazısında](/blog/beyinde-leke-nedir) açıkladık.
 
 Önemli bir ayrıntı: NHS, MR'da belirgin bir değişiklik görülmemesinin demansı dışlamadığını belirtir. PET ve SPECT gibi beynin işleyişine bakan çekimler, MR ya da BT sonucu belirsiz kaldığında gündeme gelir; çoğu kişiye gerekmez.
 

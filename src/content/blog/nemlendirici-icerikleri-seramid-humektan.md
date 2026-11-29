@@ -2,7 +2,7 @@
 title: "Nemlendirici İçerikleri: Seramid, Humektan ve Oklüzif Ne Yapar?"
 seoTitle: "Humektan Ne Demek? Seramid ve Nemlendirici İçerikleri"
 date: 2026-10-07
-updated: 2026-10-30
+updated: 2026-11-29
 description: "Humektan ne demek? Gliserin ve üre gibi su tutan içeriklerin, seramidin, emolyan ve oklüzifin ciltte ne yaptığını tabloyla ve örnek içeriklerle öğrenin."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/nemlendirici-icerikleri-seramid-humektan.webp"
@@ -29,6 +29,21 @@ relatedArticles:
 Nemlendirici alırken ambalajda büyük harflerle yazılan tek bir bileşen kolayca kararın merkezine yerleşebilir. Oysa “seramidli” ve “hyalüronik asitli” ifadeleri, iki ürünün aynı dokuda olduğunu veya ciltte aynı hissi bırakacağını göstermez. **Nemlendirici içeriklerini okumak**, farklı görevleri tanıyıp ürünün bütünü hakkında daha iyi sorular sormaktır. En uzun içerik listesi ya da en yüksek fiyat, kişiye en uygun ürünü tek başına belirlemez. Hyalüronik asidin ne yapıp ne yapmadığı için [hyaluronik asit faydaları yazımıza](/blog/hyaluronik-asit-faydalari) bakabilirsiniz.
 
 Bu rehberin amacı bir marka sıralaması yapmak değil, raftaki seçenekleri anlaşılır hale getirmektir. Başlangıç sorusu şu olabilir: Ürünü hangi bölge için, hangi rahatsızlık hissine karşı ve günün hangi koşullarında kullanacağım? Eller, yüz ve vücut için beklentiler aynı olmak zorunda değildir. Bilinen bir cilt hastalığı veya devam eden tedavi varsa seçim, o planla birlikte değerlendirilmelidir.
+
+## Humektan ne demek?
+
+**Humektan** (hümektan, İngilizce *humectant*), suyu kendine çekip tutan nem tutucu maddedir. Kremde, cildin en üst tabakasına hem havadaki nemi hem de derinin alt katmanlarından gelen suyu çeker; böylece üst tabaka daha dolgun ve yumuşak hissedilir. Dermatit tedavisinde nemlendiricileri inceleyen bir [derleme](https://pmc.ncbi.nlm.nih.gov/articles/PMC5849435/), humektanları bu su çekme özelliğiyle tanımlar.
+
+İçerik listesinde (INCI) en sık rastlanan humektanlar şunlardır:
+
+- **Gliserin** (Glycerin): nemlendiricilerde en yaygın humektan.
+- **Hyalüronik asit** ve sodyum hyalüronat.
+- **Üre** (Urea): düşük oranlarda nem tutar, yüksek oranlarda kalınlaşmış deriyi yumuşatır.
+- **Pantenol** (B5 provitamini).
+- **Sorbitol**, **propilen glikol** ve **bütilen glikol**.
+- **Laktik asit** ve **glikolik asit** gibi alfa hidroksi asitler.
+
+Humektanın bir zayıf yanı var: hava kuruyken suyu çevreden değil, cildin derin katmanlarından yukarı çeker ve bu su yüzeyden buharlaşıp gidebilir. Bu yüzden iyi bir nemlendiricide humektan genellikle bir oklüzif ya da emolyanla birlikte bulunur; biri suyu çeker, diğeri kaçmasını engeller. Kış aylarında yalnız hyalüronik asitli bir serum kullanıp üzerine krem sürmeyince cildin daha gergin hissedilmesinin bir nedeni budur.
 
 ## Humektan, emolyan ve oklüzif arasındaki fark
 
@@ -109,3 +124,4 @@ Cilt bakımı konularının genel haritasına [Skin Longevity içerik alanından
 - [DermNet — Emollients and moisturisers](https://dermnetnz.org/topics/emollients-and-moisturisers)
 - [American Academy of Dermatology — How to pick the right moisturizer](https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer)
 - [NHS — Emollients](https://www.nhs.uk/tests-and-treatments/emollients/)
+- [Purnamawati S ve ark. The Role of Moisturizers in Addressing Various Kinds of Dermatitis: A Review. Clinical Medicine & Research, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5849435/)

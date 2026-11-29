@@ -1,9 +1,9 @@
 ---
 title: "Zerdeçal Nasıl Kullanılır? Ne İşe Yarar, Ne Zaman Kullanılır?"
-seoTitle: "Zerdeçal Nasıl Kullanılır? Ne İşe Yarar, Ne Zaman?"
+seoTitle: "Zerdeçalın Faydaları ve Zararları: Nasıl Kullanılır?"
 date: 2026-10-30
-updated: 2026-10-30
-description: "Zerdeçal nasıl kullanılır, ne işe yarar, nerede yetişir? Yemekte ve çayda kullanım, karabiberle emilim, kanıtın sınırı ve takviyede karaciğer uyarısı."
+updated: 2026-11-29
+description: "Zerdeçalın faydaları ve zararları neler? Kanıtın gerçekte ne gösterdiği, yemekte ve çayda kullanımı, karabiberle emilim ve takviyede karaciğer uyarısı."
 category: "Beslenme"
 image: "/assets/images/generated/articles/zerdecal-nasil-kullanilir.webp"
 readTime: "7 dk"
@@ -54,7 +54,7 @@ Yemekte kullanmanın tek bir doğru yolu yoktur; aşağıdakiler mutfakta alış
 
 Neden yağ ve karabiber? [Hewlings ve Kalman'ın derlemesi](https://pmc.ncbi.nlm.nih.gov/articles/PMC5664031/), kurkuminin tek başına zayıf emildiğini, hızla metabolize edilip atıldığını ve karabiberin ana bileşeni piperinin biyoyararlanımı yüzde 2000 artırdığını aktarır. Bu rakam piperinli kurkumin için ölçülmüş bir değerdir; mutfakta bir tutam karabiberin aynı etkiyi gösterdiği anlamına gelmez, ve emilimin artması tek başına bir yarar demek değildir.
 
-## Zerdeçal ne işe yarar?
+## Zerdeçalın faydaları nelerdir? Ne işe yarar?
 
 Aramalarda en çok tekrarlanan soru bu, ve yanıt dürüstçe şöyledir: mutfakta renk ve tat verir; sağlık etkisi ise tartışmalıdır.
 
@@ -68,7 +68,7 @@ Kısacası zerdeçalı baharat olarak sevmek makul; "şunu önler, şunu geçiri
 
 Zerdeçal için tıbbi bir "saat" ya da "mevsim" yoktur. Yemeğin içinde olduğunda öğünle birlikte tüketilir; yağlı bir öğünle birlikte alınması emilim açısından mantıklıdır. Gece çayı ya da sabah aç karnına içilen karışımlara dair uyku, bağışıklık ya da zayıflama iddialarını destekleyen bir kaynak bulamadım. Tolerans kişiden kişiye değişir: bazı insanlarda mide yanması ya da hazımsızlık yapabilir, öyleyse miktarı azaltmak ya da vazgeçmek gerekir.
 
-## Zerdeçal güvenli mi?
+## Zerdeçalın zararları nelerdir? Güvenli mi?
 
 **Baharat olarak:** Yemekte kullanılan miktarın bilinen bir sorunu yoktur. NCCIH, emilimi artırılmamış ağızdan formların önerilen miktarlarda 2-3 aya kadar muhtemelen güvenli olduğunu söyler. Yan etkiler bulantı, kusma, reflü, mide rahatsızlığı, ishal ya da kabızlıktır.
 
@@ -77,6 +77,7 @@ Zerdeçal için tıbbi bir "saat" ya da "mevsim" yoktur. Yemeğin içinde olduğ
 - NCCIH, yüksek biyoyararlanımlı kurkumin ürünlerinin karaciğere zarar verebileceğini, bazı kullanıcılarda karaciğer hasarı bildirildiğini yazar. Uyarı işaretleri yorgunluk, bulantı, iştahsızlık, koyu idrar ve sarılıktır; bunlar görülürse ürün bırakılır.
 - Almanya Federal Risk Değerlendirme Enstitüsü (BfR), [2021 tarihli görüşünde](https://www.bfr.bund.de/cm/349/curcumin-in-food-supplements-acceptable-daily-intake-may-be-exceeded.pdf) kurkuminin tüm kaynaklardan (baharat, gıda katkısı E100, takviye) toplam alımının uzun vadede günde vücut ağırlığının kilogramı başına 3 mg'ı geçmemesi gerektiğini belirtir. Bu sınırı Avrupa Gıda Güvenliği Otoritesi (EFSA) belirlemiştir. 70 kg'lık biri için 210 mg eder; birçok kurkumin takviyesi bu eşiğin üstüne çıkabilir. BfR ayrıca, piperin eklenmiş ürünlerde karaciğere zararlı etkilerin gözlendiğini, ancak bu ürünlerin başka bileşenler de içerdiğini ve piperinin payının henüz yeterince açıklanamadığını söyler.
 - Hamilelikte takviyeler güvenli olmayabilir; emzirmede gıdadaki miktarın üstü için bilgi azdır (NCCIH).
+- Düzenli ilaç kullananlar için NCCIH'in genel uyarısı geçerli: bazı bitkisel ürünler ilaçlarla zararlı biçimde etkileşebilir. Takviye formuna geçmeden önce kullanılan ilaçlar hekim ya da eczacıyla birlikte gözden geçirilmelidir.
 
 İlaç kullanıyorsanız ya da karaciğer, safra veya mide hastalığınız varsa, bitkisel ürünlerin ilaçlarla etkileşebileceği için takviyeyi bir sağlık profesyoneliyle gözden geçirmek gerekir. Takviyeler piyasaya çıkmadan önce onaylanmaz; içerik ve dozlar ürüne göre farklıdır, etiketi okumak için [besin etiketi yazısı](/blog/besin-etiketi-nasil-okunur) işe yarar.
 

@@ -2,6 +2,7 @@
 title: "Akdeniz Diyeti Nedir? Besinler ve Günlük Sofra Rehberi"
 seoTitle: "Akdeniz Diyeti Nedir? Besinler ve Günlük Sofra Rehberi"
 date: 2026-10-24
+updated: 2026-11-29
 description: "Akdeniz diyeti nedir, nasıl yapılır? Besin gruplarını, Türk mutfağından öğün fikirlerini ve kalp sağlığı araştırmalarının sınırlarını birlikte öğrenin."
 category: "Beslenme"
 image: "/assets/images/generated/articles/akdeniz-diyeti-nedir.webp"
@@ -94,7 +95,15 @@ Sabit bitiş tarihi olan bir kür değildir. Beslenme örüntüsünü anlatır; 
 
 ### Akdeniz diyeti kilo verdirir mi?
 
-İsmi tek başına kilo kaybını garanti etmez. Porsiyonlar, toplam enerji, kişinin sağlık durumu ve diğer koşullar sonucu etkiler. Bu yazı belirli sürede verilecek kilo veya kalori hedefi sunmaz; kalp-damar araştırmasındaki yarar da aynı miktarda zayıflama anlamına gelmez.
+İsmi tek başına kilo kaybını garanti etmez. Porsiyonlar, toplam enerji, kişinin sağlık durumu ve diğer koşullar sonucu etkiler. Bu yazı belirli sürede verilecek kilo veya kalori hedefi sunmaz; kalp-damar araştırmasındaki yarar da aynı miktarda zayıflama anlamına gelmez. "Akdeniz diyeti ile 1 haftada kaç kilo verilir?" sorusunun da tek bir yanıtı yoktur: ilk günlerdeki hızlı düşüşün bir kısmı su kaybıdır ve bu, kalıcı yağ kaybının hızını göstermez.
+
+### Akdeniz diyetinde yumurta var mı?
+
+Evet. [Amerikan Kalp Derneği](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/mediterranean-diet), yumurtayı süt ürünleri, balık ve kümes hayvanlarıyla birlikte bu örüntüde "düşük ile orta miktarda" yer alan besinler arasında sayar. Menemen, sebzeli omlet ya da haşlanmış yumurtanın yanına domates, salatalık, zeytin ve tam tahıllı ekmek koymak Akdeniz tipi bir kahvaltıdır. Kolesterolü yüksek olanlarda ya da özel bir beslenme planı izleyenlerde miktar kişiye göre değişebilir.
+
+### Akdeniz diyetinde hangi yiyecekler yenmez?
+
+Kesin bir yasak listesi yoktur; bazı besinler azaltılır. Amerikan Kalp Derneği'nin özetine göre sınırlanan başlıca gruplar şunlardır: eklenmiş şeker ve şekerli içecekler, sucuk-salam gibi işlenmiş ya da yağlı etler, çok işlenmiş paketli ürünler, beyaz un ağırlıklı rafine karbonhidratlar, fazla tuz ve doymuş yağ. Kırmızı et çıkarılmaz ama balık ve tavuktan daha seyrek yer alır; tatlının yerini çoğunlukla meyve alır.
 
 ### Şarap içmek gerekir mi?
 

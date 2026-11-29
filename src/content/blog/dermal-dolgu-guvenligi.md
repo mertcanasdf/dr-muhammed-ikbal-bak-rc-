@@ -84,7 +84,7 @@ Kısa bir kayıt, görüşmede anlatmayı kolaylaştırabilir: işlemin tarihi, 
 
 “İğnesiz” olması risksiz olduğu anlamına gelmez. [AAD'nin basınçlı dolgu cihazlarına ilişkin uyarısı](https://www.aad.org/public/cosmetic/safety/needle-free-filler-risks), bu cihazlarla ciddi cilt, dudak ve göz yaralanmaları bildirilmiş olduğunu anlatır. Evde kullanılmak üzere satılan cihazlar ve sosyal medyada popüler olması, tıbbi güvenlik kanıtı değildir. Kullanılacak yöntemin ne olduğu anlaşılmıyorsa açıklık sağlanmadan karar vermeyin.
 
-Dolgunun çıkarılması veya azaltılması da otomatik, risksiz bir geri alma işlemi değildir. FDA, bazı materyallerin çıkarılmasının zor veya mümkün olmayabileceğini ve ek girişimlerin kendi riskleri bulunduğunu belirtir. “Beğenmezsen hemen tamamen sileriz” vaadi ürünün özelliklerini ve komplikasyon ihtimalini açıklamaz. Bu yazı herhangi bir eritme ilacı, enjeksiyon tekniği veya evde müdahale önermez.
+Dolgunun çıkarılması veya azaltılması da otomatik, risksiz bir geri alma işlemi değildir. FDA, bazı materyallerin çıkarılmasının zor veya mümkün olmayabileceğini ve ek girişimlerin kendi riskleri bulunduğunu belirtir. “Beğenmezsen hemen tamamen sileriz” vaadi ürünün özelliklerini ve komplikasyon ihtimalini açıklamaz. Bu yazı herhangi bir eritme ilacı, enjeksiyon tekniği veya evde müdahale önermez. Göz altı gibi hassas bir bölgede hyaluronik asit dolgunun eritilmesinin sınırları [göz altı dolgusu ne zaman oturur](/blog/goz-alti-dolgusu-ne-zaman-oturur) yazısında ele alınıyor.
 
 ## Karar vermeden önce kısa kontrol
 

@@ -2001,5 +2001,37 @@
     "topic": "göz sağlığımız için hangi besinleri tüketmeliyiz",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-11-29",
+    "type": "sorgu-optimizasyonu",
+    "slug": "nemlendirici-icerikleri-seramid-humektan",
+    "by": "claude"
+  },
+  {
+    "day": "2026-11-29",
+    "type": "sorgu-optimizasyonu",
+    "slug": "folik-asit-eksikligi-belirtileri",
+    "by": "claude"
+  },
+  {
+    "day": "2026-11-29",
+    "type": "sorgu-optimizasyonu",
+    "slug": "akdeniz-diyeti-nedir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-11-29",
+    "type": "sorgu-optimizasyonu",
+    "slug": "zerdecal-nasil-kullanilir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-11-29",
+    "type": "yeni-yazi",
+    "slug": "goz-alti-dolgusu-ne-zaman-oturur",
+    "topic": "göz altı dolgusu ne zaman oturur",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

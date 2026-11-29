@@ -3237,6 +3237,27 @@
       "preparedAt": "2026-11-26T10:09:38.841Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-11-26T10:09:42.188Z"
+    },
+    {
+      "day": "2026-11-29",
+      "slug": "goz-alti-dolgusu-ne-zaman-oturur",
+      "sourceArticleSha256": "85e37a8d9a96cc7c222624b084ff7e92ea0608b7569b0d88c57591ad5bcd1d77",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/goz-alti-dolgusu-ne-zaman-oturur",
+        "htmlTitle": "Göz Altı Dolgusu Ne Zaman Oturur? Kalıcılık, Zararları",
+        "metaDescription": "Göz altı ışık dolgusu kaç günde oturur, ne kadar kalıcı, nasıl eritilir? Şişliğin seyrini, olası zararları ve acil belirtileri kaynaklarıyla öğrenin.",
+        "headline": "Göz Altı Dolgusu Ne Zaman Oturur? Şişlik, Kalıcılık ve Zararları",
+        "datePublished": "2026-11-29",
+        "dateModified": "2026-11-29",
+        "wordCount": 1508,
+        "bodyTextSha256": "8a4b3e1c5fbb1dd54ca72ebd6f6b0986b860080f5f3a16b8bced551170f8f75c",
+        "htmlSha256": "80c2b59f0096e3125ac03ceeb792f54324cbfa801fe9941c71a4a8ff3618ccf6"
+      },
+      "commit": "0114c80b40ee4200bb88167f4eb2d6e44bb92f04",
+      "parent": "a6237cf9d8874f2102427332c8213371462f3fd8",
+      "preparedAt": "2026-11-29T07:53:35.944Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-11-29T07:53:39.361Z"
     }
   ],
   "ctrChanges": [

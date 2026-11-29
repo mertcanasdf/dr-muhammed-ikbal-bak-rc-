@@ -80,7 +80,7 @@ Dermatoloji literatüründe göz altı koyulaşması dört ana türe ayrılır (
 | Yapısal | Gölge; ışığa göre değişir | Yaşla oluşan göz altı çukuru, yağ yastıkçıkları, deri gevşemesi |
 | Karışık | Birden fazla özellik | Çoğu yetişkinde görülen tablo |
 
-Evde yapılabilecek basit bir gözlem var: alt göz kapağının derisini parmakla hafifçe yana gerin. Renk açılıyor ya da kayboluyorsa daha çok gölge ve damar etkisi söz konusudur; renk aynı kalıyorsa gerçek pigment artışı olasıdır. Tavan ışığının altında koyulaşıp yüz ışığa döndüğünde azalan morluk ise çoğunlukla yapısal bir gölgedir. Göz altı çukurunun tedavi seçeneklerini ve sınırlarını [dermal dolgu yazımızda](/blog/dermal-dolgu) ele aldık; dolgu pigment kaynaklı koyu halkayı gidermez.
+Evde yapılabilecek basit bir gözlem var: alt göz kapağının derisini parmakla hafifçe yana gerin. Renk açılıyor ya da kayboluyorsa daha çok gölge ve damar etkisi söz konusudur; renk aynı kalıyorsa gerçek pigment artışı olasıdır. Tavan ışığının altında koyulaşıp yüz ışığa döndüğünde azalan morluk ise çoğunlukla yapısal bir gölgedir. Göz altı çukurunun tedavi seçeneklerini ve sınırlarını [dermal dolgu yazımızda](/blog/dermal-dolgu) ele aldık; dolgu pigment kaynaklı koyu halkayı gidermez. Çukura yapılan dolgunun kaç günde oturduğunu ve olası zararlarını [göz altı dolgusu ne zaman oturur](/blog/goz-alti-dolgusu-ne-zaman-oturur) yazısında ayrıca anlattık.
 
 ## Eksiklik dışında göz altı morluğunu ne artırır?
 

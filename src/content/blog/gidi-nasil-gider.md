@@ -92,7 +92,7 @@ Aşağıdaki tablo kişisel bir seçim rehberi olarak okunmamalı; yalnızca yay
 | Radyofrekans ve odaklı ultrason | [Derlemedeki](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286136/) 20–24 kişilik küçük çalışmalarda iyileşme bildirilmiştir | Radyofrekans çalışmasında hafiften fazla iyileşme oranı 2. ayda %82,3 iken 7. ayda %52,9'a düşmüştür |
 | Liposuction ve boyun germe | [Derleme](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286136/) etkili olduğunu belirtir, ancak liposuction'ı doğrudan inceleyen yalnız 2 çalışma var | Girişimsel işlemdir; Cleveland Clinic'e göre ağrı ve morluk yaklaşık iki haftada azalır, kesiler aylarca iyileşebilir |
 
-Üç sınır önemlidir. Enjeksiyon çalışmaları fazla deri gevşekliği olmayan yetişkinlerle yapılmıştır, yani sarkma ağırlıklı gıdı için aynı sonuç varsayılamaz. Enjeksiyonlar yalnız üst yağ katmanını hedefler. Kanama bozukluğu olanlar ya da kan sulandırıcı kullananlar için derleme ayrıca dikkat ister. Cihazlı işlemlerin arka planı için [radyofrekans işlemleri yazımız](/blog/altin-igne) bağlam sağlar.
+Üç sınır önemlidir. Enjeksiyon çalışmaları fazla deri gevşekliği olmayan yetişkinlerle yapılmıştır, yani sarkma ağırlıklı gıdı için aynı sonuç varsayılamaz; deri gevşekliğinde konuşulan [ip askının nasıl yapıldığını ve sınırlarını](/blog/ip-aski-nasil-yapilir) ayrıca anlattık. Enjeksiyonlar yalnız üst yağ katmanını hedefler. Kanama bozukluğu olanlar ya da kan sulandırıcı kullananlar için derleme ayrıca dikkat ister. Cihazlı işlemlerin arka planı için [radyofrekans işlemleri yazımız](/blog/altin-igne) bağlam sağlar.
 
 ## Çene altında şişlik ne zaman tehlikeli?
 

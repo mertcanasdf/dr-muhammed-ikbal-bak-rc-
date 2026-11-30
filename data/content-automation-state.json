@@ -3300,6 +3300,27 @@
       "preparedAt": "2026-11-29T14:09:18.164Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-11-29T14:09:21.267Z"
+    },
+    {
+      "day": "2026-11-30",
+      "slug": "ip-aski-nasil-yapilir",
+      "sourceArticleSha256": "20ba634f53fe20a81ff050ad9ae2e1ff279b3adb5cb019e707bb23eceeca9b50",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/ip-aski-nasil-yapilir",
+        "htmlTitle": "İp Askı Nasıl Yapılır? Adımlar, Etkisi ve Riskleri",
+        "metaDescription": "İp askı nedir, nasıl yapılır? Lokal anesteziden iyileşmeye uygulama adımlarını, etkinin ne kadar sürdüğünü ve araştırmalardaki yan etki oranlarını öğrenin.",
+        "headline": "İp Askı Nasıl Yapılır? Uygulama Adımları, Etkisi ve Riskleri",
+        "datePublished": "2026-11-30",
+        "dateModified": "2026-11-30",
+        "wordCount": 1365,
+        "bodyTextSha256": "38afe62939f3244f191bd0422f30711d0dbf4f99c0a2ff1878f99f9d49edab84",
+        "htmlSha256": "19b4df5c77f9357f2b6d2c90b6219ccb6ff343ed2dea2f9895a69166c4778439"
+      },
+      "commit": "9c916adcc8376dac3873ac4d532e8b397991cd38",
+      "parent": "dff88ed796cc5cab7a0b7bcbfecda0d20de970e8",
+      "preparedAt": "2026-11-30T06:44:20.620Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-11-30T06:44:24.510Z"
     }
   ],
   "ctrChanges": [

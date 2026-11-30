@@ -86,7 +86,7 @@ Retinoid, A vitaminiyle ilişkili farklı ürünleri kapsayan bir aile adıdır.
 
 Gebelikte retinoidler kullanılmamalıdır. Belirgin kızarıklık, hassasiyet veya mevcut bir cilt hastalığı varsa ürün seçimini dermatolojik değerlendirmeyle ele alın. Burada kişisel başlama sıklığı veya uygulama miktarı önerilmiyor.
 
-Bir işlem düşünülüyorsa önce hangi sorunun hedeflendiği netleştirilmelidir. “Kollajeni artırır” ifadesi tek başına seçim ölçütü değildir. Görüşmede beklenen sonucun neyle değerlendirileceğini, alternatifleri, olası riskleri ve takip koşullarını sorun. Bir yöntemin araştırmada belirli bir ölçümü değiştirmesi, sizin için uygunluğunu otomatik olarak göstermez.
+Bir işlem düşünülüyorsa önce hangi sorunun hedeflendiği netleştirilmelidir. “Kollajeni artırır” ifadesi tek başına seçim ölçütü değildir. Görüşmede beklenen sonucun neyle değerlendirileceğini, alternatifleri, olası riskleri ve takip koşullarını sorun. Bir yöntemin araştırmada belirli bir ölçümü değiştirmesi, sizin için uygunluğunu otomatik olarak göstermez. Örneğin kollajen yapımını uyardığı söylenen [ip askı uygulamasında](/blog/ip-aski-nasil-yapilir) etkinin süresine dair veri hâlâ sınırlıdır.
 
 ## Görüşmeye hazırlanmak için kısa kontrol listesi
 

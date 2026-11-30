@@ -2073,5 +2073,37 @@
     "topic": "cilt yaşlanmasını önlemek için ne yapılmalı",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-11-30",
+    "type": "sorgu-optimizasyonu",
+    "slug": "yesil-cay-nasil-yapilir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-11-30",
+    "type": "ctr-iyilestirme",
+    "slug": "ogle-uykusu-nasil-birakilir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-11-30",
+    "type": "ctr-iyilestirme",
+    "slug": "zeytinyagi-ne-zaman-cikar",
+    "by": "claude"
+  },
+  {
+    "day": "2026-11-30",
+    "type": "ctr-iyilestirme",
+    "slug": "goz-alti-morlugu-ne-eksikligi",
+    "by": "claude"
+  },
+  {
+    "day": "2026-11-30",
+    "type": "yeni-yazi",
+    "slug": "ip-aski-nasil-yapilir",
+    "topic": "ip askı nasıl yapılır",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

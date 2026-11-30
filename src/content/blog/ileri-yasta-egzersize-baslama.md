@@ -76,7 +76,7 @@ Genel ileri yaş aktivite çerçevesi farklı amaçları birlikte ele alır:
 | Kas güçlendirme | Uygun hareketi ve tekniği öğrenmek için kimin desteğine ihtiyacım var? | [Direnç antrenmanı](/blog/direnc-antrenmani-yaslanma) |
 | Denge | Güvensizlik veya düşme öyküm varsa nasıl değerlendirme alabilirim? | [Denge egzersizleri](/blog/denge-egzersizleri-yaslanma) |
 
-[CDC'nin 65 yaş ve üzeri önerileri](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html), haftada en az 150 dakika orta şiddetli aerobik aktiviteye veya uygun eşdeğerine, en az iki gün kas güçlendirmeye ve dengeyi geliştiren aktivitelere yer verir. Bunlar genel hedeflerdir; herkesin ilk hafta için başlangıç dozu değildir. Kapasite ve sağlık durumu nedeniyle hedefe ulaşamayanlar, yapabildikleri düzeyde hareketten yararlanabilir.
+[CDC'nin 65 yaş ve üzeri önerileri](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html), haftada en az 150 dakika orta şiddetli aerobik aktiviteye veya uygun eşdeğerine, en az iki gün kas güçlendirmeye ve dengeyi geliştiren aktivitelere yer verir. Bunlar genel hedeflerdir; herkesin ilk hafta için başlangıç dozu değildir. Kapasite ve sağlık durumu nedeniyle hedefe ulaşamayanlar, yapabildikleri düzeyde hareketten yararlanabilir. Yoga düşünen biri için not: yoga kaynaklı sakatlanmalar 65 yaş üzerinde daha sık bildirildiğinden, [evde yoga rehberimizde](/blog/yoga-nasil-yapilir-evde) sandalye destekli başlangıcı ve kaçınılacak pozları ayrıca anlattık.
 
 ## İlk denemeden sonra nasıl karar verilir?
 

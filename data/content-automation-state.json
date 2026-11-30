@@ -3321,6 +3321,27 @@
       "preparedAt": "2026-11-30T06:44:20.620Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-11-30T06:44:24.510Z"
+    },
+    {
+      "day": "2026-11-30",
+      "slug": "yoga-nasil-yapilir-evde",
+      "sourceArticleSha256": "3dc7e058a1fa054e17720dc5e82c916553eb48a1f9c0daa6aa5cd310172e4d05",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/yoga-nasil-yapilir-evde",
+        "htmlTitle": "Yoga Nasıl Yapılır Evde? Yeni Başlayanlara 20 Dakika",
+        "metaDescription": "Evde yoga nasıl yapılır? Mat ve alan hazırlığı, 8 adımlık kısa bir başlangıç akışı, yeni başlayanların sık hataları ve hangi ağrıda durulacağı.",
+        "headline": "Yoga Nasıl Yapılır Evde? Yeni Başlayanlar İçin 20 Dakikalık Düzen",
+        "datePublished": "2026-11-30",
+        "dateModified": "2026-11-30",
+        "wordCount": 1443,
+        "bodyTextSha256": "e99c5ef8ec574a1f89ecef6228bb490db1ba7928edc2cfb0077e110f58edae7d",
+        "htmlSha256": "c6dc80f9904729c93eecd01d700a692a55c05ae30478f634872c121fa137ca0a"
+      },
+      "commit": "a6a9478619d811651752ee82a2a95ac0ff80748c",
+      "parent": "9c916adcc8376dac3873ac4d532e8b397991cd38",
+      "preparedAt": "2026-11-30T10:41:32.662Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-11-30T10:41:35.813Z"
     }
   ],
   "ctrChanges": [

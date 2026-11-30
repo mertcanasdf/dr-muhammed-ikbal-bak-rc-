@@ -2,7 +2,7 @@
 title: "Yeşil Çay Nasıl Yapılır? Demleme, Faydaları ve Zararları"
 seoTitle: "Yeşil Çay Nasıl Yapılır? Demlenir mi, Kaynatılır mı?"
 date: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-30
 description: "Yeşil çay kaynatılmaz; kaynamış su 80-85 °C'ye inince 2-3 dakika demlenir. Adım adım yapılışı, içine limon konur mu, faydaları ve zararları kaynaklarıyla."
 category: "Beslenme"
 image: "/assets/images/generated/articles/yesil-cay-nasil-yapilir.webp"
@@ -59,6 +59,10 @@ Birkaç pratik not:
 - **Soğuk yeşil çay** için aynı demlemeyi yapıp soğutabilir ya da yaprağı soğuk suda buzdolabında birkaç saat bekletebilirsiniz.
 - **Limon ve şeker** isteğe bağlıdır. Şekerli ya da şuruplu hazır soğuk çaylar çoğu zaman çaydan çok şeker içeceğidir; etiketteki şeker miktarına bakın.
 
+### Yeşil çay demlenir mi, kaynatılır mı?
+
+Demlenir, kaynatılmaz. Yaprak ya da poşet, ocakta kaynayan suya atılmaz; su ayrı kaynatılır, birkaç dakika soluklandırılır ve yaprağın üzerine dökülür. Siyah çaydaki gibi demliği çaydanlığın üstünde uzun süre bekletmek de yaprağı fiilen pişirir ve acılaştırır. Kısacası yeşil çayda "kaynatma" yalnızca suya yapılır, çaya yapılmaz.
+
 ## Yeşil çay ne işe yarar, faydaları nelerdir?
 
 Yeşil çay katekin adı verilen polifenoller ve kafein içerir. Polifenollerin besinlerdeki genel yeri için [polifenoller ve sağlık yazısına](/blog/polifenoller-ve-saglik) bakabilirsiniz. Gelelim yeşil çaya dair en sık sorulan iddialara ve kanıtın ne kadarına güvenebileceğimize:
@@ -93,6 +97,16 @@ Yeşil çay katekin adı verilen polifenoller ve kafein içerir. Polifenollerin 
 | EFSA'nın sonucu | Düşük riskli; çok içenlerde bile karaciğer hasarı işareti görülmemiş | Günde 800 mg ve üzeri EGCG'de karaciğer enzimlerinde artış; güvenli bir doz belirlenememiş |
 
 Bu fark yüzünden "içecek zararsız" cümlesini "özüt de zararsızdır" diye okumamak gerekir. Ürün etiketinde EGCG miktarı yoksa, ne aldığınızı bilmiyorsunuzdur. Aynı ayrım zerdeçal gibi başka bitkiler için de geçerlidir; baharat ile takviye farkını [zerdeçal nasıl kullanılır](/blog/zerdecal-nasil-kullanilir) yazısında bulabilirsiniz.
+
+## Yeşil çay kürü nasıl yapılır, gerçekten zayıflatır mı?
+
+İnternette "yeşil çay kürü" diye paylaşılan tarif çoğunlukla aynıdır: yarım litre suya iki tatlı kaşığı yeşil çay demlenir, soğuyunca yarım limon ve bir şişe sade maden suyu eklenir, 10-15 gün boyunca öğün aralarında içilir. Tarifin kendisi zararsız bir içecektir; sorun, ona yüklenen "15 günde 5 kilo" türü vaatlerdedir.
+
+- **Kilo:** Yukarıda andığımız [Cochrane derlemesi](https://www.cochrane.org/CD008650/METAB_green-tea-weight-loss-and-weight-maintenance-overweight-or-obese-adults), yeşil çay hazırlıklarının kilo kaybını ve verilen kilonun korunmasını anlamlı ölçüde etkilemediğini buldu. Kür sırasında kilo veriliyorsa bunun nedeni genellikle aynı dönemde yapılan diyet değişikliğidir.
+- **"Ödem atar":** Yeşil çay kürünün ödemi azalttığını gösteren güvenilir bir çalışma bulamadık. Bacakta ya da yüzde süren şişlik, içecekle değil nedeniyle ele alınması gereken bir belirtidir.
+- **Güvenli sınır:** Kür adı altında demlenmiş çay içiliyorsa ölçü yine kafein toplamıdır; NHS'in belirttiği fincan başına yaklaşık 75 mg değerini göz önünde tutun. "Kür" adıyla satılan özüt kapsülleri ve "detoks" tabletleri ise demlenmiş çayla aynı şey değildir; EFSA'nın uyardığı karaciğer riski bu ürünlerle ilgilidir.
+
+Yeşil çayı kür yerine gündelik bir içecek olarak, şekersiz ve öğün aralarında içmek, aynı tadı vaatsiz biçimde verir.
 
 ## Yeşil çayı kimler dikkatli tüketmeli?
 

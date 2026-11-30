@@ -1,9 +1,9 @@
 ---
 title: "Göz Altı Morluğu Ne Eksikliği? Demir, B12 ve D Vitamini Ayrımı"
-seoTitle: "Göz Altı Morluğu Ne Eksikliği? Demir, B12, D Vitamini"
+seoTitle: "Göz Altı Morluğu Hangi Vitamin Eksikliği? Kanıt Tablosu"
 date: 2026-10-27
 updated: 2026-10-27
-description: "Göz altı morluğu demir, B12 veya D vitamini eksikliğinden mi? Araştırmaların gösterdiği, çinko ve magnezyum iddiaları, çocuklarda morluk ve tahlil ayrımı."
+description: "Göz altı morluğu demir, B12 ya da D vitamini eksikliğinden mi? Her eksikliğin kanıtını tabloda gördükten sonra morluğun rengine göre olası nedeni okuyun."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/goz-alti-morlugu-ne-eksikligi.webp"
 readTime: "7 dk"

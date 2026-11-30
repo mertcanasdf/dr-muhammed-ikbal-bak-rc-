@@ -1,9 +1,9 @@
 ---
 title: "Zeytinyağı Ne Zaman Çıkar? Hasat Takvimi ve Sıkım Aşamaları"
-seoTitle: "Zeytinyağı Ne Zaman Çıkar? Aylara Göre Hasat Takvimi"
+seoTitle: "Zeytinyağı Ne Zaman Çıkar? Zeytin Hasadı Takvimi"
 date: 2026-11-09
 updated: 2026-11-09
-description: "Zeytinyağı ne zaman çıkar, nasıl çıkarılır? Bölgelere göre hasat aylarını, sıkım aşamalarını, soğuk sıkım ve erken hasat farkını kaynaklarıyla öğrenin."
+description: "Zeytinyağı Türkiye'de çoğunlukla ekim–ocak arasında çıkar. Bölgelere göre zeytin hasadı ayları, yağın zeytinden nasıl çıkarıldığı ve sıkım aşamaları."
 category: "Beslenme"
 image: "/assets/images/generated/articles/zeytinyagi-ne-zaman-cikar.webp"
 readTime: "6 dk"

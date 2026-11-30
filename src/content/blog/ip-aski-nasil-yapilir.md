@@ -29,7 +29,7 @@ relatedArticles:
 
 **İp askı**, emilebilen tıbbi ipliklerin lokal anestezi altında ince bir iğne ya da ucu küt bir kanülle deri altına yerleştirilmesi ve sarkmış dokunun bu ipliklerle birkaç milimetre yukarı çekilmesiyle yapılır. Kesi gerektirmez; [Cleveland Clinic](https://my.clevelandclinic.org/health/procedures/24581-thread-lift) işlemin yaklaşık bir saat sürdüğünü, çoğu kişinin aynı gün evine döndüğünü belirtir. Sonuç belirgin bir yüz germe değil, hafif bir toparlanmadır ve kalıcı değildir.
 
-Aramalarda "iple yüz germe", "askılama" ya da "Fransız askısı" adlarıyla da karşılaşabilirsiniz. Aşağıda uygulamanın baştan sona nasıl ilerlediğini, etkinin ne zaman görüldüğünü ve ne kadar sürdüğünü, araştırmaların yan etkiler hakkında ne söylediğini ve hangi beklentinin gerçekçi olmadığını anlatıyoruz.
+"İple yüz germe", "askılama" ve "Fransız askısı" aynı işlemin gündelik adlarıdır; hepsinde deri altına emilebilen ya da kalıcı iplikler yerleştirilir. Karar verirken en çok işe yarayan üç bilgi, uygulamanın adımları, etkinin ne kadar sürdüğü ve yan etkilerin sıklığıdır.
 
 ## İp askı ne demek?
 
@@ -117,9 +117,9 @@ Aynı derlemede şişlik ve morarma PCL ipliklerle daha sık ilişkilendirildi. 
 
 Cleveland Clinic bunlara ek olarak alerjik reaksiyon, kanama ve deride çekinti ya da yumru oluşabileceğini yazar. ASPS nadir görülen sorunlar arasında tahriş, enfeksiyon ve ipin deriden görünmesini sayar; görünür hale gelen iplerin çıkarılabildiğini belirtir.
 
-### Pişman olanlar neyi anlatıyor?
+### İp askıda beklenti ile sonuç neden ayrışır?
 
-Bu aramanın arkasında çoğunlukla beklenti ile sonuç arasındaki fark yatar. Cleveland Clinic sonuçların ince ve geçici olduğunu, ASPS kaldırmanın birkaç milimetreyle sınırlı kaldığını vurgular; Atiyeh ve arkadaşları da etkinlik verisinin sınırlı olduğunun işlem öncesinde açıkça konuşulmasını önerir. Çekinti, yumru ve ipin hissedilmesi ise yukarıda tarif edilen, bilinen sorunlardır.
+İp askıdan memnun kalmamanın arkasında çoğunlukla beklenti ile sonuç arasındaki fark yatar. Cleveland Clinic sonuçların ince ve geçici olduğunu, ASPS kaldırmanın birkaç milimetreyle sınırlı kaldığını vurgular; Atiyeh ve arkadaşları da etkinlik verisinin sınırlı olduğunun işlem öncesinde açıkça konuşulmasını önerir. Çekinti, yumru ve ipin hissedilmesi ise yukarıda tarif edilen, bilinen sorunlardır.
 
 ## İp askıdan sonra hangi belirtiler beklemeye gelmez?
 

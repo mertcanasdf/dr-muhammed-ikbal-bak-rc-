@@ -1,9 +1,9 @@
 ---
 title: "Öğle Uykusu Nasıl Bırakılır? Çocukta Yaş, Belirtiler ve Yetişkinde Geçiş"
-seoTitle: "Öğle Uykusu Nasıl Bırakılır? Yaş ve Belirtiler"
+seoTitle: "Çocuklar Öğle Uykusunu Kaç Yaşında Bırakır?"
 date: 2026-11-08
 updated: 2026-11-08
-description: "Çocuklar öğle uykusunu çoğunlukla 3–5 yaşta bırakır. Hazır olma belirtilerini, sessiz saat ve erken yatışla geçişi, yetişkinde bırakma adımlarını görün."
+description: "Çocuklar öğle uykusunu çoğunlukla 3–5 yaş arasında bırakır. Yaşa göre tablo, hazır olma işaretleri, geçiş adımları ve yetişkinde bırakma yolu."
 category: "Uyku"
 image: "/assets/images/generated/articles/ogle-uykusu-nasil-birakilir.webp"
 readTime: "7 dk"

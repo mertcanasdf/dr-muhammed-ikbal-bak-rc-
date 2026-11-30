@@ -3342,6 +3342,27 @@
       "preparedAt": "2026-11-30T10:41:32.662Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-11-30T10:41:35.813Z"
+    },
+    {
+      "day": "2026-11-30",
+      "slug": "kefir-ne-zaman-icilir",
+      "sourceArticleSha256": "26d1cecf5b883ed8ef0fe5480ec889711d4987fa89e816c6f04a1418288008a3",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/kefir-ne-zaman-icilir",
+        "htmlTitle": "Kefir Ne Zaman İçilir? Aç Karna mı, Gece mi?",
+        "metaDescription": "Kefir ne zaman içilir: sabah aç karna mı, yemekle mi, gece mi? Saatin önemini, laktoz ve kilo araştırmalarını ve kimlerin dikkat etmesi gerektiğini okuyun.",
+        "headline": "Kefir Ne Zaman İçilir? Aç Karna, Yemekle ya da Gece",
+        "datePublished": "2026-11-30",
+        "dateModified": "2026-11-30",
+        "wordCount": 1306,
+        "bodyTextSha256": "ae520fdf325775b7a0a76fbd6fdc961f4f57b65aa2018ffcdde3e863a54ee693",
+        "htmlSha256": "f2d3c294cdc15a7dc97a7c69372a65f989b80bbf2e5ffb7d658f26c5682d25fb"
+      },
+      "commit": "f1df788568d77768d77bbe01a9f7273f4531b503",
+      "parent": "a6a9478619d811651752ee82a2a95ac0ff80748c",
+      "preparedAt": "2026-11-30T14:10:21.620Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-11-30T14:10:25.391Z"
     }
   ],
   "ctrChanges": [

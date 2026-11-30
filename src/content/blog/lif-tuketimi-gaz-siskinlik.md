@@ -68,7 +68,7 @@ Tek bir akşamdan sonra “Bu besin bana kesin dokunuyor” sonucuna atlamayın.
 
 ## Bütün besin gruplarını kesmek gerekir mi?
 
-Şişkinlik nedeniyle baklagilleri, süt ürünlerini ve tahılları birlikte kesmek günlük seçenekleri daraltabilir. Günlükten bulunan bir şüphe, otomatik gıda alerjisi veya intolerans tanısı değildir. Özel kısıtlamalı beslenme gerektiğinde neden, süre ve yeniden değerlendirme planı hekim veya diyetisyenle belirlenmelidir. Süresiz, geniş bir yasak listesi oluşturmayın.
+Şişkinlik nedeniyle baklagilleri, süt ürünlerini ve tahılları birlikte kesmek günlük seçenekleri daraltabilir. Örneğin sütten sonra gaz yaşayan bazı kişiler mayalı süt ürünlerini daha rahat sindirebilir; küçük bir çalışmanın bulgularını [kefir ne zaman içilir](/blog/kefir-ne-zaman-icilir) yazısında anlattık. Günlükten bulunan bir şüphe, otomatik gıda alerjisi veya intolerans tanısı değildir. Özel kısıtlamalı beslenme gerektiğinde neden, süre ve yeniden değerlendirme planı hekim veya diyetisyenle belirlenmelidir. Süresiz, geniş bir yasak listesi oluşturmayın.
 
 “Düşük FODMAP” gibi yaklaşımlar belirli klinik durumlarda gündeme gelebilir; kendi kendinize bütün lif kaynaklarına uygulanacak genel bir yöntem değildir. Protein kaynaklarının da dışlandığı dar bir liste yapıyorsanız [protein ihtiyacı yazısındaki](/blog/protein-ihtiyaci-yaslanma) kişisel değerlendirme çerçevesi yararlıdır. [Mavi bölge beslenmesi](/blog/mavi-bolge-diyeti) ise tek ürüne dayanmayan çeşitlilik fikrini tamamlar.
 

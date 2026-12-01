@@ -3363,6 +3363,27 @@
       "preparedAt": "2026-11-30T14:10:21.620Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-11-30T14:10:25.391Z"
+    },
+    {
+      "day": "2026-12-01",
+      "slug": "mavi-led-isik-faydalari",
+      "sourceArticleSha256": "19c737377a226311bfad2b23e6f7eb2b856633279b5c28ccf62f2d826feb528e",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/mavi-led-isik-faydalari",
+        "htmlTitle": "Mavi LED Işık Faydaları: Cilde Ne Yapar, Ne Yapmaz?",
+        "metaDescription": "Mavi LED ışığın cilde faydaları neler? Sivilcedeki etkisini, işe yaramadığı durumları, ev cihazı ile klinik farkını ve gözü korumanın önemini öğrenin.",
+        "headline": "Mavi LED Işık Faydaları: Cilde Etkisi, Sınırları ve Göz Güvenliği",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "wordCount": 1373,
+        "bodyTextSha256": "03a6352c98c113cc8d3be7edb0bfb9fd28bc3a8f19dc7a420ccede831f8a0a2e",
+        "htmlSha256": "0b9c9503296f558402c905ade346958706aaf344ac612950aa43b23cd8dda226"
+      },
+      "commit": "46ce8c6bb80d032d8e0a127b8717c69780b8c107",
+      "parent": "79a18804dec89059b89dac1c9ce189d4d062deda",
+      "preparedAt": "2026-12-01T06:15:41.222Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-01T06:15:44.646Z"
     }
   ],
   "ctrChanges": [

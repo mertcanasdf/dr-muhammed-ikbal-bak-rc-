@@ -2129,5 +2129,45 @@
     "topic": "kefir ne zaman içilir",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-01",
+    "type": "sorgu-optimizasyonu",
+    "slug": "goz-alti-morlugu-ne-eksikligi",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-01",
+    "type": "sorgu-optimizasyonu",
+    "slug": "sukran-pratigi-ve-dopamin",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-01",
+    "type": "sorgu-optimizasyonu",
+    "slug": "su-tuketimi-nasil-olmali",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-01",
+    "type": "sorgu-optimizasyonu",
+    "slug": "sirt6-proteini-epigenetik-genclesme",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-01",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "rozasea nedir gül hastalığı görüntüleri",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-01",
+    "type": "yeni-yazi",
+    "slug": "mavi-led-isik-faydalari",
+    "topic": "mavi led ışık faydaları",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

@@ -111,7 +111,7 @@ Herkes için belirlenmiş bir yaş yoktur. Akne tedavisinde kullanılan adapalen
 
 ### Retinoid hangi sorunlarda uygun olmayabilir?
 
-AAD'ye göre orta ya da ağır akne izi, adet döngüsüyle ya da hormon değişimleriyle ilişkili akne, belirgin kızarıklık ve iltihap varsa reçetesiz bir retinoid tek başına yeterli ya da uygun olmayabilir; bu durumlar ayrıca değerlendirilir.
+AAD'ye göre orta ya da ağır akne izi, adet döngüsüyle ya da hormon değişimleriyle ilişkili akne, belirgin kızarıklık ve iltihap varsa reçetesiz bir retinoid tek başına yeterli ya da uygun olmayabilir; bu durumlar ayrıca değerlendirilir. İltihaplı sivilcede sık sorulan ışık tedavilerinin kanıtı ise sınırlıdır; ayrıntılar [mavi LED ışık faydaları](/blog/mavi-led-isik-faydalari) yazısında.
 
 Cilt bakımından bağımsız olarak, yeni çıkan ya da değişen benlerin nasıl izleneceği [ABCDE rehberinde](/blog/ben-takibi-abcde-nedir), ürün etiketlerindeki içerik adları [INCI okuma rehberinde](/blog/kozmetik-etiketi-inci-nasil-okunur) anlatılır.
 

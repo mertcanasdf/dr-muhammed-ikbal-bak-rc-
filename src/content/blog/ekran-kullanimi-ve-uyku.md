@@ -103,7 +103,7 @@ Telefonun yastığın yanında durması bildirim, ışık ve "bir bakayım" iste
 
 ### Mavi ışık gözlüğü işe yarar mı?
 
-Kanıt belirsizdir. 2023 tarihli bir [Cochrane derlemesinde](https://doi.org/10.1002/14651858.CD013244.pub2) uykuya bakan altı küçük çalışmanın üçünde iyileşme görüldü, üçünde görülmedi; kanıtın kesinliği "çok düşük" olarak değerlendirildi. Ekran süresini kısaltmak ve akşam ortam ışığını azaltmak, sonucu gözlüğe bağlamaktan daha sağlam bir yoldur.
+Kanıt belirsizdir. 2023 tarihli bir [Cochrane derlemesinde](https://doi.org/10.1002/14651858.CD013244.pub2) uykuya bakan altı küçük çalışmanın üçünde iyileşme görüldü, üçünde görülmedi; kanıtın kesinliği "çok düşük" olarak değerlendirildi. Ekran süresini kısaltmak ve akşam ortam ışığını azaltmak, sonucu gözlüğe bağlamaktan daha sağlam bir yoldur. Cilt bakımında kullanılan mavi LED cihazlar ise ayrı bir konudur; onların ne işe yaradığını ve gözler için neden koruma gerektirdiğini [mavi LED ışık faydaları](/blog/mavi-led-isik-faydalari) yazısında anlattık.
 
 ### Uyumadan önce telefonda sesli kitap ya da podcast dinlemek sorun mu?
 

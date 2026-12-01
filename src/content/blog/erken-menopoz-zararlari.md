@@ -62,7 +62,7 @@ Kadınların kalp damar hastalıklarında erkeklere göre sahip olduğu avantaj 
 | Tüm nedenlere bağlı ölüm | 1,12 (1,03–1,21) |
 | İnme | 1,23 (0,98–1,53): istatistiksel olarak anlamlı değil |
 
-Bu rakamlar gözlemsel çalışmalardan gelir; erken menopozun kalp hastalığına doğrudan yol açtığını kanıtlamaz, ikisinin birlikte görüldüğünü gösterir. Sigara gibi hem menopozu öne çeken hem damarı etkileyen ortak etkenler de tabloda rol oynuyor olabilir. Menopozdan sonra kan yağlarının nasıl değiştiğine [LDL kolesterol yüksekliği yazısında](/blog/ldl-kolesterol-yuksekligi-nedir) değiniliyor.
+Bu rakamlar gözlemsel çalışmalardan gelir; erken menopozun kalp hastalığına doğrudan yol açtığını kanıtlamaz, ikisinin birlikte görüldüğünü gösterir. Sigara gibi hem menopozu öne çeken hem damarı etkileyen ortak etkenler de tabloda rol oynuyor olabilir. Menopozdan sonra kan yağlarının nasıl değiştiğine [LDL kolesterol yüksekliği yazısında](/blog/ldl-kolesterol-yuksekligi-nedir) değiniliyor. Kalp-damar riskini izlemede hangi kan değerlerine bakıldığını ise [kalp sağlığı için hangi kan tahlili yapılır](/blog/kalp-sagligi-icin-hangi-kan-tahlili-yapilir) yazısında bulabilirsiniz.
 
 ### Doğurganlık
 

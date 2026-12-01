@@ -3384,6 +3384,27 @@
       "preparedAt": "2026-12-01T06:15:41.222Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-01T06:15:44.646Z"
+    },
+    {
+      "day": "2026-12-01",
+      "slug": "kalp-sagligi-icin-hangi-kan-tahlili-yapilir",
+      "sourceArticleSha256": "4b6ddb58d589ba51ee343d3cbbbc030581bb18bc3f8d6c6c8d8ab51f188ca480",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/kalp-sagligi-icin-hangi-kan-tahlili-yapilir",
+        "htmlTitle": "Kalp Sağlığı İçin Hangi Kan Tahlili Yapılır? Test Listesi",
+        "metaDescription": "Kalp sağlığı için hangi kan tahlili yapılır? Lipid profili, kan şekeri, hs-CRP, Lp(a), troponin ve BNP neyi gösterir, neyi göstermez, öğrenin.",
+        "headline": "Kalp Sağlığı İçin Hangi Kan Tahlili Yapılır? Testler ve Anlamları",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "wordCount": 1322,
+        "bodyTextSha256": "c63e116568110ce985dfa84ce6fc8fc4fcb1f771239982f21a63287cf6b78238",
+        "htmlSha256": "86d8c73121efbd54eb2288d7d5e378915c6be3b35b9e43e3f1c8589c1f24c168"
+      },
+      "commit": "2cb39bab442e7e1909658765b3dea9a334b72eb7",
+      "parent": "46ce8c6bb80d032d8e0a127b8717c69780b8c107",
+      "preparedAt": "2026-12-01T10:11:35.941Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-01T10:11:39.309Z"
     }
   ],
   "ctrChanges": [

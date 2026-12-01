@@ -45,7 +45,7 @@ ABD Ulusal Göz Enstitüsü (NEI), [göz sağlığını korumak için önerdiği
 | Yumurta | Özellikle sarısı | Lutein, zeaksantin, A vitamini | Bu karotenoitleri yağla birlikte, kolay emilen biçimde sunar |
 | Baklagiller ve et | Nohut, mercimek, kırmızı et, tavuk | Çinko | A vitamininin karaciğerden retinaya taşınmasında rol alır |
 
-Tabloda bir besinin geçmesi, ondan çok yemenin daha çok koruma sağlayacağı anlamına gelmez. Karotenoitler ve E vitamini yağda çözünür; ıspanağı zeytinyağıyla, havucu yoğurtla ya da bir avuç [kuruyemişle](/blog/kuruyemis-faydalari) birlikte yemek emilimi artırır. Bu grupların hepsini doğal olarak bir araya getiren düzenlerden biri [Akdeniz tipi beslenmedir](/blog/akdeniz-diyeti-nedir).
+Tabloda bir besinin geçmesi, ondan çok yemenin daha çok koruma sağlayacağı anlamına gelmez. Karotenoitler ve E vitamini yağda çözünür; ıspanağı zeytinyağıyla, havucu yoğurtla ya da bir avuç [kuruyemişle](/blog/kuruyemis-faydalari) birlikte yemek emilimi artırır. Yumurtada lutein ve zeaksantinin neredeyse tamamı sarıdadır; sarıyı atmak kaloriyi azaltırken bu karotenoitleri de götürür ([yumurta akı ve sarısının kalorisi](/blog/yumurta-kac-kalori)). Bu grupların hepsini doğal olarak bir araya getiren düzenlerden biri [Akdeniz tipi beslenmedir](/blog/akdeniz-diyeti-nedir).
 
 ## Gözün görme gücünü besinler artırır mı?
 

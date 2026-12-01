@@ -66,7 +66,7 @@ Her ana öğünde bir protein kaynağını düşünmek, günlük toplamı planla
 
 Hayvansal ve bitkisel kaynaklar kullanılabilir; seçim beslenme tercihi ve tıbbi ihtiyaçlarla uyumlu olmalıdır. Herkes için kanıtlanmış tek bir ideal öğün saati veya her öğüne zorunlu aynı gram miktarı yoktur. PROT-AGE, zamanlama hakkında daha kesin kurallar için kanıtın sınırlı olduğunu belirtir.
 
-İleri yaşta ihtiyacı karşılamayı zorlaştıran şey çoğu zaman bilgi eksikliği değil, pratik engellerdir. Çiğneme güçlüğü varsa kıyma, iyi pişmiş baklagil çorbası, yoğurt veya yumurta daha kolay tüketilebilir. İştah azsa protein kaynağını tabakta ilk yenen kısım yapmak, büyük porsiyon yerine gün içine küçük öğünler yaymak işe yarayabilir. Bütçe sınırlıysa mercimek, nohut, kuru fasulye ve bulgur gibi baklagil ve tahıl birlikteliği ekonomik seçeneklerdir; kuru ve pişmiş ağırlık farkı için [baklagillerle protein planlama yazısına](/blog/baklagiller-protein-planlama) bakabilirsiniz.
+İleri yaşta ihtiyacı karşılamayı zorlaştıran şey çoğu zaman bilgi eksikliği değil, pratik engellerdir. Çiğneme güçlüğü varsa kıyma, iyi pişmiş baklagil çorbası, yoğurt veya yumurta daha kolay tüketilebilir; büyük bir yumurta yaklaşık 6 gram protein verir ([yumurta kaç kalori ve kaç gram protein](/blog/yumurta-kac-kalori)). İştah azsa protein kaynağını tabakta ilk yenen kısım yapmak, büyük porsiyon yerine gün içine küçük öğünler yaymak işe yarayabilir. Bütçe sınırlıysa mercimek, nohut, kuru fasulye ve bulgur gibi baklagil ve tahıl birlikteliği ekonomik seçeneklerdir; kuru ve pişmiş ağırlık farkı için [baklagillerle protein planlama yazısına](/blog/baklagiller-protein-planlama) bakabilirsiniz.
 
 ## Protein eksikliği nasıl anlaşılır, saçta değişiklik yapar mı?
 

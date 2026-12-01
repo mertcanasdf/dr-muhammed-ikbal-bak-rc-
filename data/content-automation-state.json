@@ -3405,6 +3405,27 @@
       "preparedAt": "2026-12-01T10:11:35.941Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-01T10:11:39.309Z"
+    },
+    {
+      "day": "2026-12-01",
+      "slug": "yumurta-kac-kalori",
+      "sourceArticleSha256": "ca302172c98ffed55fbb8dfbd68f3543b4037868004b81e788f595d006aef0f0",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/yumurta-kac-kalori",
+        "htmlTitle": "Yumurta Kaç Kalori? Haşlanmış, Sahanda, Omlet Tablosu",
+        "metaDescription": "Yumurta kaç kalori? Boyuna göre 1 yumurta, haşlanmış, sahanda ve omlet değerleri; ak ve sarının kalorisi, protein miktarı ve yağın hesaba etkisi.",
+        "headline": "Yumurta Kaç Kalori? Haşlanmış, Sahanda ve Omlet Tablosu",
+        "datePublished": "2026-12-01",
+        "dateModified": "2026-12-01",
+        "wordCount": 1211,
+        "bodyTextSha256": "ab0000eda9143db6f37971bbbae1b3bbed76b06eeaf65a71e7758c75336c0ea6",
+        "htmlSha256": "e37d4427612580421053d3ff1b38569f192f27017bf448a1604c4a74b40025f3"
+      },
+      "commit": "b5b13c4b350186ff02828735b31194837a4b9440",
+      "parent": "2cb39bab442e7e1909658765b3dea9a334b72eb7",
+      "preparedAt": "2026-12-01T14:15:31.798Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-01T14:15:35.367Z"
     }
   ],
   "ctrChanges": [

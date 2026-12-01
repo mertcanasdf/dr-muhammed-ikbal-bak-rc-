@@ -24,7 +24,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/otofaji-nedir.webp"
   - slug: "sirt6-proteini-epigenetik-genclesme"
     category: "Longevity Bilimi"
-    title: "SIRT6 Proteini ve Epigenetik Yaşlanma: 2026 Fare Çalışması Ne Gösterdi?"
+    title: "SIRT6 (Sirtuin 6) Nedir? Görevleri ve Yaşlanma Araştırmaları"
     image: "/assets/images/generated/articles/sirt6-proteini-epigenetik-genclesme.webp"
 ---
 

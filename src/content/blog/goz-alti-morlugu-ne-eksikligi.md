@@ -2,7 +2,7 @@
 title: "Göz Altı Morluğu Ne Eksikliği? Demir, B12 ve D Vitamini Ayrımı"
 seoTitle: "Göz Altı Morluğu Hangi Vitamin Eksikliği? Kanıt Tablosu"
 date: 2026-10-27
-updated: 2026-10-27
+updated: 2026-12-01
 description: "Göz altı morluğu demir, B12 ya da D vitamini eksikliğinden mi? Her eksikliğin kanıtını tabloda gördükten sonra morluğun rengine göre olası nedeni okuyun."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/goz-alti-morlugu-ne-eksikligi.webp"
@@ -92,6 +92,19 @@ Evde yapılabilecek basit bir gözlem var: alt göz kapağının derisini parmak
 - **Uyku:** Uykusuzlukta yüz soluklaşır ve damarlar belirginleşir. Derlemeye göre uykunun, sigaranın ve alkolün etkisi klinik olarak yeterince kanıtlanmış değildir, ama düzenli uyku zararsız ve ucuz bir adımdır. Pratik öneriler [uyku kalitesi yazısında](/blog/uyku-kalitesi-nasil-artirilir).
 - **Bazı göz damlaları:** Glokomda kullanılan prostaglandin türevi damlalar göz çevresinde koyulaşmaya yol açabilir.
 
+## Göz altı torbası hangi vitamin eksikliğinden olur?
+
+Göz altı torbası (şişlik) ile morluk farklı şeylerdir ve torbayı bir vitamin ya da mineral eksikliğine bağlayan bir kanıt yoktur. [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/symptoms-causes/syc-20369927) torbayı göz kapağını taşıyan doku ve kasların gevşemesiyle açıklar: göz küresini destekleyen yağ alt kapağa doğru yer değiştirir ve bölgede sıvı toplanır. Kurumun saydığı etkenler şunlardır:
+
+- Yaşlanma ve aileden gelen yatkınlık
+- Sıvı tutulması: özellikle sabah uyanınca ya da tuzlu bir yemekten sonra belirginleşir
+- Uykusuzluk, alerji ve sigara
+- Daha seyrek olarak dermatit, böbrek hastalığı ve tiroid göz hastalığı gibi tıbbi durumlar
+
+Sabahları belirgin olup gün içinde azalan şişlik çoğunlukla sıvıyla ilgilidir; akşam tuzu azaltmak ve yatmadan önce çok sıvı almamak bu tür şişliği hafifletebilir. Yıllar içinde yerleşen, gün boyu değişmeyen torba ise yağ yastığının öne çıkmasından kaynaklanır ve krem ya da takviyeyle geçmez. Bu ayrım, göz altına uygulanan işlemlerde de önemlidir; dolgunun hangi göz altında işe yaradığını [göz altı dolgusu yazısında](/blog/goz-alti-dolgusu-ne-zaman-oturur) anlattık.
+
+Torba yalnızca tek gözde ortaya çıkıyorsa, kızarıklık, ağrı, kaşıntılı döküntü, görme sorunu ya da baş ağrısı eşlik ediyorsa ya da şişlik vücudun başka yerlerinde de görülüyorsa, nedeninin ayrıca değerlendirilmesi gerekir.
+
 ## Çocuklarda göz altı morluğu hangi vitamin eksikliği?
 
 Çocuklarda morluğun en sık nedeni vitamin eksikliği değil, alerjidir. [Cleveland Clinic'in "allergic shiners" açıklamasına](https://my.clevelandclinic.org/health/diseases/allergic-shiners) göre saman nezlesinde burun içindeki şişlik yakındaki damarlarda kan akışını yavaşlatır ve göz altı daha koyu, daha şiş görünür. Polen mevsimsel, ev tozu akarı ve evcil hayvan tüyü ise yıl boyu morluğa yol açabilir. Aynı kaynak soğuk algınlığı, sinüzit, geniz eti büyümesi, egzama ve sıvı eksikliğini de nedenler arasında sayar.
@@ -146,3 +159,4 @@ Sıvı eksikliğinde göz altı daha mat ve çökük görünebilir. Yeterli sıv
 - [Cleveland Clinic: Dark Circles Under Eyes](https://my.clevelandclinic.org/health/symptoms/23128-dark-circles-under-eyes)
 - [Cleveland Clinic: Allergic Shiners](https://my.clevelandclinic.org/health/diseases/allergic-shiners)
 - [NHS: Iron deficiency anaemia](https://www.nhs.uk/conditions/iron-deficiency-anaemia/)
+- [Mayo Clinic: Bags under eyes, symptoms and causes](https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/symptoms-causes/syc-20369927)

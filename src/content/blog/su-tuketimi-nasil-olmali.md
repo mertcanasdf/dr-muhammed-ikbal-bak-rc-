@@ -1,12 +1,12 @@
 ---
 title: "Su Tüketimi Nasıl Olmalı? Günlük Miktar ve Doğru Alışkanlıklar"
-seoTitle: "Su Tüketimi Nasıl Olmalı? Günlük Ne Kadar Su İçmeli?"
+seoTitle: "Su Tüketimi Nasıl Olmalı? Günlük Miktar ve Doğru İçme Düzeni"
 date: 2026-11-01
-updated: 2026-11-01
-description: "Su tüketimi nasıl olmalı, günde ne kadar su içilmeli? Yaşa göre referans miktarları, hesaplama yolunu, idrar rengi takibini ve fazla suyun riskini öğrenin."
+updated: 2026-12-01
+description: "Günlük su tüketimi nasıl olmalı? Yaşa göre litre tablosu, suyu güne nasıl yayacağınız, kaç saatte bir içileceği, idrar rengi takibi ve fazla suyun riski."
 category: "Beslenme"
 image: "/assets/images/generated/articles/su-tuketimi-nasil-olmali.webp"
-readTime: "7 dk"
+readTime: "8 dk"
 takeaways:
   - "Avrupa Gıda Güvenliği Otoritesi (EFSA), ılıman havada ve orta düzey hareketle yetişkin kadınlar için günde yaklaşık 2 litre, erkekler için 2,5 litre toplam su öngörür; bunun yaklaşık beşte biri yiyeceklerden gelir."
   - "Doğru su tüketimi günün tek bir anına yığılmaz; gün boyunca dağılır ve açık renkli idrar pratik bir kontrol işaretidir."
@@ -71,6 +71,18 @@ Bilinçli su tüketimi, ne kadar içtiğinizden çok **nasıl** içtiğinizle il
 - Sade suyu sıkıcı buluyorsanız limon ya da salatalık dilimi ekleyin.
 - Su içmeyi bir alışkanlığa bağlayın: kahve sonrası, toplantı öncesi, eve girince.
 - Şekerli içecekler, meyve suyu ve hazır soğuk çaylar sıvı sağlar ama şeker ve kalori de getirir. NHS meyve suyunu ve smoothie'yi günde **150 ml** ile sınırlamayı önerir.
+
+### Kaç saatte bir su içmeli?
+
+Resmi rehberlerde dakika ya da saat aralığı yoktur. Pratik bir yol, uyanık geçen 15–16 saati düşünmektir: içecek olarak 1,6–2 litre hedefleyen biri için bu, kabaca **her 1–2 saatte bir bardak** eder. Öğünlerdeki bardaklar bu sayının bir kısmını zaten karşılar. Saat kurmak yerine suyu günlük alışkanlıklara bağlamak çoğu kişi için daha sürdürülebilirdir.
+
+### Su yudum yudum mu, oturarak mı içilmeli?
+
+Suyun ayakta ya da oturarak içilmesinin sağlığa etkisini gösteren bir çalışma yok; bu konudaki yaygın uyarılar gelenekten gelir. Yudum yudum ve gün boyunca içmenin gerçek bir faydası ise vardır: büyük miktarı bir anda içmek hem mideyi rahatsız edebilir hem de aşağıda anlatılan hiponatremi riskini taşır. Kısacası **nasıl durduğunuz değil, suyu ne kadar zamana yaydığınız** önemlidir.
+
+### Yatmadan önce su içilir mi?
+
+Bir bardak su sorun yaratmaz. Ancak gece idrara kalkmak uykunuzu bölüyorsa, [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/14510-nocturia) yatmadan önceki saatlerde sıvıyı, özellikle kafeinli içecekleri ve alkolü azaltmayı ilk önlemler arasında sayar. Günlük suyun büyük kısmını akşama değil gündüze yaymak bu yüzden de işe yarar. Her gece birkaç kez kalkmak yeni başladıysa ve sıvı alımıyla açıklanamıyorsa değerlendirilmesi gerekir.
 
 ### Çay ve kahve su yerine geçer mi?
 
@@ -166,5 +178,6 @@ Sağlıklı kişide sıvı ihtiyacını karşılama açısından sıcaklık beli
 - [NHS: Dehydration](https://www.nhs.uk/conditions/dehydration/)
 - [CDC: Water and Healthier Drinks](https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/index.html)
 - [T.C. Sağlık Bakanlığı Koşuyolu Eğitim ve Araştırma Hastanesi: Sağlığınız için su için](https://kosuyolueah.saglik.gov.tr/TR-732592/sagliginiz-icin-su-icin.html)
+- [Cleveland Clinic: Nocturia](https://my.clevelandclinic.org/health/diseases/14510-nocturia)
 - [MedlinePlus: Hyponatremia](https://medlineplus.gov/ency/article/000394.htm)
 - [Klingert M ve ark. Exercise-Associated Hyponatremia in Marathon Runners. Journal of Clinical Medicine, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9699060/)

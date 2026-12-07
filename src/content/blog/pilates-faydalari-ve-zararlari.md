@@ -1,12 +1,12 @@
 ---
 title: "Pilates Faydaları ve Zararları: Kanıtlar Ne Diyor, Kimler Dikkat Etmeli?"
-seoTitle: "Pilates Faydaları ve Zararları: Kimler Dikkat Etmeli?"
+seoTitle: "Pilates Faydaları ve Zararları: Kimler Yapmamalı?"
 date: 2026-11-04
-updated: 2026-11-04
-description: "Pilatesin faydaları ve zararları nelerdir? Bel ağrısı, denge ve kiloya etkisini, mat ve aletli pilatesteki riskleri, kimlerin dikkat edeceğini görün."
+updated: 2026-12-07
+description: "Pilatesin faydaları ve zararları neler, kaç ayda etki eder, bırakınca ne olur? Aletli pilatesin riskleri ve kimlerin ertelemesi gerektiği, kaynaklarla."
 category: "Hareket"
 image: "/assets/images/generated/articles/pilates-faydalari-ve-zararlari.webp"
-readTime: "8 dk"
+readTime: "9 dk"
 takeaways:
   - "En güçlü kanıt kronik bel ağrısı ve ileri yaşta denge için var; pilates bu alanlarda hiç egzersiz yapmamaktan iyi, diğer egzersizlerden belirgin biçimde üstün değil."
   - "Kilo üzerindeki etkisi mütevazı: fazla kilolu yetişkinlerde yapılan çalışmalarda ortalama 2–2,5 kg'lık bir düşüş görülmüş, bel çevresi anlamlı değişmemiş."
@@ -74,21 +74,43 @@ Kısacası pilates kilo yönetimine katkı verir, ama tek başına beklenen hız
 
 [Fleming ve Herring'in 2018 meta-analizi](https://pure.ul.ie/en/publications/the-effects-of-pilates-on-mental-health-outcomes-a-meta-analysis-/), pilatesi hareketsiz kontrol gruplarıyla karşılaştıran sekiz yayını inceledi ve depresif belirtiler, kaygı ve yorgunlukta belirgin azalma buldu. Çalışmaların az ve küçük olması, sonuçların da birbirinden epey farklı çıkması bu bulguyu temkinli okumayı gerektiriyor. Yavaş ve nefese odaklı tempo, bazı kişiler için zaten başlı başına bir rahatlama yolu; nefesle ilgili teknikleri [nefes egzersizi yazısında](/blog/nefes-egzersizi-nasil-yapilir) ele aldık.
 
+## Pilates kaç ayda etki gösterir?
+
+Çalışmaların ölçüm takvimi gerçekçi bir beklenti verir: kazanımlar çoğunlukla **8–12 haftada** görülür. Bu, haftada iki ya da üç düzenli seans içindir.
+
+| Ne bekleniyor? | Çalışmalarda ölçülen süre |
+|---|---|
+| Karın kası dayanıklılığı ve esneklik | 8 hafta |
+| Bel ağrısında azalma | Kısa vadede (ilk 3 ay) ve 3–12 ay arasında |
+| İleri yaşta denge | Çoğunlukla 12 hafta |
+| Kilo ve yağ oranı | 8–24 hafta, ortalama 2,4 kg |
+
+### Pilates bırakılırsa ne olur?
+
+Kısa bir ara emeği silmez. Yaş ortalaması 45 olan 20 kadının izlendiği [2023 tarihli küçük bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/37949587/) 8 haftalık mat pilatesin ardından üç hafta ara verildi. Karın kası dayanıklılığı, esneklik ve kondisyon korundu; vücut yağ oranı ve iç organ çevresindeki yağ ise başlangıç düzeyine döndü. Tip 2 diyabetli yaşlı kadınlarda yapılan [başka bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/35710226/) da 12 haftalık programın işlevsel kazanımları dört haftalık aradan sonra büyük ölçüde sürdü. Daha uzun aralar için veri az. "Bırakınca vücut eskisinden kötü olur" iddiasını destekleyen bir bulguya rastlamadık.
+
 ## Pilatesin zararları nelerdir?
 
 Kontrollü çalışmalarda ciddi yan etki nadiren bildiriliyor. Cochrane derlemesindeki çalışmalardan yan etkileri ölçen ikisi ya hiç sorun saptamadı ya da küçük şikâyetler kaydetti. Yine de sorunsuz denemeler, gerçek hayattaki her stüdyonun güvenli olduğu anlamına gelmez. Sorunların büyük kısmı şu başlıklarda toplanır:
 
 - **Aşırı ve tekrarlı öne bükülme.** "Roll up", "roll over" ya da baş ve omuzları kaldırarak yapılan mekik türü hareketler, omurgayı yük altında öne doğru kıvırır. Sağlıklı bir omurga için genellikle sorun değildir; kemik yoğunluğu düşük olanlarda risk oluşturabilir.
 - **Hızlı ya da kontrolsüz tempo.** Kalabalık ve hızlı derslerde hareketin kontrolü kaybolur; boyun ve bel en çok bu noktada zorlanır.
-- **Reformerde yanlış ayar.** Yay direnci kişinin gücüne göre ağır ya da hafif seçilirse platform kontrolsüz hareket edebilir. Aletten düşme ya da kayma, mat pilatese göre reformerde daha olası.
 - **Boyna binen yük.** Başın uzun süre yerden kaldırıldığı hareketler, gövde kasları henüz hazır değilken boyun kaslarını yorar.
 - **Ağrıya rağmen devam etmek.** Hafif kas yorgunluğu olağandır; keskin, batıcı ya da bacağa yayılan ağrı değildir.
 
-## Kimler pilates yaparken dikkat etmeli?
+### Aletli pilatesin zararları
+
+Reformerin kendine özgü riski hareketli platform ve yaylardır. Yay direnci kişinin gücüne göre ağır ya da hafif seçilirse platform kontrolsüz kayabilir; düşme ve ani gerilme bu yüzden mat pilatese göre daha olasıdır. Ağır yaralanma nadirdir ama bildirilmiştir: İzmir'den yayımlanan [bir olgu sunumunda](https://pubmed.ncbi.nlm.nih.gov/35040716/) 41 yaşında bir kadının, gözetimsiz reformer çalışması sırasında iki omzu birden çıktı. Tek bir olgu riskin sıklığını göstermez; yazarların vurguladığı nokta, "güvenli" sayılan bir egzersizin bile eğitmen gözetiminde yapılması gerektiğidir.
+
+Derse başlamadan önce yay ayarının kontrol edilmesi, ayak ve omuz dayamalarının boyunuza göre ayarlanması ve aletin üzerine çıkıp inmenin gösterilmesi bu riskin büyük bölümünü azaltır.
+
+## Kimler pilates yapamaz, kimler dikkat etmeli?
+
+Pilatesi ömür boyu yasaklayan hastalık azdır. Daha çok **ertelemek** ve **uyarlamak** gereken durumlar vardır. Yeni kırık, taze ameliyat yarası, nedeni bilinmeyen göğüs ağrısı ya da bacakta ilerleyen güçsüzlük varken başlanmaz. Aşağıdaki gruplar ise hareketleri değiştirerek yapabilir.
 
 ### Kemik erimesi olanlar
 
-Kemik erimesi pilatese engel değil. [Royal Osteoporosis Society](https://theros.org.uk/information-and-support/osteoporosis/living-with-osteoporosis/exercise-and-physical-activity-for-osteoporosis/caring-for-your-back/pilates-with-osteoporosis) pilatesin kas gücünü ve dengeyi geliştirebileceğini, kemik gücünün korunmasına yardım edebileceğini söyler. Aynı kurum, omurganın kontrolsüz, tekrarlı ya da ani biçimde öne bükülmesinin ve kıvrık pozisyonda yük taşımasının omurga kırığı riskini artırabileceğini belirtir; sırtı düz tutan ya da kontrollü ve rahat bir aralıkta bükülen alternatifleri önerir. Çok sayıda kırığı ya da omurga kırığı öyküsü olanların başlamadan önce hekimine ya da fizyoterapistine danışmasını ekler. Kemik sağlığında kalsiyumun yerini [kalsiyum eksikliği yazısında](/blog/kalsiyum-eksikligi-belirtileri) anlattık. Kemik durumunuzu bilmiyorsanız [kemik yoğunluğunun nasıl ölçüldüğünü](/blog/kemik-yogunlugu-nasil-olculur) ayrı bir yazıda açtık.
+Kemik erimesi pilatese engel değil. [Royal Osteoporosis Society](https://theros.org.uk/information-and-support/osteoporosis/living-with-osteoporosis/exercise-and-physical-activity-for-osteoporosis/caring-for-your-back/pilates-with-osteoporosis) pilatesin kas gücünü ve dengeyi geliştirebileceğini, kemik gücünün korunmasına yardım edebileceğini söyler. Aynı kurum, omurganın kontrolsüz, tekrarlı ya da ani biçimde öne bükülmesinin ve kıvrık pozisyonda yük taşımasının omurga kırığı riskini artırabileceğini belirtir; sırtı düz tutan ya da kontrollü ve rahat bir aralıkta bükülen alternatifleri önerir. Kırık riski yüksek kişilerde yapılan beş çalışmayı inceleyen [2022 tarihli bir derleme](https://pubmed.ncbi.nlm.nih.gov/35080990/) de pilatesin günlük işlevi ve yaşam kalitesini iyileştirebileceğini, ancak kemik yoğunluğuna, düşmelere ve yan etkilere dair kanıtın yetersiz olduğunu bildirdi. Royal Osteoporosis Society, çok sayıda kırığı ya da omurga kırığı öyküsü olanların başlamadan önce hekimine ya da fizyoterapistine danışmasını önerir. Kemik sağlığında kalsiyumun yerini [kalsiyum eksikliği yazısında](/blog/kalsiyum-eksikligi-belirtileri) anlattık. Kemik durumunuzu bilmiyorsanız [kemik yoğunluğunun nasıl ölçüldüğünü](/blog/kemik-yogunlugu-nasil-olculur) ayrı bir yazıda açtık.
 
 ### Gebeler
 
@@ -139,6 +161,10 @@ Reformer, yaylar sayesinde hareketi hem kolaylaştırabilir hem zorlaştırabili
 
 Çalışmalarda etkili bulunan programların çoğu haftada iki ya da üç seanstan oluşuyor. Seanslar arasında kasların toparlanması için en az bir gün ara vermek çoğu kişi için rahat bir düzen sağlar.
 
+### Pilates hangi hastalıklara iyi gelir?
+
+Bir hastalığı tedavi ettiği gösterilmiş değildir; bazı durumlarda yakınmaları hafifletir. En çok veri nedeni belirsiz kronik bel ağrısında ve ileri yaşta denge kaybında var. Kaygı ve depresif belirtilerde bulgular olumlu ama çalışmalar küçüktür.
+
 ### Pilates bel fıtığına iyi gelir mi?
 
 Bel fıtığına özgü güçlü bir kanıt yok; derlemelerin çoğu belirgin bir nedeni olmayan bel ağrısını inceledi. Fıtık tanısı olan, özellikle bacağa yayılan ağrısı bulunan kişilerde hareket seçimi değerlendirmeye göre yapılmalıdır.
@@ -149,6 +175,10 @@ Bel fıtığına özgü güçlü bir kanıt yok; derlemelerin çoğu belirgin bi
 - [Sampaio A ve ark. The Effectiveness of Pilates Training Interventions on Older Adults' Balance: A Systematic Review and Meta-Analysis. Healthcare (Basel). 2023;11(23):3083.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10706653/)
 - [Wang Y ve ark. Pilates for Overweight or Obesity: A Meta-Analysis. Frontiers in Physiology. 2021;12:643455.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7992419/)
 - [Fleming KM, Herring MP. The effects of pilates on mental health outcomes: A meta-analysis of controlled trials. Complementary Therapies in Medicine. 2018;37:80–95.](https://pure.ul.ie/en/publications/the-effects-of-pilates-on-mental-health-outcomes-a-meta-analysis-/)
+- [Zaras N ve ark. Pilates-mat training and detraining. Journal of Bodywork and Movement Therapies. 2023;36:38–44.](https://pubmed.ncbi.nlm.nih.gov/37949587/)
+- [Melo KCB ve ark. Detraining period of the Pilates method on functional capacity of elderly women with type 2 diabetes. Journal of Bodywork and Movement Therapies. 2022;31:77–83.](https://pubmed.ncbi.nlm.nih.gov/35710226/)
+- [McLaughlin EC ve ark. The effects of Pilates in individuals with increased risk of fracture: a systematic review. Applied Physiology, Nutrition, and Metabolism. 2022;47(4):369–378.](https://pubmed.ncbi.nlm.nih.gov/35080990/)
+- [Ergün M ve ark. Simultaneous bilateral shoulder dislocation during pilates reformer exercise: a case report. Physiotherapy Theory and Practice. 2023;39(3):667–674.](https://pubmed.ncbi.nlm.nih.gov/35040716/)
 - [Royal Osteoporosis Society: Pilates with osteoporosis](https://theros.org.uk/information-and-support/osteoporosis/living-with-osteoporosis/exercise-and-physical-activity-for-osteoporosis/caring-for-your-back/pilates-with-osteoporosis)
 - [NHS: Exercise in pregnancy](https://www.nhs.uk/pregnancy/keeping-well/exercise/)
 - [WHO: Physical activity](https://www.who.int/news-room/fact-sheets/detail/physical-activity)

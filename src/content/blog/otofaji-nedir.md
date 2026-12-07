@@ -75,7 +75,7 @@ Yemek saatleri, kilo, kan şekeri ya da keton düzeyi ölçülebilir; **bu ölç
 
 Bu bileşikler otofaji araştırmalarında incelenmiştir; hücre veya hayvan bulgularından insanlarda ömür uzatma sonucu çıkarılamaz. [Aman ve arkadaşlarının derlemesi](https://evandrofanglab.com/wp-content/uploads/2021/08/aman_et_al-2021-nature_aging.pdf), olası müdahaleleri araştırma bağlamında tartışır. Bir besinde bileşik bulunması, o besinin veya takviyesinin kişide ölçülebilir bir otofaji artışı sağlayacağını göstermez.
 
-İnsan çalışmaları da ayrı okunmalıdır: [100 yaşlı yetişkinle yapılan SmartAge araştırmasında](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2792725), 12 aylık spermidin desteği ana bellek sonucunda plaseboya göre anlamlı yarar sağlamadı. Bu, her olası etkiyi dışlamaz; ancak hayvan bulgusunu insan yararı gibi sunmanın neden yanlış olduğunu gösterir. Buradan takviye seçimi veya doz önerisi çıkarılmamalıdır.
+Resveratrolün insandaki verisini ve emilimini [resveratrol nasıl kullanılır](/blog/resveratrol-nasil-kullanilir) yazısında ayrıca topladık. İnsan çalışmaları da ayrı okunmalıdır: [100 yaşlı yetişkinle yapılan SmartAge araştırmasında](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2792725), 12 aylık spermidin desteği ana bellek sonucunda plaseboya göre anlamlı yarar sağlamadı. Bu, her olası etkiyi dışlamaz; ancak hayvan bulgusunu insan yararı gibi sunmanın neden yanlış olduğunu gösterir. Buradan takviye seçimi veya doz önerisi çıkarılmamalıdır.
 
 ## Açlığı uzatmadan önce hangi durumlar değerlendirilmelidir?
 

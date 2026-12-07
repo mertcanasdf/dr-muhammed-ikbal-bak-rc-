@@ -62,7 +62,7 @@ Cilde sürülen niacinamide genellikle iyi tolere edilir; bildirilen yakınmalar
 
 ### Niacinamide serum zararları kremden farklı mı?
 
-Molekül aynıdır, fark oran ve formüldedir. Serumlar genellikle daha yüksek oran ve daha az yağ içerir; hassas ciltte tahriş riski kremden biraz daha yüksek olabilir. Burada aktarılan çalışmalarda %1 ile %5 arası oranlar kullanılmıştır; piyasadaki %10 ve üzeri ürünlerin bundan daha etkili olduğunu gösteren karşılaştırmalı kanıt sınırlıdır. Yani yüksek oran, daha fazla fayda değil, bazen yalnızca daha fazla tahriş demektir.
+Molekül aynıdır, fark oran ve formüldedir. Serumlar genellikle daha yüksek oran ve daha az yağ içerir; hassas ciltte tahriş riski kremden biraz daha yüksek olabilir. Burada aktarılan çalışmalarda %1 ile %5 arası oranlar kullanılmıştır; piyasadaki %10 ve üzeri ürünlerin bundan daha etkili olduğunu gösteren karşılaştırmalı kanıt sınırlıdır. Yani yüksek oran, daha fazla fayda değil, bazen yalnızca daha fazla tahriş demektir. Serum ile krem arasında seçim yaparken önce [cilt tipinizi evde nasıl anlayacağınıza](/blog/cilt-tipimi-nasil-anlarim) bakmak işinizi kolaylaştırır.
 
 ### Niacinamide sivilce yapar mı?
 

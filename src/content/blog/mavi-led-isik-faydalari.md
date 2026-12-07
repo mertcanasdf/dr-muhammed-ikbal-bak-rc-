@@ -95,7 +95,7 @@ Sivilce çalışmalarında yan etkiler genellikle hafif bildirilmiş. Bir karş�
 - Batma ya da yanma hissi
 - Seyrek olarak kalıcı ağrı, yanık, su toplaması, ciltte renk değişikliği ve iz
 
-Cildi zaten hassas ve kolay tahriş olan biri için ışığa ek olarak sert ürünler kullanmak tabloyu ağırlaştırabilir; [cilt bariyeri](/blog/cilt-bariyeri-nasil-guclendirilir) yazısındaki sade rutin bu dönemde de geçerli.
+Cildi zaten hassas ve kolay tahriş olan biri için ışığa ek olarak sert ürünler kullanmak tabloyu ağırlaştırabilir; [cilt bariyeri](/blog/cilt-bariyeri-nasil-guclendirilir) yazısındaki sade rutin bu dönemde de geçerli. Hassasiyetin yağlı ciltle birlikte de görülebildiğini [cilt tipi testi](/blog/cilt-tipimi-nasil-anlarim) yazısında anlattık.
 
 ### Mavi LED maske gözlere zarar verir mi?
 

@@ -1,9 +1,9 @@
 ---
 title: "Senolitik Nedir? \"Zombi\" Hücreler, İnsan Çalışmaları ve Cilt"
-seoTitle: "Senolitik Nedir? Zombi Hücreleri Hedefleyen İlaçlar"
+seoTitle: "Senolitik Nedir? İlaçlar, Besinler ve İnsan Kanıtı"
 date: 2026-05-28
-updated: 2026-11-02
-description: "Senolitikler, bölünmeyi durdurmuş ama ölmeyen senesans (zombi) hücreleri yok etmeyi hedefler. D+Q ve fisetinin insan çalışmaları ne gösterdi, sınırları ne?"
+updated: 2026-12-07
+description: "Senolitik, yaşlanmış zombi hücreleri yok etmeyi hedefleyen maddedir. Senolitik ilaçlar, besinler ve takviyeler insanda ne gösterdi, senomorfikten farkı ne?"
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/senolitik-tedaviler-cilt-genclesmesi-zombi-hucreler.webp"
 readTime: "8 dk"
@@ -11,7 +11,7 @@ takeaways:
   - "Senolitikler, bölünmeyi durdurmuş ama ölmemiş senesans (zombi) hücreleri seçici olarak yok etmeyi hedefleyen ilaç ya da bileşiklerdir."
   - "Farelerde güçlü sonuçlar var: dasatinib ve kersetin kombinasyonu yaşlı farelerde fiziksel işlevi iyileştirdi ve tedavi sonrası sağkalımı artırdı."
   - "İnsan çalışmaları küçük ve erken aşamadadır; 60 kadınla yapılan randomize çalışmada D+Q kemik yıkım belirtecini kontrol grubundan farklı düşürmedi."
-  - "Hiçbir senolitik yaşlanmayı geciktirmek ya da cildi gençleştirmek için onaylı değildir; fisetinin insan çalışmaları sürüyor."
+  - "Hiçbir senolitik yaşlanmayı geciktirmek ya da cildi gençleştirmek için onaylı değildir; fisetinin yaşlılardaki iki faz 2 çalışması sürüyor."
   - "Ciltte senesansı artıran en önemli dış etkenlerden biri güneş hasarıdır; güneşten korunma kanıtı en güçlü yaklaşımdır."
 relatedArticles:
   - slug: "otofaji-nedir"
@@ -28,7 +28,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/ciltte-kollajen-kaybi.webp"
 ---
 
-**Senolitikler**, vücutta biriken senesans hücreleri, yani bölünmeyi kalıcı olarak durdurmuş ama ölmemiş "zombi" hücreleri seçici olarak yok etmeyi hedefleyen ilaç ya da bileşiklerdir. En çok çalışılan örnekler dasatinib ile kersetin kombinasyonu (D+Q) ve fisetindir. Farelerde yaşa bağlı birçok sorunu hafiflettikleri gösterilmiştir; insanlarda ise çalışmalar küçük, erken aşamada ve sonuçları karışıktır. Bugün yaşlanmayı geciktirmek ya da cildi gençleştirmek için onaylanmış bir senolitik yoktur.
+**Senolitik**, vücutta biriken senesans hücreleri, yani bölünmeyi kalıcı olarak durdurmuş ama ölmemiş "zombi" hücreleri seçici olarak yok etmeyi hedefleyen ilaç ya da bileşiktir. Sözcük, yaşlanma anlamındaki *senesans* ile parçalama anlamındaki *-litik* ekinden gelir. En çok çalışılan örnekler dasatinib ile kersetin kombinasyonu (D+Q) ve fisetindir. Farelerde yaşa bağlı birçok sorunu hafiflettikleri gösterilmiştir; insanlarda ise çalışmalar küçük, erken aşamada ve sonuçları karışıktır. Bugün yaşlanmayı geciktirmek ya da cildi gençleştirmek için onaylanmış bir senolitik yoktur.
 
 Bu yazıda zombi hücrelerin ne olduğunu, hayvan ve insan çalışmalarının neyi gösterip neyi göstermediğini ve cilt için bunun ne anlama geldiğini ayrı ayrı ele alıyoruz.
 
@@ -42,7 +42,19 @@ Senesans aslında kötü bir şey değildir; hasarlı DNA'nın çoğalmasını e
 
 Senesans hücreler, kendi ürettikleri iltihaplı ortamda hayatta kalabilmek için bazı "hayatta kalma" yolaklarını açık tutar. Senolitikler bu savunmayı geçici olarak kapatır ve hücrenin apoptoza gitmesini sağlar. D+Q'nun vücuttan atılma yarı ömrü 11 saatten kısadır; bu yüzden ilaç sürekli değil, aralıklı olarak verilir. Araştırmacılar buna "vur-kaç" (hit-and-run) yaklaşımı der (Hickson ve ark., 2019).
 
-Senolitikleri, senesans hücreleri öldürmeden SASP salgısını azaltmayı hedefleyen **senomorfiklerden** ayırmak gerekir. Bu yazı senolitiklere odaklanıyor.
+### Senolitik ilaçlar nelerdir?
+
+Araştırmalarda adı en çok geçen maddeler şunlardır. Hiçbiri yaşlanmaya karşı onaylı değildir:
+
+| Madde | Aslında nedir? | Senolitik olarak en ileri kanıt |
+|---|---|---|
+| Dasatinib + kersetin (D+Q) | Lösemi ilacı + bitkisel flavonoid | 60 kişilik randomize faz 2 çalışma |
+| Fisetin | Çilekte bulunan flavonoid | Yaşlılarda faz 2 çalışmaları sürüyor |
+| Navitoklaks (ABT-263) | Kanser ilacı adayı | Yaşlı fare derisi |
+
+### Senomorfik nedir, senolitikten farkı ne?
+
+Senolitik, zombi hücreyi **öldürmeyi** hedefler. **Senomorfik** ise hücreyi yerinde bırakır, çevresine yaydığı iltihaplı salgıyı (SASP) **susturmaya** çalışır ([Ozdemir ve ark., 2025](https://pubmed.ncbi.nlm.nih.gov/41096951/)). Bu yüzden senolitikler aralıklı verilebilirken senomorfik etkinin sürmesi için maddenin vücutta kalması beklenir. Rapamisin ve metformin bu bağlamda araştırılan ilaçlardandır; ikisi de başka hastalıklar için ruhsatlıdır ve sağlıklı kişide yaşlanmayı geciktirdikleri kanıtlanmamıştır.
 
 ## Farelerde ne bulundu?
 
@@ -69,11 +81,13 @@ Bu tablodaki tek randomize kontrollü çalışma, birincil hedefine ulaşmadı. 
 
 ### Fisetinin insan çalışmaları
 
-Fisetin için insan verisi henüz yayımlanmamıştır. Mayo Clinic'in yaşlılarda kırılganlık ve iltihap belirteçleri üzerine yürüttüğü iki faz 2 çalışması ClinicalTrials.gov'da kayıtlıdır (NCT03675724 ve NCT03430037); kayıtlara göre tamamlanma tarihi 2027 olarak öngörülmektedir.
+Fisetinin insanda zombi hücreleri azalttığını gösteren yayımlanmış bir sonuç henüz yok. Mayo Clinic'in yaşlılarda kırılganlık ve iltihap belirteçleri üzerine yürüttüğü iki faz 2 çalışması ClinicalTrials.gov'da kayıtlıdır (NCT03675724 ve NCT03430037). Aralık 2026 itibarıyla ikisinin de sonucu açıklanmadı, kayıtlardaki bitiş tarihi Kasım 2027.
 
-## "Doğal senolitikler": kersetin ve fisetin besinlerden alınabilir mi?
+Fisetinle yapılmış başka insan denemeleri ise var. 2026'da yayımlanan [12 haftalık çift kör bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/41683255/) obezitesi olan 60 erkeğe günde 200 mg fisetin, egzersiz, ikisi birlikte ya da plasebo verildi; iltihapla ilişkili bazı kan belirteçleri en çok birlikte uygulamada düştü. Araştırma senesans hücreleri ölçmedi. Yani bu sonuç metabolizma hakkında bir ipucudur, senolitik etkinin kanıtı değildir.
 
-**Fisetin** çilek, elma, cennet hurması ve soğanda; **kersetin** kırmızı soğan, elma kabuğu ve kaparide bulunur. Ancak:
+## Senolitik besinler var mı? Kersetin ve fisetin
+
+"Senolitik beslenme" diye tanımlanmış, insanda sınanmış bir diyet yoktur. Kavram, iki bitki bileşiğinin laboratuvar sonuçlarından türemiştir. **Fisetin** çilek, elma, cennet hurması ve soğanda; **kersetin** kırmızı soğan, elma kabuğu ve kaparide bulunur. Ancak:
 
 - Fare çalışmalarındaki fisetin dozları ve D+Q çalışmalarındaki kersetin miktarları, besinlerle alınabilecek düzeyin çok üstündedir.
 - İnsan çalışmalarında kersetin her zaman bir kanser ilacı olan **dasatinib** ile birlikte, araştırma protokolü içinde ve hekim gözetiminde verilmiştir. Kersetinin tek başına senolitik etkisi insanlarda gösterilmemiştir.
@@ -99,6 +113,10 @@ Cildin uzun vadeli sağlığı için kanıtı en güçlü adımlar değişmiyor:
 ### Senolitik ilaç var mı, satın alınabilir mi?
 
 Senolitik amaçla onaylanmış bir ilaç yoktur. Dasatinib reçeteli bir kanser ilacıdır; senolitik amaçla kullanımı yalnızca klinik araştırmalarda yapılmaktadır.
+
+### Zombi hücrelerden nasıl kurtulurum?
+
+Bugün bunu insanda güvenilir biçimde yapan bir ilaç, takviye ya da diyet yok. Elde olan, birikimi hızlandıran etkenleri azaltmaktır: güneş hasarından korunmak, sigara içmemek ve hareketli kalmak. Bu adımların değeri zombi hücre kuramına bağlı değildir; kalp, kas ve cilt sağlığı için zaten kanıtlıdırlar.
 
 ### Otofaji ve oruç zombi hücreleri temizler mi?
 
@@ -130,4 +148,6 @@ Bu yazıyla bağlantılı olarak [otofaji ve hücresel geri dönüşüm](/blog/o
 - [Gonzales MM ve ark. Senolytic therapy in mild Alzheimer's disease: a phase 1 feasibility trial. Nat Med. 2023](https://pubmed.ncbi.nlm.nih.gov/37679434/)
 - [Farr JN ve ark. Effects of intermittent senolytic therapy on bone metabolism in postmenopausal women: a phase 2 randomized controlled trial. Nat Med. 2024](https://pubmed.ncbi.nlm.nih.gov/38956196/)
 - [Shvedova M ve ark. Topical ABT-263 treatment reduces aged skin senescence and improves subsequent wound healing. Aging (Albany NY). 2024](https://pubmed.ncbi.nlm.nih.gov/39630941/)
+- [Alipour M ve ark. Interval Resistance-Aerobic Training and Fisetin Supplementation in Obese Men: A Double-Blind Randomized Control Trial. Nutrients. 2026](https://pubmed.ncbi.nlm.nih.gov/41683255/)
+- [Ozdemir SA ve ark. Heterogeneity of Cellular Senescence, Senotyping, and Targeting by Senolytics and Senomorphics in Lung Diseases. Int J Mol Sci. 2025](https://pubmed.ncbi.nlm.nih.gov/41096951/)
 - [ClinicalTrials.gov: Alleviation by Fisetin of Frailty, Inflammation, and Related Measures in Older Adults (NCT03675724)](https://clinicaltrials.gov/study/NCT03675724)

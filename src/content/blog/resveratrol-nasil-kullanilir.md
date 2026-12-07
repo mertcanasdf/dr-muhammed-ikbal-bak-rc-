@@ -2,11 +2,11 @@
 title: "Resveratrol Nasıl Kullanılır? Ne İçin Kullanılır, Kimler Almamalı?"
 seoTitle: "Resveratrol Nasıl Kullanılır? Ne Zaman, Aç mı Tok mu?"
 date: 2026-11-07
-updated: 2026-11-07
-description: "Resveratrol nasıl ve ne zaman kullanılır, shot aç mı tok mu içilir? Yağlı öğünün emilime etkisi, AB 150 mg sınırı ve kimlerin almaması gerektiği."
+updated: 2026-12-07
+description: "Resveratrol nasıl kullanılır, shot aç mı tok mu içilir, idrar rengini değiştirir mi? Öğünün emilime etkisi, 150 mg sınırı ve kimlerin almaması gerektiği."
 category: "Beslenme"
 image: "/assets/images/generated/articles/resveratrol-nasil-kullanilir.webp"
-readTime: "7 dk"
+readTime: "9 dk"
 takeaways:
   - "Resveratrol, üzüm kabuğu, yer fıstığı ve bazı yaban mersini türlerinde bulunan bir polifenoldür; ABD'de satılan takviyelerin çoğu ise Japon knotweed bitkisinin kökünden elde edilir."
   - "Avrupa Birliği sentetik trans-resveratrolü yalnız yetişkinler için, kapsül ya da tablet halinde, günde en çok 150 mg ile sınırlamıştır; bu bir güvenlik sınırıdır, fayda kanıtı değildir."
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/zerdecal-nasil-kullanilir.webp"
 ---
 
-Resveratrol takviye olarak ağızdan kapsül ya da tablet şeklinde, cilt ürünü olarak da krem veya serum şeklinde kullanılır. Herkes için belirlenmiş bir günlük dozu yoktur. Avrupa Birliği, izin verdiği sentetik trans-resveratrol için [günde en çok 150 mg](https://eur-lex.europa.eu/eli/dec_impl/2016/1190/oj/eng) sınırı koymuştur ve bu izin yalnız yetişkinleri kapsar.
+Resveratrol takviye olarak ağızdan kapsül, tablet ya da sıvı (shot), cilt ürünü olarak da krem veya serum şeklinde kullanılır. Aç ya da tok alınabilir; çalışmalarda hafif bir öğünün sakıncası görülmedi, çok yağlı öğün ise yüksek dozda emilimi düşürdü. Herkes için belirlenmiş bir günlük dozu ya da kanıtlanmış bir saati yoktur. Avrupa Birliği, izin verdiği sentetik trans-resveratrol için [günde en çok 150 mg](https://eur-lex.europa.eu/eli/dec_impl/2016/1190/oj/eng) sınırı koymuştur ve bu izin yalnız yetişkinleri kapsar.
 
 Bu sınırı bir kadeh şarapla kıyaslamak işin ölçeğini gösterir: [Linus Pauling Enstitüsü'nün tablolarına](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/resveratrol) göre yaklaşık 150 ml kırmızı şarapta ortalama 0,3 mg resveratrol bulunur. Kapsüldeki miktar şaraptakinin yüzlerce katına çıkabildiği için, "üzümde de var, zararı olmaz" mantığı takviyeye taşınamaz.
 
@@ -37,7 +37,7 @@ Resveratrol, bitkilerin dış streslere karşı ürettiği bir [polifenoldür](/
 
 Vitamin ya da mineral gibi eksikliği tanımlanmış bir besin ögesi değildir. [EFSA](https://doi.org/10.2903/j.efsa.2016.4368) da insan beslenmesinde besinsel açıdan anlamlı bir rolü olmadığını yazar. Yani "resveratrol eksikliği" diye bir tablo yoktur.
 
-## Resveratrol ne için kullanılır?
+## Resveratrol ne işe yarar, ne için kullanılır?
 
 Çoğunlukla kalp sağlığı, kan şekeri, hafıza, cilt yaşlanması ve uzun ömür beklentisiyle alınır. Laboratuvar sonuçları çarpıcıdır, insan çalışmalarının sonucu ise çok daha sönüktür:
 
@@ -66,15 +66,41 @@ Vücut resveratrolü iyi emer ama hemen dönüştürür. [Shaito ve arkadaşlar�
 
 Shot, toz ve sıvı formlarda ilk bakılacak şey şişe başına değil, bir kullanımlık miktardaki resveratrolün mg olarak yazıp yazmadığıdır. AB izni kapsül ve tablet formları içindir. İncelediğimiz kaynaklarda sıvı ürünlerin kapsülden daha iyi sonuç verdiğini gösteren bir insan çalışmasına rastlamadık. Aramalarda sorulan belirli marka ürünlerin kullanımı için etiketteki talimat geçerlidir; burada marka değerlendirmesi yapmıyoruz.
 
+Shot'ın ne zaman içileceği de formdan çok içeriğe bağlıdır. Sıvı olması resveratrolün vücuttaki yolunu değiştirmez; aşağıdaki aç-tok bilgisi onun için de geçerli kabul edilebilir. Karışımda C vitamini, kafein ya da başka bitki özütleri varsa asıl belirleyici onlar olabilir: örneğin kafeinli bir ürün akşam uykuyu bozabilir.
+
+### Resveratrol shot idrar rengini değiştirir mi?
+
+Resveratrolün idrarın rengini değiştirdiğini bildiren bir çalışmaya rastlamadık. Vücudun resveratrolden ürettiği maddeler idrara geçer, ancak incelediğimiz kaynaklar renk değişikliğini yan etkiler arasında saymıyor. Shot içtikten sonra idrarınız farklı görünüyorsa neden çoğunlukla karışımdaki diğer maddeler ya da az su içmektir. [MedlinePlus'ın idrar rengi sayfasına](https://medlineplus.gov/ency/article/003139.htm) göre olası açıklamalar şöyle:
+
+| İdrar rengi | Takviyeyle ilgili olası neden | Göz ardı edilmemesi gereken |
+|---|---|---|
+| Koyu sarı, turuncu | B grubu vitaminleri, karoten | Bazı ilaçlar, örneğin varfarin |
+| Pembe, kırmızı | Pancar, böğürtlen, gıda boyası | İdrarda kan |
+| Yeşil, mavi | Yapay renklendirici | İdrar yolu enfeksiyonu |
+| Koyu kahverengi ama berrak | Takviyeyle açıklanmamalı | Karaciğer sorunu, ağır susuzluk, kas yıkımı |
+
+Pratik bir kontrol var: ürünü bırakıp yeterince su içtiğinizde renk bir iki günde normale dönmüyorsa neden shot olmayabilir. Koyu kahverengi idrar, bir kez bile görülen kan ya da açıklanamayan pembe-kırmızı renk beklenmeden değerlendirilmelidir. Kan sulandırıcı kullanan biri için bu daha da önemlidir.
+
 ### Serum ve krem
 
 Serum temizlenmiş cilde, nemlendiriciden önce uygulanır. Yakın tarihli en iyi veri, 40 yaş üstü sağlıklı kadınlarda yapılan [8 haftalık çift kör bir denemedir](https://doi.org/10.3389/fragi.2025.1727244). 122 kadının tamamladığı çalışmada %1,5 trans-resveratrollü krem ve 75 mg'lık kapsül sabah akşam kullanıldı. Kırışıklık puanı yalnız kapsül ve kremi birlikte kullanan grupta plaseboya göre anlamlı düştü. Tek başına krem cilt yağını artırdı, diğer ölçümlerde fark yaratmadı. Yazarların bir bölümü ürün üreticisi şirketlerde çalışıyor; sonuç bu gözle okunmalıdır.
 
 Serum, güneş koruyucunun yerine geçmez. Gündüz kullanılıyorsa üzerine [uygun bir güneş kremi](/blog/gunes-kremi-nasil-secilir) gerekir. MSKCC, resveratrollü bir kozmetik kremle gelişen kontakt dermatit vakası da bildirir, bu nedenle yeni ürünü önce küçük bir alanda denemek makuldür.
 
+## Resveratrol aç mı tok mu alınır?
+
+İkisi de olur. "Yağda çözünür, o yüzden yağlı yemekle alınmalı" tavsiyesi ise insan çalışmalarıyla uyuşmuyor. Bu soruyu doğrudan sınayan iki küçük çalışma var:
+
+| Çalışma | Karşılaştırma | Sonuç |
+|---|---|---|
+| [24 sağlıklı kişi, tek doz 400 mg](https://pubmed.ncbi.nlm.nih.gov/19000554/) | 8 saat açlık ile yağlı öğün | Tokken en yüksek düzeye yarım saat yerine 2 saatte ulaşıldı; toplam emilim belirgin değişmedi |
+| [8 sağlıklı kişi, günde iki kez 2.000 mg](https://pubmed.ncbi.nlm.nih.gov/20528005/) | Standart kahvaltı ile çok yağlı kahvaltı | Yağlı kahvaltı kandaki toplam miktarı %45 düşürdü; 8 kişinin 6'sında ishal görüldü |
+
+İkinci çalışmadaki doz, AB'nin günlük sınırının 25 katından fazladır ve örnek alınacak bir miktar değildir. Buradan çıkan pratik sonuç sade: aç karnına midesi rahatsız olan biri hafif bir öğünle alabilir, ağır ve yağlı bir öğünü özellikle seçmenin ise kanıtlanmış bir avantajı yok.
+
 ## Resveratrol ne zaman kullanılır? Sabah mı akşam mı?
 
-Sabah ile akşam kullanımı karşılaştıran bir çalışma bulamadık, dolayısıyla kanıtlanmış bir "en iyi saat" yok. Bilinen tek pratik ayrıntı beslenmeyle ilgilidir: [Linus Pauling Enstitüsü](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/resveratrol), takviyenin biyoyararlanımının diyetteki yağ miktarıyla azaldığını aktarır. Bu bulgu, ağır ve yağlı öğünle birlikte almanın avantaj sağlamayabileceğini düşündürür. Serumda da saat karşılaştırması yoktur; yukarıdaki denemede krem sabah ve akşam kullanılmıştır.
+İnsanda sabah ile akşam kullanımının sonuçlarını karşılaştıran bir çalışma bulamadık, dolayısıyla kanıtlanmış bir "en iyi saat" yok. Hatırlaması kolay, sabit bir öğün saati yeterlidir. Serumda da saat karşılaştırması yoktur; yukarıdaki denemede krem sabah ve akşam kullanılmıştır.
 
 ## Etikette neye bakılmalı?
 
@@ -142,6 +168,9 @@ Hayır. Şaraptaki miktar çok düşüktür ve alkolün kendi riskleri vardır.
 - [Semba ve ark., Resveratrol levels and all-cause mortality, JAMA Intern Med 2014](https://pubmed.ncbi.nlm.nih.gov/24819981/)
 - [Shaito ve ark., Potential adverse effects of resveratrol: a literature review, Int J Mol Sci 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7139620/)
 - [Rao ve ark., Trans-resveratrol and skin ageing, Frontiers in Aging 2025](https://doi.org/10.3389/fragi.2025.1727244)
+- [Vaz-da-Silva ve ark., Effect of food on the pharmacokinetic profile of trans-resveratrol, Int J Clin Pharmacol Ther 2008](https://pubmed.ncbi.nlm.nih.gov/19000554/)
+- [la Porte ve ark., Steady-state pharmacokinetics and tolerability of trans-resveratrol, Clin Pharmacokinet 2010](https://pubmed.ncbi.nlm.nih.gov/20528005/)
+- [MedlinePlus, Urine: abnormal color](https://medlineplus.gov/ency/article/003139.htm)
 - [Linus Pauling Enstitüsü, Resveratrol](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/resveratrol)
 - [Memorial Sloan Kettering, Resveratrol](https://www.mskcc.org/print/cancer-care/integrative-medicine/herbs/resveratrol)
 - [Dünya Sağlık Örgütü Avrupa, No level of alcohol consumption is safe for our health](https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health)

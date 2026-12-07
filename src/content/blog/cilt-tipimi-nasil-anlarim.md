@@ -1,12 +1,12 @@
 ---
-title: "Cilt Tipimi Nasıl Anlarım? Evde 30 Dakikalık Test ve Bölge Haritası"
-seoTitle: "Cilt Tipimi Nasıl Anlarım? Evde 30 Dakikalık Cilt Testi"
+title: "Cilt Tipimi Nasıl Anlarım? Evde 30 Dakikalık Test ve 6 Soru"
+seoTitle: "Cilt Tipimi Nasıl Anlarım? Evde Test ve 6 Soruda Sonuç"
 date: 2026-11-04
-updated: 2026-11-04
-description: "Cilt tipinizi evde nasıl anlarsınız? Yıkayıp bekleme ve kâğıt testini, T-U bölgesi okumasını, kuru ile nemsiz cilt farkını ve testi yanıltanları görün."
+updated: 2026-12-07
+description: "Cilt tipinizi evde 30 dakikalık test ve 6 soruyla bulun. Karma cilt nasıl görünür, evdeki test ölçümle ne kadar uyuşuyor, sonucu neler yanıltır?"
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/cilt-tipimi-nasil-anlarim.webp"
-readTime: "7 dk"
+readTime: "9 dk"
 takeaways:
   - "Cilt tipi, yüzü nazikçe yıkayıp hiçbir ürün sürmeden yaklaşık 30 dakika bekledikten sonra parlaklığa ve gerginliğe bakılarak anlaşılır."
   - "Alın, burun ve çene (T bölgesi) ile yanakları (U bölgesi) ayrı okumak, karma cildi ayırt etmenin en pratik yoludur."
@@ -65,7 +65,35 @@ Cleveland Clinic aynı testi tarif ederken kâğıdın şart olmadığını, 30 
 | Rahat his, hafif ışıltı ama yağlı his yok | Normal |
 | Yıkadıktan sonra batma, yanma, kızarma | Hassasiyet (yukarıdakilerden biriyle birlikte) |
 
-## T bölgesi ve U bölgesi: karma cilt nasıl anlaşılır?
+## Cilt tipi testi: 6 soruda kendinizi okuyun
+
+Tek bir gün yapılan test o günün havasını da ölçer. Aşağıdaki sorular son **iki haftayı** düşünerek yanıtlanır ve yıkayıp bekleme testini tamamlar. Bu, bizim hazırladığımız bir okuma yardımcısıdır, doğrulanmış bir tanı ölçeği değildir.
+
+| Soru | A | B | C |
+|---|---|---|---|
+| Yıkadıktan yarım saat sonra yanaklarınız? | Geriliyor | Rahat | Parlıyor |
+| Öğlene doğru alnınız ve burnunuz? | Mat | Hafif ışıltılı | Belirgin yağlı |
+| Öğlene doğru yanaklarınız? | Mat, pürüzlü | Mat, pürüzsüz | Yağlı |
+| Nemlendirici sürmeyi unuttuğunuz gün? | Rahatsız oluyorsunuz | Fark etmiyorsunuz | Daha rahat ediyorsunuz |
+| Pullanma ne sıklıkta? | Sık | Yalnız kışın | Neredeyse hiç |
+| Siyah nokta ve sivilce nerede? | Çok seyrek | Çoğunlukla alın, burun, çene | Yüzün geneli |
+
+**Okuma:**
+
+- Çoğunluk **A** ise kuru cilde yakınsınız.
+- Çoğunluk **B** ise ve alnınız da yağlanmıyorsa normal cilde yakınsınız.
+- Çoğunluk **C** ise yağlı cilde yakınsınız.
+- 2. soruya **C**, 3. soruya **A ya da B** dediyseniz diğer yanıtlara bakmadan karma cilt düşünün.
+
+Hassasiyeti ayrıca not edin: son iki haftada bir üründen, rüzgârdan ya da sıcaktan sonra batma veya yanma yaşadıysanız bulduğunuz tipin yanına "hassas" yazın.
+
+### Evde yapılan test ne kadar güvenilir?
+
+Sanılandan iyi, kusursuz değil. Çin'de yüzden alınan 2.173 yağ örneğini inceleyen [bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/32585060/) kişinin kendi söylediği tip ile ölçülen tip **%60** oranında örtüştü; araştırmacıların açık çelişki saydığı sonuçlar yalnızca %0,55'ti. Kalan uyuşmazlıkların çoğu karma cilt sınırından kaynaklandı. Sivilcesi olan 709 kişiyle yapılan [bir Kore çalışmasında](https://pubmed.ncbi.nlm.nih.gov/23279191/) da cildini yağlı diye tanımlayanlarda ölçülen yağ en yüksek, kuru diyenlerde en düşüktü. Aynı araştırma, tipi belirlemede en çok iş gören üç hissin **kuruluk, gerginlik ve yağlanma** olduğunu buldu; yukarıdaki sorular bu yüzden onlara odaklanıyor.
+
+Kısacası "yağlıyım" ya da "kuruyum" diyorsanız büyük olasılıkla haklısınız. Karma ile normal arasında kalıyorsanız sonucu iki üç farklı günde tekrar kontrol edin.
+
+## Karma cilt nasıl anlaşılır? T ve U bölgesi
 
 Yüzü iki haritaya bölmek işi kolaylaştırır. **T bölgesi** alın, burun ve çeneyi; **U bölgesi** iki yanağı ve çene kenarını kapsar. Karma ciltte bu iki bölge farklı sonuç verir.
 
@@ -85,7 +113,9 @@ Arama sonuçlarında sık karışan iki kavram bunlar. **Kuru cilt** daha çok b
 
 Bu ayrım önemlidir çünkü yağlı ama nemsiz bir cilde yağı kurutan ürünler eklemek tabloyu kötüleştirebilir. Su tutan (humektan) ve suyu cilde kapatan (oklüzif) içeriklerin farkını [nemlendirici içerikleri yazısında](/blog/nemlendirici-icerikleri-seramid-humektan) ayrıntılı anlattık.
 
-## Testi yanıltan durumlar
+## Cilt testini neler yanıltır?
+
+İnternetteki tariflerde bekleme süresi 30 dakika ile bir saat arasında değişir. Süreden çok, her seferinde **aynı süreyi** kullanmak önemlidir; 30 dakikalık bir sonucu bir saatlik sonuçla kıyaslamak yanıltır.
 
 Aşağıdakilerden biri varsa sonucu birkaç gün sonra tekrar kontrol edin:
 
@@ -131,9 +161,9 @@ Bu tablolarda doğru ürünü bulmaya çalışmak yerine nedenin tıbbi olarak d
 
 ## Sık sorulan sorular
 
-### Cilt tipimizi nasıl öğreniriz, cihaz gerekir mi?
+### Cilt analizi cihazı ya da eczanedeki ölçüm gerekir mi?
 
-Evde yıkayıp 30 dakika bekleme ve kâğıt testi çoğu kişi için yeterli fikir verir. Klinik ortamda yağ ve nem ölçen cihazlar kullanılabilir; ancak günlük bakım kararı için şart değildir.
+Günlük bakım kararı için şart değildir. Yağ ve nem ölçen cihazlar o anki değeri verir; yüzünüzde krem ya da makyaj varken veya dışarıdan yeni gelmişken yapılan ölçüm yanıltıcı olabilir. Ölçüm bir ürün satışıyla birlikte sunuluyorsa sonucu evdeki testinizle karşılaştırın.
 
 ### Sabah uyanınca yüzüm parlıyor, yağlı cilt miyim?
 
@@ -156,6 +186,8 @@ Test aynıdır. Tıraş sonrası batma ve kızarıklık, tipten çok tıraşa ba
 - [Cleveland Clinic. What's My Skin Type? How To Figure Out and Care for Your Skin Type](https://health.clevelandclinic.org/understanding-skin-types)
 - [Misery L ve ark. Definition of Sensitive Skin: An Expert Position Paper from the Special Interest Group on Sensitive Skin of the International Forum for the Study of Itch. Acta Dermato-Venereologica, 2017](https://medicaljournals.se/acta/content/html/10.2340/00015555-2397)
 - [Youn SW ve ark. Regional and seasonal variations in facial sebum secretions: a proposal for the definition of combination skin type. Skin Research and Technology, 2005](https://pubmed.ncbi.nlm.nih.gov/15998330/)
+- [Qin J ve ark. New method for large-scale facial skin sebum quantification and skin type classification. Journal of Cosmetic Dermatology, 2021](https://pubmed.ncbi.nlm.nih.gov/32585060/)
+- [Choi CW ve ark. Subjective facial skin type can reflect the objective casual sebum level in acne patients. Skin Research and Technology, 2013](https://pubmed.ncbi.nlm.nih.gov/23279191/)
 - [DermNet. Dry skin](https://dermnetnz.org/topics/dry-skin)
 - [DermNet. Skin phototype](https://dermnetnz.org/topics/skin-phototype)
 - [American Academy of Dermatology. Face washing 101](https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101)

@@ -60,7 +60,7 @@ Bu süreler ortalamadır. Dolgunun ne kadar kalacağı uygulandığı bölgeye, 
 
 ### Hyaluronik asit dolgu neden en sık tercih ediliyor?
 
-Hyaluronik asit, cildin kendi yapısında da bulunan ve su tutan bir moleküldür. Dolgu ürünlerinde molekülleri birbirine bağlanarak (çapraz bağlı) daha dayanıklı bir jele dönüştürülür; böylece hemen parçalanmaz. Bu dolguların iki pratik avantajı vardır: etki işlem sırasında görülür ve sonuç istenmediğinde ya da bir komplikasyon geliştiğinde **hyaluronidaz** adlı enzimle çözülebilir. FDA ise kalıcı dolguların ve hyaluronik asit dışındaki maddelerin çıkarılmasının zor, hatta imkânsız olabileceğini vurgular.
+Hyaluronik asit, cildin kendi yapısında da bulunan ve su tutan bir moleküldür. Dolgu ürünlerinde molekülleri birbirine bağlanarak (çapraz bağlı) daha dayanıklı bir jele dönüştürülür; böylece hemen parçalanmaz. Bu dolguların iki pratik avantajı vardır: etki işlem sırasında görülür ve sonuç istenmediğinde ya da bir komplikasyon geliştiğinde **hyaluronidaz** adlı enzimle çözülebilir; bunun [dudak dolgusunun eritilmesinde](/blog/dudak-dolgusu-nasil-erir-evde) nasıl işlediğini ayrıca anlattık. FDA ise kalıcı dolguların ve hyaluronik asit dışındaki maddelerin çıkarılmasının zor, hatta imkânsız olabileceğini vurgular.
 
 Hyaluronik asidin dolgu dışında, cilt bakım ürünlerinde ne yaptığı ayrı bir konu; serum ve kremlerdeki kullanımını [hyaluronik asit faydaları](/blog/hyaluronik-asit-faydalari) yazısında anlattık.
 

@@ -3426,6 +3426,27 @@
       "preparedAt": "2026-12-01T14:15:31.798Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-01T14:15:35.367Z"
+    },
+    {
+      "day": "2026-12-07",
+      "slug": "dudak-dolgusu-nasil-erir-evde",
+      "sourceArticleSha256": "699b43de83ecd6e586659b4119b31fac40afbaa6a9e37b7c1c8805af78a5c33b",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/dudak-dolgusu-nasil-erir-evde",
+        "htmlTitle": "Dudak Dolgusu Nasıl Erir? Evde ve Hızlı Eritme Gerçeği",
+        "metaDescription": "Dudak dolgusu evde erir mi, tamamen ne zaman geçer? Masaj, sıcak, spor ve ananas iddialarını, eritme iğnesinin etkisini ve risklerini kaynaklarla okuyun.",
+        "headline": "Dudak Dolgusu Evde Nasıl Erir? Çabuk Eriten Yöntem Var mı?",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "wordCount": 1280,
+        "bodyTextSha256": "4f078aac2b66309dc40f63a5e8cd578c4b64bf0e8af4667504d629733d9c6c63",
+        "htmlSha256": "6b8a3e6d71901da2e9bc85f8c1c229390909ac6f548889fc4094322c6065f30e"
+      },
+      "commit": "b34019d22d22c711b2088608e5458010e6a567fd",
+      "parent": "9382b1bb929da317517848e36c122d32b9f02ed4",
+      "preparedAt": "2026-12-07T17:38:12.348Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-07T17:38:15.740Z"
     }
   ],
   "ctrChanges": [

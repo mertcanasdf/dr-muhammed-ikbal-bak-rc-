@@ -2185,5 +2185,37 @@
     "topic": "yumurta kaç kalori",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-07",
+    "type": "sorgu-optimizasyonu",
+    "slug": "senolitik-tedaviler-cilt-genclesmesi-zombi-hucreler",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-07",
+    "type": "yazi-genisletme",
+    "slug": "cilt-tipimi-nasil-anlarim",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-07",
+    "type": "sorgu-optimizasyonu",
+    "slug": "resveratrol-nasil-kullanilir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-07",
+    "type": "sorgu-optimizasyonu",
+    "slug": "pilates-faydalari-ve-zararlari",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-07",
+    "type": "yeni-yazi",
+    "slug": "dudak-dolgusu-nasil-erir-evde",
+    "topic": "dudak dolgusu nasıl erir evde",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

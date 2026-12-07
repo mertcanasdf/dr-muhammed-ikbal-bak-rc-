@@ -115,7 +115,7 @@ Bu belirtilerden biri varsa beklemeden işlemi yapan merkeze ulaşılmalı, gör
 
 Hyaluronik asit dolgular, **hyaluronidaz** adlı bir enzimle çözülebilir. [Kroumpouzos ve Treacy'nin 2024 derlemesi](https://pubmed.ncbi.nlm.nih.gov/38231537/), bu enzimin hyaluronik asit dolguların komplikasyonlarının çoğunu güvenle tedavi edebildiğini; iltihapsız nodül, alerjik reaksiyon ve yüzeye yakın jelin yaptığı mavimsi görünüm gibi acil olmayan sorunlarda düşük ya da orta dozla kullanıldığını aktarır. Damar tıkanması gibi acil durumlarda ise hemen ve yüksek dozda verilmesi gerekir.
 
-Derleme, enzim kullanımına dair kontrollü çalışmaların sınırlı olduğunu ve deneyimin daha çok klinik gözleme dayandığını da belirtir. Enzimin kendisi de alerjik reaksiyona yol açabilir. Kalıcı ya da hyaluronik asit dışındaki dolgular bu enzimle çözülmez; çıkarılmaları zor, bazen imkânsızdır.
+Derleme, enzim kullanımına dair kontrollü çalışmaların sınırlı olduğunu ve deneyimin daha çok klinik gözleme dayandığını da belirtir. Enzimin kendisi de alerjik reaksiyona yol açabilir. Kalıcı ya da hyaluronik asit dışındaki dolgular bu enzimle çözülmez; çıkarılmaları zor, bazen imkânsızdır. Masaj, sıcak ya da ananas gibi ev yöntemlerinin neden işe yaramadığını ve eritme sonrasındaki süreci [dudak dolgusu evde nasıl erir](/blog/dudak-dolgusu-nasil-erir-evde) yazısında ele aldık.
 
 ## Kimler dudak dolgusunu ertelemeli?
 

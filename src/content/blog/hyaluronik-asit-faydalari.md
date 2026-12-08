@@ -2,11 +2,11 @@
 title: "Hyaluronik Asit Nedir, Ne İşe Yarar? Cilde Faydaları ve Kanıtlar"
 seoTitle: "Hyaluronik Asit Cilde Faydaları ve Zararları: Yüze Ne Yapar?"
 date: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-08
 description: "Hyaluronik asidin cilde ve yüze faydaları neler, zararı var mı? Serum, ağızdan takviye ve dolgu arasındaki fark, tahriş yapabileceği durumlar ve kanıt."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/hyaluronik-asit-faydalari.webp"
-readTime: "7 dk"
+readTime: "8 dk"
 takeaways:
   - "Hyaluronik asit, vücutta doğal bulunan ve çok su tutan bir moleküldür; cilde sürüldüğünde ana işi yüzeyi nemli tutmaktır."
   - "Serum, ağızdan alınan form ve dolgu üç ayrı kullanımdır; kanıtı, etkisi ve riski birbirinden farklıdır."
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/cilt-bariyeri-nasil-guclendirilir.webp"
 ---
 
-**Hyaluronik asit** (hyalüronik asit, kısaca HA), vücutta doğal olarak bulunan, suyu kendine bağlama gücü yüksek bir şeker zinciridir. Cilde sürüldüğünde başlıca faydası yüzeyi nemli tutmak ve cildi daha dolgun göstermektir; yeni kırışıklık çizmez ya da cildin yapısını kalıcı değiştirmez. Ağızdan alınan formu için nem ve elastikiyet üzerine küçük randomize çalışmalar vardır, enjekte edilen dolgu ise ayrı bir işlemdir ve başka bir yazının konusudur.
+**Hyaluronik asit** (hyalüronik asit, kısaca HA), vücutta doğal olarak bulunan, suyu kendine bağlama gücü yüksek bir şeker zinciridir. Ciltte nemi tutmaya, gözde yüzeyi ıslak tutmaya, eklemde kayganlık sağlamaya yarar. Yüze sürüldüğünde cildi nemlendirir ve ince çizgileri bir süre daha az belirgin gösterir; kırışıklığı kalıcı olarak gidermez.
 
 ## Hyaluronik asit nedir, vücutta nerede bulunur?
 
@@ -41,9 +41,22 @@ Türkçede "hiyalüronik" ya da "hyalüronik" diye de yazılır; okunuşu "hayal
 
 Eskiden horoz ibiğinden çıkarılırdı. Bugün ağırlıklı olarak bakteriyel fermantasyonla üretilir; sanayide en yaygın kullanılan tür *Streptococcus zooepidemicus*'tur. Derleme, bu yöntemde bakteri toksinlerinin tıbbi kullanımı sınırlayabildiğini, bu yüzden *Bacillus subtilis* gibi rekombinant üretim yollarının geliştirildiğini anlatır ([Liu ve ark., 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3239841/)). Hayvan kaynaklı mı, fermantasyonla mı üretildiği etikette her zaman yazmaz; bu konuda üreticinin bilgisine bakmak gerekir.
 
-## Hyaluronik asit ne işe yarar, cilde faydaları neler?
+## Hyaluronik asit ne işe yarar? Cilt, göz, eklem ve yara
 
-"Faydası" kullanım yoluna göre değişir. Aşağıdaki tablo üç yolu karşılaştırır:
+[Cleveland Clinic](https://my.clevelandclinic.org/health/articles/22915-hyaluronic-acid) maddenin en çok gözlerde, eklemlerde ve ciltte bulunduğunu yazar. Serum, göz damlası ve eklem iğnesinin aynı adı taşıması bundandır. Ama birinde işe yaraması, diğerinde de yarayacağı anlamına gelmiyor:
+
+| Nerede? | Ne için kullanılır? | Araştırmalar ne buldu? |
+|---|---|---|
+| Cilt | Nemlendirme, ince çizgilerin görünümü | Nem artışı tutarlı, kırışıklıkta etki sınırlı |
+| Göz | Kuru göz damlası | [39 denemeli 2026 derlemesinde](https://pubmed.ncbi.nlm.nih.gov/41887128/) yakınmalar azaldı; muayene bulgularındaki düzelme değişkendi |
+| Diz eklemi | Kireçlenmede eklem içi iğne | [BMJ derlemesinde](https://pubmed.ncbi.nlm.nih.gov/36333100/) ağrı farkı 100 puanda yalnızca 2 puandı, ciddi yan etki daha sıktı |
+| Kronik yara | Yara örtüsü ve krem | [Cochrane derlemesine göre](https://pubmed.ncbi.nlm.nih.gov/37497805/) etkisiz bir taşıyıcı kreme kıyasla iyileşmeyi muhtemelen artırıyor; bası yarası ve diyabetik ayakta kanıt yetersiz |
+
+Dizdeki sonuç çoğu kişiyi şaşırtır. 24 büyük denemenin ortak sonucunda iğne, plasebodan hastanın fark edeceği kadar ayrılmadı ve yazarlar yaygın kullanımını desteklemedi. Göz damlası ile yara ürünleri de kozmetik serumun yerine geçmez; yüz serumu göze damlatılmaz, açık yaraya sürülmez.
+
+## Hyaluronik asit cilde ne yapar, faydaları neler?
+
+Ciltteki yararı kullanım yoluna göre değişir. Sürülen, içilen ve enjekte edilen biçimlerin farkı şöyle:
 
 | Kullanım | Ne yapar? | Kanıtın gücü |
 |---|---|---|
@@ -51,7 +64,7 @@ Eskiden horoz ibiğinden çıkarılırdı. Bugün ağırlıklı olarak bakteriye
 | Ağızdan alınan takviye | Cilt nemi ve elastikiyette küçük artış | Birkaç randomize çalışma ve küçük bir meta-analiz; örneklem ve süre sınırlı |
 | Enjekte edilen dolgu | Hacim verir ya da cildi içeriden nemlendirir | Ayrı bir tıbbi işlemdir; ürün ve bölgeye göre değişir ([dermal dolgu yazısı](/blog/dermal-dolgu)) |
 
-### Hyaluronik asit serum cilde ne yapar?
+### Hyaluronik asit serum ve krem yüze ne yapar?
 
 Sürülen üründe amaç cildin derinine inmek değil, yüzeyde nem tutmaktır. Bravo ve arkadaşları, HA içeren kozmetiklerin nemlendirici ve yaşlanma karşıtı etkilerinin higroskopik yani su çekici yapısından geldiğini, çalışmalarda iyi tolere edildiğini yazar. Aynı derlemedeki çalışmada, botulinum toksini sonrası günde iki kez 24 hafta sürülen HA serumu, toksinin kırışıklık azaltıcı etkisini uzatmıştır. Bu, tek bir çalışmadır ve serumun yaşlanmayı geri çevirdiğini göstermez.
 
@@ -78,7 +91,9 @@ Serum için sade bir sıra:
 
 Sabah ya da akşam kullanımı için çalışmalarda belirleyici bir fark bildirilmemiştir; rutindeki diğer ürünler saati belirler. Etki haftalar içinde ortaya çıkar: serum çalışmaları 12–24 hafta, ağızdan alınan form çalışmaları 12 hafta sürmüştür.
 
-[Niacinamide](/blog/niacinamide-zararlari) ve [retinoidlerle](/blog/retinoid-nedir) birlikte kullanıma engel bir durum bilinmez; hassas ciltte aynı anda tek yeni ürün başlatmak, tahrişin nedenini bulmayı kolaylaştırır.
+### Hyaluronik asit ne ile kullanılmaz?
+
+Okuduğumuz kaynaklarda serum için yasak bir eşleşme yok. [Niacinamide](/blog/niacinamide-zararlari) ve [retinoidlerle](/blog/retinoid-nedir) aynı rutinde yer alabilir. Batma yaşanıyorsa sorun genellikle yanındaki retinoid, asit ya da parfümlü üründedir. Hassas ciltte aynı anda tek yeni ürün başlatmak, tahrişin nedenini bulmayı kolaylaştırır.
 
 ## Hyaluronik asit zararları: kimde sorun çıkar?
 
@@ -107,6 +122,10 @@ Cilt yaşlanmasıyla ilgili yazıların tamamı [Skin Longevity ve medikal estet
 
 Çoğu kişi için evet; çalışmalarda günlük, haftalarca kullanılmıştır. Tahriş olursa gün aşırı kullanmak yeterli olabilir.
 
+### Hyaluronik asit kimler için uygundur?
+
+Kuru, karma ve yağlı ciltte kullanılabilir, çünkü vücutta zaten bulunan bir maddedir ve alerjik tepki seyrektir. Üründeki başka bir bileşene alerjisi olanlar etiketi kontrol etmeli. İğne biçimleri (dolgu, eklem içi) bu genellemenin dışındadır; Cleveland Clinic yanlış uygulanan enjeksiyonun ağır sonuçlara yol açabileceğini belirtir.
+
 ### Hyaluronik asit kırışıklığı siler mi?
 
 Hayır. Cildi nemlendirip ince çizgilerin görünümünü geçici olarak yumuşatabilir. Kalıcı bir kırışıklık tedavisi değildir.
@@ -129,4 +148,8 @@ Hayır. Dolgularda da HA kullanılır ama çapraz bağlanmış, enjekte edilen b
 - [Gao YR ve ark. Oral administration of hyaluronic acid to improve skin conditions via a randomized double-blind clinical test. Skin Research and Technology, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10661223/)
 - [Amin P ve ark. Oral Hyaluronic Acid Supplement: Efficacy in Skin Hydration, Elasticity, and Wrinkle Depth Reduction. Journal of Drugs in Dermatology, 2025](https://jddonline.com/articles/oral-hyaluronic-acid-supplement-efficacy-in-skin-hydration-elasticity-wrinkle-depth-reduction-s1545961625p8542x)
 - [Liu L ve ark. Microbial production of hyaluronic acid: current state, challenges, and perspectives. Microbial Cell Factories, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3239841/)
+- [Cleveland Clinic. Hyaluronic Acid](https://my.clevelandclinic.org/health/articles/22915-hyaluronic-acid)
+- [Martinez-Perez C ve ark. Optimizing hyaluronic acid therapy for dry eye disease. Contact Lens and Anterior Eye, 2026](https://pubmed.ncbi.nlm.nih.gov/41887128/)
+- [Pereira TV ve ark. Viscosupplementation for knee osteoarthritis: systematic review and meta-analysis. BMJ, 2022](https://pubmed.ncbi.nlm.nih.gov/36333100/)
+- [Roehrs H ve ark. Dressings and topical agents containing hyaluronic acid for chronic wound healing. Cochrane Database Syst Rev, 2023](https://pubmed.ncbi.nlm.nih.gov/37497805/)
 - [American Academy of Dermatology. How to pick a moisturizer](https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer)

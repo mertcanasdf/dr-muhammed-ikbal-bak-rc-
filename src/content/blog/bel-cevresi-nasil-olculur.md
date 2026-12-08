@@ -2,11 +2,11 @@
 title: "Bel Çevresi Nasıl Ölçülür? Doğru Nokta, Eşikler ve Bel-Boy Oranı"
 seoTitle: "Bel Neresi, Kaç cm Olmalı? Bel Çevresi Nasıl Ölçülür"
 date: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-08
 description: "Bel tam neresi? Mezuranın kaburga ile kalça kemiği arasından nasıl geçtiğini, kadın ve erkekte kaç cm üstünün risk sayıldığını ve bel-boy oranını görün."
 category: "Beslenme"
 image: "/assets/images/generated/articles/bel-cevresi-nasil-olculur.webp"
-readTime: "6 dk"
+readTime: "8 dk"
 takeaways:
   - "Mezura çıplak cilt üzerinden, yere paralel geçer; değer normal nefes verişin sonunda okunur."
   - "Türkiye'de kullanılan iki tarif farklı noktayı gösterir: kaburga ile kalça kemiği arasının ortası ve kalça kemiğinin üst kenarı. Takipte hep aynı nokta seçilmelidir."
@@ -28,6 +28,18 @@ relatedArticles:
 ---
 
 Bel çevresi, ayakta dik dururken mezurayı çıplak cildin üzerinden, **en alt kaburga ile kalça kemiğinin üst kenarının tam ortasından** yere paralel geçirip normal bir nefes verişin sonunda okunarak ölçülür. [Sağlık Bakanlığı'nın broşürü](https://hsgm.saglik.gov.tr/depo/birimler/kronik-hastaliklar-ve-yasli-sagligi-db/Dokumanlar/Brosurler/Boy_Kilo_ve_Bel_evresi_l_m_.pdf) bu yöntemi tarif eder. Türkiye'de sonuç genellikle [TEMD kılavuzundaki](https://file.temd.org.tr/Uploads/publications/guides/documents/obezitetanitedavikilavizu-2024.pdf) kadında 90 cm, erkekte 100 cm eşiğiyle karşılaştırılır; TEMD bu eşiklerde ölçümü kalça kemiğinin üst kenarı hizasından tarif eder, bu yüzden hangi noktadan ölçtüğünüzü not edin.
+
+## Bel neresi? İnce bel, bel kıvrımı ve bel bölgesi
+
+**Bel, en alt kaburga ile kalça kemiğinin üst kenarı arasında kalan bölgedir.** Elinizi yanınıza koyup yukarı bastırdığınızda kaburgaya, aşağı bastırdığınızda kalça kemiğine değersiniz; aradaki yumuşak kısım belinizdir. Aynı kelime günlük dilde üç ayrı yer için kullanılır:
+
+| Ne deniyor? | Tam neresi? | Ne zaman işe yarar? |
+|---|---|---|
+| İnce bel | Gövdenin en dar yeri; çoğu kişide göbek deliğinin biraz üstü | Terzi ölçüsü, kıyafet bedeni |
+| Bel kıvrımı | Yandan kaburgayla kalça arasındaki girinti; arkada omurganın içe doğru kavisi | Duruş, vücut şekli |
+| Bel bölgesi (arka) | Sırtın altı, sağrı kemiğinin üstü; [L1–L5 denen beş omur](https://my.clevelandclinic.org/health/articles/22396-lumbar-spine) | [Bel ağrısı](/blog/bel-agrisi-nasil-gecer) |
+
+En dar yeri bulmak için aynada hafifçe yana eğilin; gövdenin katlandığı çizgi ince belinizdir. Karın yağlanması olan kişide belirgin bir incelme kalmayabilir. Sağlık ölçümünde bu yüzden en dar yer değil, kemiklerle tarif edilen nokta kullanılır.
 
 ## Bel çevresi adım adım nasıl ölçülür?
 
@@ -58,7 +70,19 @@ Fark küçük değildir. Tayvan'da yapılan bir [çalışmada](https://pmc.ncbi.
 
 Hangisi daha doğru sorusunun net bir galibi yok. [Ross ve arkadaşlarının uzlaşı metnine](https://pmc.ncbi.nlm.nih.gov/articles/PMC7027970/) göre ölçüm yeri, bel çevresinin ölüm ve kalp-damar hastalığı riskiyle ilişkisini önemli ölçüde değiştirmiyor. Asıl şart, seçilen noktanın her ölçümde aynı kalması. Bir yıl önceki ölçümünüz başka bir noktadan alındıysa iki sayıyı karşılaştırmak yanıltır.
 
-## Kadın ve erkekte bel çevresi kaç olmalı?
+## Kadınlarda ve erkeklerde bel çevresi kaç cm olmalı?
+
+**Kadında 80 cm'nin, erkekte 94 cm'nin altı düşük risk aralığıdır.** Türkiye'de karın tipi obezite sınırı ise kadında 90, erkekte 100 cm'dir. Aradaki değerler "hasta" demek değildir, riskin artmaya başladığı bölgedir. Uluslararası kaynaklarda [yaygın kullanılan kademeler](https://pmc.ncbi.nlm.nih.gov/articles/PMC4780070/) şöyle:
+
+| Risk | Kadın | Erkek |
+|---|---|---|
+| Düşük | 80 cm'nin altı | 94 cm'nin altı |
+| Artmış | 80–87,9 cm | 94–101,9 cm |
+| Yüksek | 88 cm ve üzeri | 102 cm ve üzeri |
+
+Göbek çevresi için ayrı bir sınır yoktur; bu değerler bel çevresi içindir. Göbek hizasından alınan ölçü başka bir noktayı gösterdiğinden tabloyla birebir karşılaştırılmaz.
+
+### Ülkelere göre eşikler neden farklı?
 
 Eşikler topluma göre değişir. [TEMD 2024 kılavuzu](https://file.temd.org.tr/Uploads/publications/guides/documents/obezitetanitedavikilavizu-2024.pdf) karın tipi obeziteyi gösteren değerleri şöyle sıralar:
 
@@ -84,6 +108,18 @@ Bel çevrenizi boyunuza bölün; ikisi de santimetre olmalı. Bel çevresi 84 cm
 | 0,40–0,49 | Sağlıklı aralık | Artmış risk yok |
 | 0,50–0,59 | Artmış | Sağlık riski artıyor |
 | 0,60 ve üzeri | Yüksek | Risk daha da artıyor |
+
+Boyunuza göre üst sınırı tabloda bulabilirsiniz; bel çevresi bu değerin altında kalmalıdır:
+
+| Boy | Bel çevresi üst sınırı (boyun yarısı) |
+|---|---|
+| 155 cm | 77,5 cm |
+| 160 cm | 80 cm |
+| 165 cm | 82,5 cm |
+| 170 cm | 85 cm |
+| 175 cm | 87,5 cm |
+| 180 cm | 90 cm |
+| 185 cm | 92,5 cm |
 
 Bu oranın avantajı, kadın, erkek ve farklı etnik kökenler için aynı sınırın kullanılmasıdır. Kısa ve uzun boylu iki kişiye tek santimetre eşiği uygulamanın adaletsizliğini de giderir. [Gebeler ve beden kitle indeksi 35'in üzerindekiler](https://www.diabetes.co.uk/news/2022/apr/new-guidance-suggests-keeping-your-waist-circumference-to-less-than-half-your-height.html) için doğru sonuç vermez.
 
@@ -129,6 +165,18 @@ Karında ele gelen kitle, gaz ya da dışkı çıkaramama, kusma ve ateşle birl
 
 Hayır. Tanımlı noktalar kaburga ile kalça kemiği arasının ortası ya da kalça kemiğinin üst kenarıdır. Bazı kişilerde mezura göbek hizasına denk gelebilir, fakat referans göbek değildir.
 
+### Kadınlarda ideal bel ölçüsü kaçtır?
+
+Güzellik ölçüsü olarak tek bir "ideal" yoktur. Sağlık açısından 80 cm'nin altı ve boyun yarısından küçük bir bel çevresi uygun kabul edilir.
+
+### 80 cm bel kalın mı?
+
+Boya bağlı. 80 cm, 170 cm boyundaki bir kadında oran olarak 0,47 eder ve sağlıklı aralıktadır; 155 cm boyunda 0,52 eder ve artmış riske girer. Kadınlar için uluslararası ilk uyarı sınırı da tam 80 cm'dir.
+
+### 70 cm bel ince mi?
+
+Yetişkin bir kadın için düşük risk aralığındadır; 141 cm'den uzun herkeste boyun yarısının altında kalır. Daha da inceltmenin sağlık yararı gösterilmiş değildir.
+
 ### Kadın ve erkekte ölçüm yeri farklı mı?
 
 Yer aynıdır; yalnızca eşikler farklıdır.
@@ -147,6 +195,8 @@ Her gün ölçmenin anlamı yoktur; günlük farklar çoğunlukla şişkinlik ya
 - Türkiye Endokrinoloji ve Metabolizma Derneği. [Obezite Tanı ve Tedavi Kılavuzu, 2024](https://file.temd.org.tr/Uploads/publications/guides/documents/obezitetanitedavikilavizu-2024.pdf).
 - Ross R, ve ark. [Waist circumference as a vital sign in clinical practice](https://pmc.ncbi.nlm.nih.gov/articles/PMC7027970/). Nat Rev Endocrinol. 2020;16(3):177-189.
 - Ma WY, ve ark. [Measurement of waist circumference: midabdominal or iliac crest?](https://pmc.ncbi.nlm.nih.gov/articles/PMC3661855) Diabetes Care. 2013;36(6):1660-1666.
+- Han TS, Lean MEJ. [A clinical perspective of obesity, metabolic syndrome and cardiovascular disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC4780070/). JRSM Cardiovasc Dis. 2016.
+- Cleveland Clinic. [Lumbar Spine](https://my.clevelandclinic.org/health/articles/22396-lumbar-spine).
 - National Heart, Lung, and Blood Institute. [Aim for a Healthy Weight](https://www.nhlbi.nih.gov/health/educational/lose_wt/risk.htm).
 - NHS. [Obesity](https://www.nhs.uk/conditions/obesity/) ve [Bloating](https://www.nhs.uk/symptoms/bloating/).
 - GPnotebook. [Waist-to-height ratio](https://gpnotebook.com/en-IE/pages/obesity/waist-to-height-ratio-whr).

@@ -2,11 +2,11 @@
 title: "Öğle Uykusu Nasıl Bırakılır? Çocukta Yaş, Belirtiler ve Yetişkinde Geçiş"
 seoTitle: "Çocuklar Öğle Uykusunu Kaç Yaşında Bırakır?"
 date: 2026-11-08
-updated: 2026-11-08
+updated: 2026-12-08
 description: "Çocuklar öğle uykusunu çoğunlukla 3–5 yaş arasında bırakır. Yaşa göre tablo, hazır olma işaretleri, geçiş adımları ve yetişkinde bırakma yolu."
 category: "Uyku"
 image: "/assets/images/generated/articles/ogle-uykusu-nasil-birakilir.webp"
-readTime: "7 dk"
+readTime: "9 dk"
 takeaways:
   - "Çocukların çok azı öğle uykusunu 2 yaşından önce bırakır; bir meta-analize göre 3 yaşında üçte biri, 5 yaşına kadar yüzde 94'ü gündüz uykusunu bırakır."
   - "Uykuya dalmanın uzaması, akşam yatışta uykunun gelmemesi ve sabah erken uyanma bırakmaya hazır olma işaretidir; akşamüstü huysuzluk ise uykunun hâlâ gerektiğini düşündürür."
@@ -27,9 +27,9 @@ relatedArticles:
     image: "/assets/images/generated/articles/uyku-gunlugu-nasil-tutulur.webp"
 ---
 
-Çocuklar öğle uykusunu çoğunlukla 3 ile 5 yaş arasında, birkaç haftaya yayılan bir geçişle bırakır. Bunu zorlamadan yapmak için uyku saati sessiz dinlenmeye çevrilir, akşam yatışı da yaklaşık [30 dakika öne alınır](https://health.clevelandclinic.org/when-do-kids-stop-napping). Yetişkinde önce gece uykusu düzene sokulur, şekerleme de kesilmeden önce 20 dakikaya indirilip öğleden sonra 3'ten önceye çekilir.
+Çocuklar öğle uykusunu çoğunlukla **3 ile 5 yaş arasında** bırakır. 2 yaşından önce bırakan çocuk yüzde 2,5'ten azdır; 3 yaşında üçte biri, 4 yaşında yarısından fazlası gündüz uyumaz. Geçiş birkaç haftaya yayılır. Bunu zorlamadan yapmak için uyku saati sessiz dinlenmeye çevrilir, akşam yatışı da yaklaşık [30 dakika öne alınır](https://health.clevelandclinic.org/when-do-kids-stop-napping). Yetişkinde önce gece uykusu düzene sokulur, şekerleme de kesilmeden önce 20 dakikaya indirilip öğleden sonra 3'ten önceye çekilir.
 
-## Öğle uykusu ne zaman bırakılır? Yaşa göre tablo
+## Öğle uykusu kaç yaşında bırakılır? Yaşa göre tablo
 
 Çocuk uykusu araştırmalarını birleştiren en kapsamlı çalışma, 0–12 yaş arası çocuklardaki gündüz uykusunu inceleyen [Staton ve arkadaşlarının 2020 tarihli sistematik derleme ve meta-analizidir](https://doi.org/10.1016/j.smrv.2019.101247). Tablodaki bırakma oranları ve ortalama süreler bu çalışmadan, uyku sayıları ise [KidsHealth](https://kidshealth.org/en/parents/naps.html) rehberinden alındı.
 
@@ -39,10 +39,30 @@ relatedArticles:
 | 1–2 yaş | Çoğu 18. aya kadar teke iner | %2,5'ten az | 2,3 saat |
 | 2–3 yaş | Tek uyku | 3 yaşına gelindiğinde yaklaşık %33 | 1,9 saat |
 | 3–4 yaş | Tek uyku ya da bazı günler hiç | 4 yaşına kadar yaklaşık %57 | 1,7 saat |
-| 4–5 yaş | Azalan sıklıkta | Hızla artar | 1,5 saat |
+| 4–5 yaş | Azalan sıklıkta | Bu yaş diliminde yaklaşık %80 | 1,5 saat |
 | 5 yaş sonrası | Çoğunda yok | 5 yaşına kadar yaklaşık %94 | 1,1 saat (hâlâ uyuyanlarda) |
 
 Ortalamalar değişkenliği gizler. Aynı meta-analizde 3 yaşında uykuyu bırakmış çocukların oranı çalışmaya göre %4,8 ile %65 arasında değişiyor. Yazarlar okul öncesi dönemi, bırakma yaşının en çok farklılaştığı dönem olarak tanımlıyor ve bu farkın çevresel etkilere işaret ettiğini belirtiyor.
+
+Neden herkes aynı yaşta bırakmıyor? [2022'de yayımlanan bir hipotez](https://pubmed.ncbi.nlm.nih.gov/36279436/), beynin hafıza ağı olgunlaştıkça gün içinde biriken uyku baskısının azaldığını, çocuğun da akşama kadar uyanık kalabildiğini öne sürüyor. Henüz sınanmakta olan bir açıklama, ama yaşıtından altı ay geç bırakan çocuğun "geri kaldığı" kaygısına gerek olmadığını anlatıyor.
+
+## Öğle uykusu en erken ne zaman bırakılır?
+
+Sağlıklı gelişen bir çocukta 2 yaşından önce beklenmez, 2,5 yaş civarı da erken sayılır. Takvimden önce şu üç soruya bakın:
+
+1. Uyumadığı gün akşam yemeğini huysuzlanmadan bitirebiliyor mu?
+2. Gece uykusu tek başına önerilen toplam süreye yaklaşıyor mu? 1–2 yaşta 11–14, 3–5 yaşta 10–13 saat.
+3. Bu durum birkaç gün değil, en az iki üç haftadır mı sürüyor?
+
+Üçüne de "evet" diyorsanız erken bırakanlardan olabilir. Birine bile "hayır" diyorsanız uykuyu kaldırmak yerine saatini ya da süresini ayarlamak daha iyi bir ilk adımdır. İki üç haftalık süre bir araştırma eşiği değil, geçici dalgalanmayı ayırmaya yarayan pratik bir ölçüdür.
+
+### 2 yaşındaki çocuk öğle uykusu uyumuyorsa bırakmış mıdır?
+
+Büyük olasılıkla hayır. Bu yaşta uykuya direnmek sıktır; diş çıkarma, yeni kardeş, kreşe başlama ya da sabah geç uyanma birkaç haftalık bir "grev" başlatabilir. Uyku saatini korumak, odayı loş ve sakin tutmak yeterlidir. KidsHealth'in uyarısı burada işe yarar: çocuğu uyumaya zorlayamazsınız, bu yüzden [uyku saatini kavgaya çevirmemek](https://kidshealth.org/en/parents/naps.html) gerekir. Uyumasa da kitapla yatağında dinlensin.
+
+### 2 yaş çocuğu gündüz kaç saat uyumalı?
+
+2–3 yaşta gündüz uykusu ortalama 1,9 saattir. Cleveland Clinic, 2 yaşındaki çoğu çocuğun günde yaklaşık 14 saat uykuya ihtiyaç duyduğunu, bunun 11–12 saatinin gece, kalanının gündüz alındığını yazar. Gece 10 saat uyuyup gündüz 3 saat uyuyan bir çocukta akşam yatışı zorlaşıyorsa gündüz uykusunu yarım saat kısaltmak denenebilir.
 
 ## Bebeklerde öğle uykusu ne zaman bırakılır?
 
@@ -50,7 +70,7 @@ Bebekler gündüz uykusunu bırakmaz, sayısını azaltır. KidsHealth'e göre 4
 
 İki yaşından önce gündüz uykusunu tamamen bırakan çocuk çok azdır. Bu yaşta "uyumak istemiyor" görüntüsü genellikle uykunun saatinin ya da sayısının değişmesi gerektiğini gösterir. [CDC'nin aktardığı önerilere](https://www.cdc.gov/sleep/about/index.html) göre 4–12 aylık bebek 24 saatte 12–16 saat, 1–2 yaşındaki çocuk 11–14 saat uyumalıdır. Bu sürelere gündüz uykuları da dahildir.
 
-## Çocuklarda öğle uykusu ne zaman bırakılmalı?
+## Çocuklar öğle uykusunu ne zaman bırakmalı?
 
 Belirli bir yaşta bırakılmalı diye bir kural yoktur. Ölçüt, toplam uykunun yetip yetmediği ve gündüz uykusunun gece uykusunu bozup bozmadığıdır. [CDC'ye göre](https://www.cdc.gov/sleep/about/index.html) 3–5 yaş arası çocuk, gündüz uykusu dahil 24 saatte 10–13 saat uyumalıdır. 6 yaşından sonra [KidsHealth](https://kidshealth.org/en/parents/naps.html) uykunun tamamının gece alınmasını hedef gösterir.
 
@@ -110,7 +130,7 @@ Uykulu hissederken araç kullanılmamalıdır; NHS bunu ayrıca vurgular.
 
 ### Öğle uykusu ne zaman olmalı?
 
-Yetişkinde öğle yemeğinden sonraki doğal düşüşe denk gelen erken öğleden sonra saatleri uygundur. Sleep Foundation, şekerlemenin saat 15.00'ten önce, mümkünse yatıştan en az 8 saat önce yapılmasını önerir. Çocuklarda Sleep Foundation uykunun yatma saatinden epey önceye konmasını önerir.
+Yetişkinde öğle yemeğinden sonraki doğal düşüşe denk gelen erken öğleden sonra saatleri uygundur. Sleep Foundation, şekerlemenin saat 15.00'ten önce, mümkünse yatıştan en az 8 saat önce yapılmasını önerir. Çocukta uyku öğle yemeğinin ardından başlarsa akşama yeterli ara kalır. Avustralya'daki [Sleep Health Foundation](https://www.sleephealthfoundation.org.au/sleep-topics/sleep-tips-for-children), çok küçükler dışında saat 16.00'dan sonraki uykunun geceyi zorlaştırabileceğini belirtir.
 
 ### 5 yaşında öğle uykusu uyumak normal mi?
 
@@ -133,5 +153,7 @@ Uyku konusundaki diğer yazılar [uyku](/longevity/uyku) sayfasında toplanıyor
 - [CDC: About Sleep](https://www.cdc.gov/sleep/about/index.html). Yaşa göre önerilen uyku süreleri (AASM uzlaşı raporuna dayanır).
 - [KidsHealth (Nemours): Naps](https://kidshealth.org/en/parents/naps.html).
 - [Cleveland Clinic: When Do Kids Stop Napping?](https://health.clevelandclinic.org/when-do-kids-stop-napping)
+- [Spencer RMC, Riggins T. Contributions of memory and brain development to the bioregulation of naps and nap transitions in early childhood. PNAS, 2022](https://pubmed.ncbi.nlm.nih.gov/36279436/).
+- [Sleep Health Foundation: Sleep Tips for Children](https://www.sleephealthfoundation.org.au/sleep-topics/sleep-tips-for-children).
 - [Sleep Foundation: Napping](https://www.sleepfoundation.org/sleep-hygiene/napping).
 - [NHS: Insomnia](https://www.nhs.uk/conditions/insomnia/).

@@ -2,14 +2,16 @@
 title: "Kolajen Hangi Yiyeceklerde Var? Besinleri Ayırma Rehberi"
 seoTitle: "Kolajen Hangi Yiyeceklerde Var? Liste ve Yanlış Bilinenler"
 date: 2026-10-25
+updated: 2026-12-08
 description: "Kolajen hangi yiyeceklerde var? Kemik suyu, tavuk, balık ve jelatin gibi kaynaklar; meyve ve sebzelerin kolajen içermeyip üretimine nasıl katkı verdiği."
 category: "Beslenme"
 image: "/assets/images/generated/articles/kolajen-hangi-yiyeceklerde-var.webp"
-readTime: "5 dk"
+readTime: "7 dk"
 takeaways:
   - "Kolajen içeren hayvansal dokularla kolajen yapımında kullanılan besin öğelerini sağlayan yiyecekler farklıdır."
   - "Meyve, sebze ve baklagiller doğal kolajen içermez; beslenmede farklı rolleri vardır."
-  - "Kemik suyunun adı veya kıvamı porsiyondaki kolajen gramını göstermez; toplam protein de kolajen miktarı değildir."
+  - "Japonya'da ölçülen yemeklerin çoğunda porsiyondaki et 0,2–2,5 g kolajen içeriyordu; sığır tendonu, derili yılan balığı ve köpek balığı kuyruğunda 7,6–13,3 g bulundu."
+  - "Kemik suyunun kolajeni tarife göre çok değişir; etiketteki toplam protein de kolajen miktarı değildir."
   - "Bir besin veya kan ölçümündeki amino asit artışı, cilt yenilenmesi veya eklem hastalığı tedavisini kanıtlamaz."
 relatedArticles:
   - slug: "ciltte-kollajen-kaybi"
@@ -26,23 +28,45 @@ relatedArticles:
     image: "/assets/images/generated/articles/akdeniz-diyeti-nedir.webp"
 ---
 
-Kolajen hangi yiyeceklerde var? Kolajen, bağ dokusu içeren et parçalarıyla balığın deri ve kemik gibi dokularında doğal olarak bulunur; bu dokulardan hazırlanan kemik suyu ve jelatin de kolajenle ilişkilidir. Meyve, sebze ve baklagiller ise kolajen içermez; vücudun kolajen üretiminde kullanabildiği farklı besin öğelerini sağlar. Bu iki grubu aynı “kolajen kaynağı” listesinde toplamak yanıltıcıdır. [Harvard besin kaynakları açıklaması](https://nutritionsource.hsph.harvard.edu/collagen/)
+Kolajen yalnızca **hayvansal yiyeceklerde** bulunur: tendon ve paça, kemik suyu, tavuk derisi ve kıkırdağı, derisiyle yenen balık, bağ dokusu bol et parçaları ve jelatin. Meyve, sebze, baklagil, yumurta ve süt kolajen içermez; vücudun kendi kolajenini yaparken kullandığı C vitaminini ya da amino asitleri sağlar. [Harvard'ın kolajen rehberi](https://nutritionsource.hsph.harvard.edu/collagen/) de bu iki grubu ayrı ele alır.
 
-Bu yazı genel beslenme bilgisidir. Bir yiyeceğin kolajen içermesi, onu yemenin kırışıklığı gidereceğini veya eklem hastalığını tedavi edeceğini göstermez. Kişisel takviye, doz veya tedavi planı sunmaz.
+## Kolajen içeren yiyecekler listesi
 
-## Doğrudan kolajen içerenle yapımda kullanılan besin nasıl ayrılır?
+Kolajen (İngilizce yazımıyla collagen) deriyi, kemiği, kıkırdağı ve tendonu ayakta tutan proteindir. Bu yüzden bir yiyecekte ne kadar deri, kıkırdak ve bağ dokusu varsa o kadar kolajen vardır; yağsız göğüs ya da fileto en fakir parçalardır.
 
-Kolajen belirli bir protein ailesidir; her protein kolajen değildir. Bu nedenle bir besinin protein içermesiyle kolajen içermesi ayrı bilgilerdir. Aşağıdaki tablo bir sıralama değil, kaynakların ne anlama geldiğini ayıran bir okuma rehberidir.
-
-| Besin veya ürün | Nasıl değerlendirilmeli? | Hangi çıkarım yapılmamalı? |
+| Yiyecek | Kolajen nereden geliyor? | Bilmekte yarar var |
 | --- | --- | --- |
-| Bağ dokusu içeren et parçaları, tavuk derisi; balığın deri ve kemikleri | Kolajen bulunan hayvansal dokular | Her et porsiyonu aynı miktarı içerir |
-| Kemik suyu | İçeriği kullanılan dokuya ve hazırlamaya göre değişir | Her kasede sabit gram kolajen vardır |
-| Jelatin | Kolajenden elde edilen bir üründür | Jelatinli her yiyecek tedavi etkisi gösterir |
-| Yumurta, yoğurt, süt, baklagiller ve soya | Protein ve amino asit sağlayabilir | Toplam protein miktarı kolajen miktarıdır |
-| Biber, kivi, portakal, brokoli gibi besinler | C vitamini sağlayabilir | Meyve veya sebzenin kendisi kolajendir |
+| Sığır tendonu, paça | Tendon, deri, kıkırdak | Tendon, aşağıdaki ölçümde en zenginler arasında; paçanın içeriği tarife göre değişir |
+| Kemik suyu | Kaynayınca jelatine dönüşen bağ dokusu | Miktar tarife göre çok değişir |
+| İncik, gerdan, kaburga gibi uzun pişen etler | Kas arasındaki bağ dokusu | Uzun pişirme dokuyu yumuşatıp jelatine çevirir |
+| Tavuk ve hindi | Deri, kanat ucu, kıkırdak | Derisiz göğüste azdır; deri aynı zamanda yağlıdır |
+| Balık | Deri, kılçık, yüzgeç çevresi | Derisi ayıklanan filetoda azalır |
+| Jelatin | Kolajenin parçalanmış hali | Jelatinli şekerlemede asıl bileşen şekerdir |
 
-Kaynak ayrımı [Harvard'ın kolajen rehberine](https://nutritionsource.hsph.harvard.edu/collagen/), amino asit ve besin öğesi örnekleri [Cleveland Clinic açıklamasına](https://my.clevelandclinic.org/health/articles/23089-collagen) dayanır. Hayvansal dokuda bulunması, kemik veya balık pulu gibi parçaları doğrudan yemeniz gerektiği anlamına gelmez. Tablo bunun için bir tüketim önerisi değildir.
+### Kolajen içermeyen ama yapımına katkı veren besinler
+
+| Besin | Ne sağlar? |
+| --- | --- |
+| Biber, kivi, portakal, çilek, brokoli | C vitamini |
+| Yumurta, yoğurt, süt, peynir | Protein ve amino asit |
+| Nohut, mercimek, fasulye, soya | Protein ve amino asit |
+| Kuruyemiş, tam tahıl, deniz ürünleri | Bakır ve çinko |
+
+## En yüksek kolajen hangi besinde bulunur?
+
+Japonya'da [günlük yemeklerin etindeki kolajeni ölçen bir çalışma](https://pubmed.ncbi.nlm.nih.gov/30784272/) bu soruya sayı veren az sayıdaki araştırmadan biri. Yemeklerin çoğunda bir porsiyondaki et 0,2–2,5 gram kolajen içeriyordu. Üç yiyecek belirgin biçimde ayrıldı: sığır tendonu, derisiyle yenen yılan balığı ve köpek balığı kuyruğu. Bunlarda değer 7,6–13,3 gramdı.
+
+Aynı çalışmanın ikinci bulgusu sofradaki gramı daha iyi yorumlatır. Araştırmacılar etteki kolajenin laboratuvar sindiriminde yalnızca yüzde 30 kadarının çözündüğünü gördü. Pişmiş köpek balığı yiyenlerin kanındaki kolajen parçaları da eşit miktarda hidrolize kolajen alanlardakinin yaklaşık yüzde 30'uydu. Yani tabaktaki kolajenin tamamı emilmiyor.
+
+Normal beslenen biri ne kadar alıyor? [ABD beslenme verileriyle yapılan bir hesaplamada](https://pubmed.ncbi.nlm.nih.gov/31096622/) sosis ve benzeri işlenmiş et yemeyenlerin günlük kolajeni kadınlarda 3,3, erkeklerde 5,3 gram çıktı. İşlenmiş etleri çok yiyenlerde sayı çok daha yüksekti; bu, sosisi sağlıklı bir kolajen kaynağı yapmaz. Yazarlardan biri kolajen takviyesi üreten bir firmaya danışmanlık veriyor, sonuç bu bilgiyle okunmalı.
+
+### Kolajen hangi balıkta var?
+
+Bütün balıklarda var, çünkü hepsinin derisi ve kılçığı kolajen dokusundan yapılmıştır. Belirleyici olan türden çok, balığın derisiyle yenip yenmediğidir. Japon çalışmasında derili yılan balığının öne çıkması da bunu düşündürüyor. Hamsi, sardalya, somon ve levreği eşit porsiyonda karşılaştıran güvenilir bir tabloya rastlamadık; "en çok kolajen somonda" gibi sıralamalar bu yüzden temkinle okunmalı. Hamsi ve sardalya küçük kılçığı ve derisiyle yenebildiği için pratik seçeneklerdir.
+
+### Tip 1 ve tip 3 kolajen hangi besinlerde bulunur?
+
+Tipler, kolajenin vücutta hangi dokuda durduğunu anlatır. [Cleveland Clinic'e göre](https://my.clevelandclinic.org/health/articles/23089-collagen) tip 1 deri, kemik ve tendonda, tip 2 kıkırdakta, tip 3 kas, atardamar ve organlarda bulunur. Hayvan dokusunda da dağılım benzer olduğundan deri ve tendon ağırlıkla tip 1, kıkırdak tip 2 sağlar; et parçalarında tip 3 de vardır. Sindirimde hepsi küçük parçalara ayrıldığı için tip 2 yemek eklem kıkırdağına, tip 1 yemek cilde yönelmez.
 
 ## Yediğimiz kolajen doğrudan cilde mi gider?
 
@@ -54,15 +78,15 @@ Bu, proteinli besinlerin önemsiz olduğu anlamına gelmez. [MedlinePlus protein
 
 [2019 tarihli küçük bir insan çalışması](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2019.00163/full), 15 sağlıklı ve aktif erkekte süt proteinleri, kolajen kaynakları ve kemik suyu tüketimi sonrasındaki kan amino asitlerini üç saat boyunca izledi. Kaynaklara göre glisin ve lösin yanıtları farklıydı. Araştırmacılar kandaki artışın hedef dokuda ne ölçüde kullanılacağını ayrıca bilmek gerektiğini belirtti.
 
-Bu araştırma kırışıklık tedavisini veya eklem ağrısının düzelmesini ölçmedi. Katılımcıların özellikleri de sonucu bütün yaşlara ve hastalıklara genellemeyi sınırlar. Bir kan ölçümündeki değişiklikten “bu çorba cildi yeniler” sonucu çıkarılamaz. Hayvan veya laboratuvar bulguları da insanlarda kanıtlanmış klinik faydanın yerine konulmadı.
+Bu araştırma kırışıklık tedavisini veya eklem ağrısının düzelmesini ölçmedi. Katılımcıların özellikleri de sonucu bütün yaşlara ve hastalıklara genellemeyi sınırlar. Bir kan ölçümündeki değişiklikten “bu çorba cildi yeniler” sonucu çıkarılamaz.
 
-## Kemik suyu ve paça çorbası için neden tek bir miktar verilemiyor?
+## Kemik suyu ve paça çorbasında ne kadar kolajen var?
 
-Kullanılan hayvan dokusu, su miktarı ve hazırlama biçimi aynı değildir. [Harvard rehberi](https://nutritionsource.hsph.harvard.edu/collagen/), kemik suyunun amino asit içeriğinin kullanılan kemikler, pişirme süresi ve işleme göre değişebileceğini açıklar. Bu yüzden her tarif için geçerli bir “bir kase eşittir şu kadar kolajen” değeri kullanılamaz.
+Tek bir sayı yok. [Harvard rehberi](https://nutritionsource.hsph.harvard.edu/collagen/) bir fincan kemik suyunda jelatinden gelen proteini 5–10 gram olarak verir ve içeriğin kullanılan kemiğe, pişirme süresine ve işleme göre değiştiğini ekler. [Kemik sularını laboratuvarda ölçen bir çalışma](https://pubmed.ncbi.nlm.nih.gov/29893587/) da aynı yere vardı: tarifler arasında büyük fark vardı, standart tarifle hazırlananlarda kolajene özgü amino asitler 20 gramlık takviye dozundan belirgin biçimde azdı. Standart tariflerde ev yapımı örnekler hazır ürünlerden daha zengindi.
 
 Paça çorbası için de adından hareketle standart bir gram değeri hesaplanamaz. Evde hazırladığınız yemeğin kolajen miktarı ölçülmemişse, bunu kesin sayı gibi yazmamak gerekir. Soğuyunca kıvam alması da tek başına bir porsiyonun kolajen gramını veya sağlık etkisini gösteren ölçüm değildir.
 
-**Hazır üründe önce neye bakılır?** Porsiyon miktarına ve hangi besin öğesinin yazıldığına. [FDA'nın etiket okuma açıklaması](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label), miktarların belirtilen porsiyonla birlikte okunmasını vurgular. Burada ABD etiket kuralları Türkiye mevzuatı gibi sunulmuyor; kullanılan ilke, sayının neye ait olduğunu ayırmaktır.
+**Hazır üründe önce neye bakılır?** Porsiyon miktarına ve hangi besin öğesinin yazıldığına. [FDA'nın etiket okuma açıklaması](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label), miktarların belirtilen porsiyonla birlikte okunmasını vurgular.
 
 Örneğin etikette “porsiyonda 8 gram protein” yazdığını düşünün. Bu varsayımsal bilgi, “8 gram kolajen” demek değildir; toplam proteinin ne kadarının kolajenden geldiğini ayrıca bilmek gerekir. Paket üzerinde “kemik suyu” yazması eksik ölçüm bilgisini tamamlamaz.
 
@@ -84,10 +108,6 @@ Bunları bağ dokusu veya jelatinle aynı grupta değerlendirmeyin. Yumurta ve s
 
 Vücut kolajeni kendisi üretir. Bitkisel yiyeceklerde doğal kolajen bulunmaması, bitkisel beslenen kişinin kolajen üretemeyeceği anlamına gelmez. [MedlinePlus](https://medlineplus.gov/ency/article/002467.htm), gerekli proteini almak için hayvansal ürün tüketmenin zorunlu olmadığını belirtir. Baklagil, soya, kuruyemiş ve tahıllar farklı protein kaynaklarıdır. Bir üründe “bitkisel kolajen” yazıyorsa bunun gerçekten hangi bileşenleri anlattığını kontrol edin; isim tek başına içerik değildir.
 
-### En çok kolajen hangi balıkta veya çorbada var?
-
-Bu rehberde okunan kaynaklar, eşit porsiyon ve aynı yöntemle bütün türleri karşılaştıran bir sıralama sunmuyor. Bu nedenle bir balığı veya tarifi birinci ilan etmiyoruz. Kaynak hayvan, kullanılan doku, porsiyon ve hazırlama bilgileri olmadan yapılan gram karşılaştırması güvenilir değildir.
-
 ### Besin seçmek, ciltteki değişikliği değerlendirmek için yeterli mi?
 
 Hayır. Cilt görünümünün değişmesi tek başına bir kolajen eksikliği tanısı değildir; kolajen düzeyi tahlille de ölçülemez ([kolajen eksikliği belirtileri](/blog/kolajen-eksikligi-belirtileri) yazısında anlatılıyor). Görünüm, güneş maruziyeti ve takviye araştırmalarının farklı sorularını [ciltte kollajen kaybı rehberinde](/blog/ciltte-kollajen-kaybi) ayrı ele alıyoruz. Süren eklem ağrısı, belirgin güç kaybı veya istemsiz kilo kaybını yalnızca kolajene bağlayıp besin değişikliğiyle geçiştirmeyin.
@@ -101,4 +121,7 @@ Kısa özet: Yiyeceğin kolajen içerip içermediğini, hangi besin öğelerini 
 - [NIH ODS: C vitamini tüketici bilgi formu](https://ods.od.nih.gov/factsheets/VitaminC-Consumer/)
 - [MedlinePlus: Beslenmede protein](https://medlineplus.gov/ency/article/002467.htm)
 - [Alcock ve ark., 2019: Süt ve kolajen proteinlerinden sonra kan amino asitleri, insan çalışması](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2019.00163/full)
+- [Asai ve ark., 2019: Japon yemeklerindeki etin kolajen miktarı ve kandaki kolajen peptitleri](https://pubmed.ncbi.nlm.nih.gov/30784272/)
+- [Alcock, Shaw ve Burke, 2019: Kemik suyunun kolajen öncülü amino asit içeriği](https://pubmed.ncbi.nlm.nih.gov/29893587/)
+- [Paul, Leser ve Oesser, 2019: Beslenmede kolajen miktarı ve amino asit dengesi](https://pubmed.ncbi.nlm.nih.gov/31096622/)
 - [FDA: Besin etiketi ve porsiyon bilgisi](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label)

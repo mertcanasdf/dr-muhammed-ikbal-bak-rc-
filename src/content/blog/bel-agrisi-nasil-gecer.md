@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/gunluk-yuruyus-sagligi.webp"
 ---
 
-**Bel ağrısı**, kaburgaların alt kenarı ile kalça arasındaki bölgede hissedilen ağrıdır. Ani başlayan (akut) bel ağrısının çoğu günler ya da birkaç hafta içinde kendiliğinden düzelir; bu süreçte yatak istirahati yerine hafif hareketle günlük işlere devam etmek, ısı uygulaması ve gerekirse ağrıyı hafifleten yöntemler öne çıkar. Ağrı birkaç haftada düzelmiyorsa ya da aşağıdaki uyarı belirtilerinden biri varsa nedenin ayrıca değerlendirilmesi gerekir.
+**Bel ağrısı**, [kaburgaların alt kenarı ile kalça arasındaki bölgede](/blog/bel-cevresi-nasil-olculur) hissedilen ağrıdır. Ani başlayan (akut) bel ağrısının çoğu günler ya da birkaç hafta içinde kendiliğinden düzelir; bu süreçte yatak istirahati yerine hafif hareketle günlük işlere devam etmek, ısı uygulaması ve gerekirse ağrıyı hafifleten yöntemler öne çıkar. Ağrı birkaç haftada düzelmiyorsa ya da aşağıdaki uyarı belirtilerinden biri varsa nedenin ayrıca değerlendirilmesi gerekir.
 
 ## Bel ağrısı nedir, ne kadar yaygındır?
 

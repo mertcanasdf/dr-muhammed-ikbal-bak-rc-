@@ -60,7 +60,7 @@ Kilo verirken de uyandıktan sonraki 1–2 saat iyi bir başlangıç noktası. A
 
 - **Aynı kaloride saat dağılımı kiloyu değiştirmedi.** [30 kişilik çapraz bir deneyde](https://pubmed.ncbi.nlm.nih.gov/36087576/) katılımcılar dört hafta kalorinin yüzde 45'ini kahvaltıda, dört hafta da akşam yemeğinde aldı. Kilo kaybı ve enerji harcaması aynı çıktı. Büyük kahvaltı döneminde ise insanlar belirgin biçimde daha az acıktı.
 - **Uzun çalışmalarda erken yemek küçük bir avantaj gösterdi.** En az 12 haftalık denemeleri toplayan [2024 tarihli meta-analizde](https://pubmed.ncbi.nlm.nih.gov/39485353/) kaloriyi günün erken saatlerine kaydıranlar ortalama 1,75 kg daha fazla verdi. Yazarlar farkı küçük, çalışmaların çoğunu da yanlılık riski yüksek buldu.
-- **Alışkanlığı olmayana kahvaltı eklemek zayıflatmadı.** [13 denemeyi inceleyen BMJ derlemesinde](https://pubmed.ncbi.nlm.nih.gov/30700403/) kahvaltı eden gruplar günde ortalama 260 kalori fazla aldı, kahvaltıyı atlayanlar 0,44 kg daha hafifti. Çalışmalar kısa ve düşük kaliteliydi.
+- **Kahvaltı eklemek kendi başına zayıflatmadı.** [13 denemeyi inceleyen BMJ derlemesinde](https://pubmed.ncbi.nlm.nih.gov/30700403/) kahvaltı eden gruplar günde ortalama 260 kalori fazla aldı, kahvaltıyı atlayanlar 0,44 kg daha hafifti. Çalışmalar kısa ve düşük kaliteliydi.
 
 Bunları günlük karara çevirirsek: Sabah yediğinizde öğleden sonra atıştırmanız azalıyorsa kahvaltı diyetinizde işe yarıyor demektir. Sabah iştahınız yoksa ve geç yediğinizde akşam fazla kaçırmıyorsanız, kahvaltıyı sırf "metabolizma açılsın" diye erkene almak size kalori dışında bir şey katmayabilir.
 

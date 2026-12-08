@@ -44,7 +44,7 @@ Yoğurt, turşu ve boza gibi diğer mayalı besinlerin genel çerçevesini [ferm
 İkisi de olur. Aç karna içmenin tok karna içmekten daha yararlı olduğuna dair bir kanıt yok. Seçimi belirleyen şey vücudunuzun tepkisi olmalı:
 
 - **Aç karna rahat ediyorsanız:** Sabah ilk iş içmek, alışkanlığı sürdürmeyi kolaylaştırabilir. Bazı kişiler aç karna ekşi bir içecekten sonra mide yanması ya da bulantı hisseder; bu durumda zorlamaya gerek yok.
-- **Yemekle birlikte:** Kahvaltıda ya da öğle yemeğinde ayran yerine kefir tercih etmek, onu ayrı bir "kür" gibi düşünmekten daha sürdürülebilir olabilir.
+- **Yemekle birlikte:** Kahvaltıda ya da öğle yemeğinde ayran yerine kefir tercih etmek, onu ayrı bir "kür" gibi düşünmekten daha sürdürülebilir olabilir. Sabah öğününün saatini merak ediyorsanız [kahvaltı ne zaman yapılmalı](/blog/kahvalti-ne-zaman-yapilmali) yazısına bakabilirsiniz.
 - **Ara öğünde:** Bir avuç kuruyemiş ya da meyveyle birlikte doyurucu bir ara öğün oluşturabilir.
 
 Laktozu sindirmekte zorlananlar için de aç karna içmek bir avantaj sağlamaz; aşağıda anlatılan çalışmada katılımcılar kefiri 12 saatlik açlıktan sonra içti ve buna rağmen süte göre daha rahat sindirdi. Bu, kefirin aç karna da tolere edilebildiğini gösterir, aç karna içilmesi gerektiğini değil.

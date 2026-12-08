@@ -50,7 +50,7 @@ relatedArticles:
 | Yemek yemeden fazla alkol alınması | Şeker dengesini ve erken belirtilerin fark edilmesini etkileyebilir |
 | Hastalık nedeniyle yiyememe veya besini tutamama | Olağan beslenme ile tedavi planı arasındaki ilişki değişebilir |
 
-Bu durumlar bir arada da bulunabilir. Bir düşüklüğü yalnız son yenilen yiyeceğe bağlamak, ilaç veya hareket değişikliğini gözden kaçırabilir. İlaç adını, kullanılan zamanı ve o gün değişen koşulları mevcut kayıtla birlikte ele almak daha açıklayıcıdır. Dozu kendiniz azaltmayın, artırmayın veya ilacı kesmeyin.
+Bu durumlar bir arada da bulunabilir. Bir düşüklüğü yalnız son yenilen yiyeceğe bağlamak, ilaç veya hareket değişikliğini gözden kaçırabilir. İlaç adını, kullanılan zamanı ve o gün değişen koşulları mevcut kayıtla birlikte ele almak daha açıklayıcıdır. Dozu kendiniz azaltmayın, artırmayın veya ilacı kesmeyin. Sabah öğününü geciktirmenin kimler için sorun olabileceğini [kahvaltı ne zaman yapılmalı](/blog/kahvalti-ne-zaman-yapilmali) yazısında ayrıca ele aldık.
 
 ## Diyabet olmadan da kan şekeri düşer mi?
 

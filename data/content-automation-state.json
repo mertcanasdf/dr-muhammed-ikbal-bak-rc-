@@ -3496,6 +3496,27 @@
         "urlCount": 1,
         "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
       }
+    },
+    {
+      "day": "2026-12-08",
+      "slug": "kahvalti-ne-zaman-yapilmali",
+      "sourceArticleSha256": "0f9a21401d65ea43c41be2de2b4aae9323a079984d4cfc3b6784e46d2b712c34",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/kahvalti-ne-zaman-yapilmali",
+        "htmlTitle": "Kahvaltı Ne Zaman Yapılmalı? Diyette En Uygun Saat",
+        "metaDescription": "Kahvaltı ne zaman yapılmalı, diyette en geç saat kaç? Uyanma saatine göre tablo, geç kahvaltının kilo ve kan şekeriyle ilişkisi ve istisnalar.",
+        "headline": "Kahvaltı Ne Zaman Yapılmalı? Diyette, Diyabette ve Geç Kalkınca",
+        "datePublished": "2026-12-08",
+        "dateModified": "2026-12-08",
+        "wordCount": 1311,
+        "bodyTextSha256": "c8425c20f2f78d6365badc6ed9e7f7e3f195ac3d165d25c64df9dcbb7d57f40a",
+        "htmlSha256": "01e0f5954e89a12fd99983021f041889ad939e12c17e886fd7118dcf426eaccb"
+      },
+      "commit": "8593f44ff3e3f2bd9b98c8753b5a0b8fc522575b",
+      "parent": "984a2b4f86b7c1634badc71def2bfc079100dc62",
+      "preparedAt": "2026-12-08T10:10:33.419Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-08T10:10:36.771Z"
     }
   ],
   "ctrChanges": [

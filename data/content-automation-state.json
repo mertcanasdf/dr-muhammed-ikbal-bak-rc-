@@ -3403,8 +3403,15 @@
       "commit": "2cb39bab442e7e1909658765b3dea9a334b72eb7",
       "parent": "46ce8c6bb80d032d8e0a127b8717c69780b8c107",
       "preparedAt": "2026-12-01T10:11:35.941Z",
-      "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-01T10:11:39.309Z"
+      "status": "live_verified",
+      "pushedAt": "2026-12-01T10:11:39.309Z",
+      "liveVerifiedAt": "2026-12-08T06:23:47.139Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
     },
     {
       "day": "2026-12-01",
@@ -3424,8 +3431,15 @@
       "commit": "b5b13c4b350186ff02828735b31194837a4b9440",
       "parent": "2cb39bab442e7e1909658765b3dea9a334b72eb7",
       "preparedAt": "2026-12-01T14:15:31.798Z",
-      "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-01T14:15:35.367Z"
+      "status": "live_verified",
+      "pushedAt": "2026-12-01T14:15:35.367Z",
+      "liveVerifiedAt": "2026-12-08T06:23:48.840Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
     },
     {
       "day": "2026-12-07",
@@ -3473,8 +3487,15 @@
       "commit": "984a2b4f86b7c1634badc71def2bfc079100dc62",
       "parent": "0194102ada4ba5bf76cb139e63d4f80f7dbd2b37",
       "preparedAt": "2026-12-08T06:23:14.991Z",
-      "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-08T06:23:18.212Z"
+      "status": "live_verified",
+      "pushedAt": "2026-12-08T06:23:18.212Z",
+      "liveVerifiedAt": "2026-12-08T06:30:33.974Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
     }
   ],
   "ctrChanges": [

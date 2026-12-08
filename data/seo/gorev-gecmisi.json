@@ -2217,5 +2217,37 @@
     "topic": "dudak dolgusu nasıl erir evde",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-08",
+    "type": "sorgu-optimizasyonu",
+    "slug": "hyaluronik-asit-faydalari",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-08",
+    "type": "sorgu-optimizasyonu",
+    "slug": "ogle-uykusu-nasil-birakilir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-08",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kolajen-hangi-yiyeceklerde-var",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-08",
+    "type": "sorgu-optimizasyonu",
+    "slug": "bel-cevresi-nasil-olculur",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-08",
+    "type": "yeni-yazi",
+    "slug": "demir-eksikligi-leke-yapar-mi",
+    "topic": "demir eksikliği leke yapar mı",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

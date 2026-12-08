@@ -68,7 +68,7 @@ Güneş lekesi tek bir tatilde değil, **yıllar içinde** oluşur. Genellikle o
 | Yüzeyi pürüzlü, "yapıştırılmış gibi" duran kahverengi kabarıklık | Seboreik keratoz | Dokunulduğunda kabarık ve mumsu hissedilir |
 | Rengi karışık, kenarı düzensiz, değişen leke | Melanom dahil incelenmesi gereken lezyonlar | Değişim ve farklılık uyarı işaretidir |
 
-DermNet, ayırıcı tanıda seboreik keratoz, pigmentli aktinik keratoz ve yerinde (in situ) melanom gibi durumları sayar; tanının çoğu zaman muayene ve dermatoskopla konduğunu, şüphede biyopsi yapıldığını belirtir. Melazmanın kendine özgü yaklaşımı için [niacinamide yazımızdaki](/blog/niacinamide-zararlari) çalışma özetine göz atabilirsiniz.
+DermNet, ayırıcı tanıda seboreik keratoz, pigmentli aktinik keratoz ve yerinde (in situ) melanom gibi durumları sayar; tanının çoğu zaman muayene ve dermatoskopla konduğunu, şüphede biyopsi yapıldığını belirtir. Melazmanın kendine özgü yaklaşımı için [niacinamide yazımızdaki](/blog/niacinamide-zararlari) çalışma özetine göz atabilirsiniz; tahlilinde ferritini ya da B12'si düşük çıkanlar için [demir eksikliği leke yapar mı](/blog/demir-eksikligi-leke-yapar-mi) sorusunu ayrıca yanıtladık.
 
 ## Güneş lekesi kendiliğinden geçer mi? Ne zaman geçer?
 

@@ -3454,6 +3454,27 @@
         "urlCount": 1,
         "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
       }
+    },
+    {
+      "day": "2026-12-08",
+      "slug": "demir-eksikligi-leke-yapar-mi",
+      "sourceArticleSha256": "a1a05dfd0970b27a3c80c3df173821b0bf383361e5eb8b5d7cb8f6645baaf73f",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/demir-eksikligi-leke-yapar-mi",
+        "htmlTitle": "Demir Eksikliği Leke Yapar mı? B12 ve Ferritin İlişkisi",
+        "metaDescription": "Demir eksikliği ciltte leke yapar mı, B12 eksikliği hangi bölgeleri koyulaştırır? Melazma araştırmaları, leke rengine göre olası nedenler ve tahlilin yeri.",
+        "headline": "Demir Eksikliği Leke Yapar mı? Ferritin, B12 ve Cilt Lekeleri",
+        "datePublished": "2026-12-08",
+        "dateModified": "2026-12-08",
+        "wordCount": 1391,
+        "bodyTextSha256": "49c78d2732a01cd16e00aee1ec78ac944aa94d55b512e993b84c462dfbab2172",
+        "htmlSha256": "e126638170bc10a3d62ee5620d7601237dca7ecebcc2020bde5e7f8453581719"
+      },
+      "commit": "984a2b4f86b7c1634badc71def2bfc079100dc62",
+      "parent": "0194102ada4ba5bf76cb139e63d4f80f7dbd2b37",
+      "preparedAt": "2026-12-08T06:23:14.991Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-08T06:23:18.212Z"
     }
   ],
   "ctrChanges": [

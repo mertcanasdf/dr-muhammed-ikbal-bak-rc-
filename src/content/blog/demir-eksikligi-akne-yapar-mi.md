@@ -74,7 +74,7 @@ Tablodaki ilişkilerin hiçbiri, kan değeri normal olan birinde takviyenin sivi
 
 ## Demir eksikliği ciltte nasıl belirti verir?
 
-Demir eksikliğinin cilde yansıması sivilce değil, başka işaretlerdir. [NHS'ye göre](https://www.nhs.uk/conditions/iron-deficiency-anaemia/) sık belirtiler yorgunluk, nefes darlığı, çarpıntı, baş ağrısı ve ciltte her zamankinden belirgin solukluktur. Daha seyrek olarak kaşıntı, saç dökülmesi, dilde ağrı, ağız köşelerinde çatlak ve yara, kaşık biçiminde içe çöken tırnaklar görülebilir. Akne bu listede yer almaz.
+Demir eksikliğinin cilde yansıması sivilce değil, başka işaretlerdir. [NHS'ye göre](https://www.nhs.uk/conditions/iron-deficiency-anaemia/) sık belirtiler yorgunluk, nefes darlığı, çarpıntı, baş ağrısı ve ciltte her zamankinden belirgin solukluktur. Daha seyrek olarak kaşıntı, saç dökülmesi, dilde ağrı, ağız köşelerinde çatlak ve yara, kaşık biçiminde içe çöken tırnaklar görülebilir. Akne bu listede yer almaz; koyu lekeler de öyle, ama ferritin ile melazma arasındaki tartışmalı ilişkiyi [demir eksikliği leke yapar mı](/blog/demir-eksikligi-leke-yapar-mi) yazısında inceledik.
 
 ## Sivilce ve demir eksikliği birlikteyse neye bakılır?
 

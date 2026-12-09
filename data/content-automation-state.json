@@ -3538,6 +3538,27 @@
       "preparedAt": "2026-12-09T07:23:19.092Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-09T07:23:22.351Z"
+    },
+    {
+      "day": "2026-12-09",
+      "slug": "tiroid-kanseri-nedir",
+      "sourceArticleSha256": "8f34cb22a25a2c1e97aa9f7826ceeed3bac93fcf63270c10e700b6d74889944f",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/tiroid-kanseri-nedir",
+        "htmlTitle": "Tiroid Kanseri Nedir? Türleri, Belirtileri, Seyri",
+        "metaDescription": "Tiroid kanseri nedir, hangi türleri var, ilk belirtisi ne olur? Nodül ayrımı, risk etkenleri, teşhis yolları ve evreye göre sağkalım verileri tek yerde.",
+        "headline": "Tiroid Kanseri Nedir? Türleri, Belirtileri ve Seyri",
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "wordCount": 1369,
+        "bodyTextSha256": "f72a48ddd389269ffa8ed75f4c8d86c2cbde3d56177f6d823464bb3739bb3f16",
+        "htmlSha256": "cfa5f7f2ef55bef40c17c3b09333407057a2ec2bb10f7b40d33ed8976d678f51"
+      },
+      "commit": "40448dbbc6f621aa400c627289fe23955b3c284c",
+      "parent": "3c46788de4b7dbbf9686f6d4529c821b7e303fc7",
+      "preparedAt": "2026-12-09T14:10:23.369Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-09T14:10:27.762Z"
     }
   ],
   "ctrChanges": [

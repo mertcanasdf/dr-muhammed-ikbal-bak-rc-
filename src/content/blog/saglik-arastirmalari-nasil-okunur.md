@@ -64,6 +64,8 @@ Bir kan değeri, molekül seviyesi veya biyolojik yaş puanı değişmiş olabil
 
 Bu nedenle [NMN ve NAD](/blog/nmn-nad-yaslanma) ya da [senolitik yaklaşımlar](/blog/senolitik-tedaviler-cilt-genclesmesi-zombi-hucreler) hakkında okurken, mekanizma ile insanlarda ölçülmüş yararı ayrı notlara yazmak kullanışlıdır.
 
+Kanser istatistiklerinde sık geçen "beş yıllık göreli sağkalım" da kişisel bir öngörü değil, bir grubun ortalamasıdır; bu oranın türe ve evreye göre nasıl değiştiğini [tiroid kanseri yazısında](/blog/tiroid-kanseri-nedir) örnekle gösterdik.
+
 ## 5. Etki ne kadar büyük, tahmin ne kadar belirsiz?
 
 Yalnız “anlamlı bulundu” ifadesi yeterli değildir. Etkinin büyüklüğü ve güven aralığıyla birlikte yorumlanması gerekir. İstatistiksel olarak dikkat çekici bir fark, günlük yaşamda fark edilir bir yarar olmayabilir. Sonuçlar kısmındaki tabloya bakın; başlıktaki yüzde hangi karşılaştırmadan geliyor? [NCCIH sonuçları okuma rehberi](https://www.nccih.nih.gov/health/know-science/how-to-make-sense-of-a-scientific-journal-article/results).

@@ -2257,5 +2257,37 @@
     "topic": "kahvaltı ne zaman yapılmalı",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-09",
+    "type": "sorgu-optimizasyonu",
+    "slug": "gidi-nasil-gider",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-09",
+    "type": "sorgu-optimizasyonu",
+    "slug": "ferritin-nasil-yukseltilir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-09",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kalp-hizi-degiskenligi-kac-olmali",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-09",
+    "type": "sorgu-optimizasyonu",
+    "slug": "bazal-metabolizma-nasil-hesaplanir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-09",
+    "type": "yeni-yazi",
+    "slug": "retinol-ne-zaman-etki-eder",
+    "topic": "retinol ne zaman etki eder",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

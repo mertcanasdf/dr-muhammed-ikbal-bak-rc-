@@ -55,7 +55,7 @@ Topikal retinoidler cilt hücrelerinin yenilenme hızını artırır, gözenekle
 
 Güneşe bağlı yaşlanmada en güçlü kanıt tretinoine aittir. 1988'de yayımlanan çift kör, plasebo kontrollü bir çalışmada topikal tretinoin kullananlarda ince çizgi ve pürüzlülükte belirgin iyileşme görüldü ([Weiss ve ark., 1988](https://pubmed.ncbi.nlm.nih.gov/3336176/)). [Mukherjee ve arkadaşlarının derlemesi](https://pubmed.ncbi.nlm.nih.gov/18046911/), retinol gibi kozmetik formların da daha hafif etkiler gösterebildiğini, ancak bu formlarla yapılan çalışmaların daha az olduğunu belirtir.
 
-Sonuç zaman alır. [MedlinePlus'ın tretinoin bilgisine](https://medlineplus.gov/druginfo/meds/a682437.html) göre aknede iyileşme 2–3 haftada başlayabilir, bazen 6 haftadan uzun sürer; ince çizgilerde değişim 3–4 ay, kimi zaman 6 ay sürebilir. Adapalen için tam etki [8–12 hafta ya da daha uzun](https://medlineplus.gov/druginfo/meds/a604001.html) sürebilir. Daha fazla ürün sürmek bu süreyi kısaltmaz, tahrişi artırır.
+Sonuç zaman alır. [MedlinePlus'ın tretinoin bilgisine](https://medlineplus.gov/druginfo/meds/a682437.html) göre aknede iyileşme 2–3 haftada başlayabilir, bazen 6 haftadan uzun sürer; ince çizgilerde değişim 3–4 ay, kimi zaman 6 ay sürebilir. Adapalen için tam etki [8–12 hafta ya da daha uzun](https://medlineplus.gov/druginfo/meds/a604001.html) sürebilir. Daha fazla ürün sürmek bu süreyi kısaltmaz, tahrişi artırır. Kozmetik retinolde çalışmaların hangi haftada ne ölçtüğünü [retinol ne zaman etki eder](/blog/retinol-ne-zaman-etki-eder) yazısında hafta hafta topladık.
 
 ## Reçeteli ve reçetesiz retinoidler
 

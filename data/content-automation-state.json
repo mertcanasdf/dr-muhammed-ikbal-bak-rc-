@@ -3517,6 +3517,27 @@
       "preparedAt": "2026-12-08T10:10:33.419Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-08T10:10:36.771Z"
+    },
+    {
+      "day": "2026-12-09",
+      "slug": "retinol-ne-zaman-etki-eder",
+      "sourceArticleSha256": "aab6de5a596926287ce4ce0514a9b6b3a9fdac928d2bec6c0984a27f672f74ec",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/retinol-ne-zaman-etki-eder",
+        "htmlTitle": "Retinol Ne Zaman Etki Eder? Hafta Hafta Beklenti",
+        "metaDescription": "Retinol ne zaman etki eder, ilk sonuç kaçıncı haftada görülür? Klinik çalışmalara göre zaman çizelgesi, cilde nasıl etki ettiği ve sonuç gelmeme nedenleri.",
+        "headline": "Retinol Ne Zaman Etki Eder? Hafta Hafta Ne Beklenir",
+        "datePublished": "2026-12-09",
+        "dateModified": "2026-12-09",
+        "wordCount": 1280,
+        "bodyTextSha256": "d4870805bb2ee22173709d2bce4f372070f1631cf499f2abd88ca682591b30f9",
+        "htmlSha256": "6a374e89ec10ac4066f8969a05979eed71845a37174aea92e869060abea02f37"
+      },
+      "commit": "8b2024e9cf5d433c45d0c668526e68c9db6fec1f",
+      "parent": "b13b68e2b462822695e0dd63004916d6b6546d7e",
+      "preparedAt": "2026-12-09T07:23:19.092Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-09T07:23:22.351Z"
     }
   ],
   "ctrChanges": [

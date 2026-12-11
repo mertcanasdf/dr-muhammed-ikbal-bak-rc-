@@ -34,12 +34,13 @@ export function trackKeywords() {
   const today = trDay();
   const d28 = byQuery(gsc.queryPage), d7 = byQuery(gsc.queryPage7 ?? []);
 
-  // Bir hafta (6–8 gün) önceki anlık görüntü; yoksa en eski görüntü (en az 3 gün önce).
+  // Bir hafta (6–8 gün) önceki anlık görüntü; yoksa 7 güne en yakın olan (en az 3 gün önce).
   const dir = path.join(DATA, 'gunluk');
   const snaps = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.json')).sort() : [];
   const dayOf = (f) => f.replace('.json', '');
   const old = snaps.filter((f) => { const d = daysBetween(dayOf(f), today); return d >= 6 && d <= 8; }).pop()
-    ?? snaps.filter((f) => daysBetween(dayOf(f), today) >= 3)[0];
+    ?? snaps.filter((f) => daysBetween(dayOf(f), today) >= 3) // ölçüm atlanan haftada 7 güne en yakın ölçüm (eşitse eskisi)
+      .sort((x, y) => Math.abs(daysBetween(dayOf(x), today) - 7) - Math.abs(daysBetween(dayOf(y), today) - 7))[0];
   const prev7 = old ? byQuery(readJson(path.join(dir, old)).queryPage7) : new Map();
   // İlk görülme: sorgunun yer aldığı en eski anlık görüntü.
   const firstSeen = new Map();

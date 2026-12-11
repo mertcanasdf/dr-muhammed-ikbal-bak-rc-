@@ -52,6 +52,8 @@ Aşağıdaki tablo, en sık dile getirilen faydaları dayandıkları kanıtla bi
 | Kaygı ve depresif belirtileri hafifletir | 5–6 küçük çalışma: belirgin düşüş, ama sonuçlar arasında büyük fark | Sınırlı |
 | Duruşu düzeltir | Çalışmalar küçük ve ölçümler farklı | Sınırlı |
 
+Duruş için hangi hareketlerin işe yaradığını ve değişimin kaç haftada görüldüğünü [postür nasıl düzeltilir](/blog/postur-nasil-duzeltilir) yazısında ayrıca inceledik.
+
 ### Pilates bel ağrısına iyi gelir mi?
 
 Bu sorunun en derli toplu yanıtı bir Cochrane derlemesinde. [Cochrane'in 2015 tarihli derlemesi](https://www.cochrane.org/CD010265/BACK_pilates-for-low-back-pain), belirgin bir nedeni olmayan bel ağrısı yaşayan 510 yetişkini kapsayan 10 çalışmayı inceledi. Pilates, broşür vermek ya da hiçbir şey yapmamak gibi asgari müdahalelere kıyasla ağrıyı ve günlük işlerdeki kısıtlılığı hem kısa vadede hem 3–12 ay içinde azalttı. Ama başka egzersizlerle kıyaslandığında net bir üstünlüğü görülmedi.

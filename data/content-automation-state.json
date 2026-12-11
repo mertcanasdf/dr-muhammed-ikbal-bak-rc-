@@ -3536,8 +3536,15 @@
       "commit": "8b2024e9cf5d433c45d0c668526e68c9db6fec1f",
       "parent": "b13b68e2b462822695e0dd63004916d6b6546d7e",
       "preparedAt": "2026-12-09T07:23:19.092Z",
-      "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-09T07:23:22.351Z"
+      "status": "live_verified",
+      "pushedAt": "2026-12-09T07:23:22.351Z",
+      "liveVerifiedAt": "2026-12-11T16:05:51.135Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
     },
     {
       "day": "2026-12-09",
@@ -3557,8 +3564,15 @@
       "commit": "40448dbbc6f621aa400c627289fe23955b3c284c",
       "parent": "3c46788de4b7dbbf9686f6d4529c821b7e303fc7",
       "preparedAt": "2026-12-09T14:10:23.369Z",
-      "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-09T14:10:27.762Z"
+      "status": "live_verified",
+      "pushedAt": "2026-12-09T14:10:27.762Z",
+      "liveVerifiedAt": "2026-12-11T16:05:52.689Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
     },
     {
       "day": "2026-12-11",
@@ -3580,6 +3594,27 @@
       "preparedAt": "2026-12-11T16:00:41.494Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-11T16:00:45.625Z"
+    },
+    {
+      "day": "2026-12-11",
+      "slug": "postur-nasil-duzeltilir",
+      "sourceArticleSha256": "11fc91f52cfe790e94442b99bbcf6a2e66fa24d2cb054ab77f480ad9389c436d",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/postur-nasil-duzeltilir",
+        "htmlTitle": "Postür Nasıl Düzeltilir? Duruş Testi ve 6 Egzersiz",
+        "metaDescription": "Postür nasıl düzeltilir, kaç haftada düzelir? Duvar testi, sırt ve boyun için 6 egzersiz, haftalık plan ve dik duruş korsesi hakkında araştırma sonuçları.",
+        "headline": "Postür Nasıl Düzeltilir? Evde Duruş Testi ve 6 Egzersiz",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "wordCount": 1251,
+        "bodyTextSha256": "81f1e242bf61d28ae0025514b3a880897569f7c21f519ae083c5c9a9eff155a0",
+        "htmlSha256": "f56e4263b31095be85ed058e07aa23dcf582183307843cec9da3adc8623a82c7"
+      },
+      "commit": "cbbca2d868eb6bfe489b12c7e57a621de993e3cf",
+      "parent": "5615d401bf11d5d00d0be3f9bb1f862084b4babf",
+      "preparedAt": "2026-12-11T16:05:23.413Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-11T16:05:26.264Z"
     }
   ],
   "ctrChanges": [

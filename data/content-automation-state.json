@@ -3559,6 +3559,27 @@
       "preparedAt": "2026-12-09T14:10:23.369Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-09T14:10:27.762Z"
+    },
+    {
+      "day": "2026-12-11",
+      "slug": "ignesiz-mezoterapi-zararlari",
+      "sourceArticleSha256": "653d2a2ed394648474bc6102d2ebfd55f501b4b3759bf7bb0f0cd5e9facf4c83",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/ignesiz-mezoterapi-zararlari",
+        "htmlTitle": "İğnesiz Mezoterapi Zararları, Faydaları ve Kanıtlar",
+        "metaDescription": "İğnesiz mezoterapi zararları neler, ne işe yarar? Kızarıklıktan cilt yanığına yan etkiler, kimlere uygun olmadığı ve iğneli yöntemle farkı kaynaklarıyla.",
+        "headline": "İğnesiz Mezoterapi Zararları ve Faydaları: Kanıtlar Ne Diyor?",
+        "datePublished": "2026-12-11",
+        "dateModified": "2026-12-11",
+        "wordCount": 1325,
+        "bodyTextSha256": "3931e9ce4c40cd65a5394f322547e2aef738a971b1ee5a22042a88abf41bfc61",
+        "htmlSha256": "148bdc149b0431bc4265a41527e505586a5f5f6bf9f94ff8644b2d99dea86859"
+      },
+      "commit": "5615d401bf11d5d00d0be3f9bb1f862084b4babf",
+      "parent": "40448dbbc6f621aa400c627289fe23955b3c284c",
+      "preparedAt": "2026-12-11T16:00:41.494Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-11T16:00:45.625Z"
     }
   ],
   "ctrChanges": [

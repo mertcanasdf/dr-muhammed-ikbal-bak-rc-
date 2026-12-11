@@ -2305,5 +2305,37 @@
     "topic": "tiroid kanseri nedir",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-11",
+    "type": "sorgu-optimizasyonu",
+    "slug": "dudak-dolgusu-nasil-yapilir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-11",
+    "type": "yazi-genisletme",
+    "slug": "kreatin-ve-yaslanma",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-11",
+    "type": "sorgu-optimizasyonu",
+    "slug": "c-vitamini-ne-zaman-icilir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-11",
+    "type": "sorgu-optimizasyonu",
+    "slug": "nabiz-neden-yukselir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-11",
+    "type": "yeni-yazi",
+    "slug": "ignesiz-mezoterapi-zararlari",
+    "topic": "iğnesiz mezoterapi zararları",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

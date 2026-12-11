@@ -138,7 +138,7 @@ Yapabilir. Renk koyulaşması FDA'nın saydığı seyrek yan etkiler arasındad�
 Gözenekleri kapatmaz. AAD geniş gözenekleri mikroiğnelemenin kullanıldığı sorunlar arasında sayar, ancak bu kullanımın kanıtı akne izine göre zayıftır.
 
 **Dermapen mi, mezoterapi mi?**
-Amaçları farklıdır. Dermapen deriyi uyarıp onarım başlatır; mezoterapi ise deriye bir madde vermeyi hedefler. İkisi bir arada yapıldığında FDA'nın birlikte kullanım uyarısı geçerlidir. Mezoterapinin etkisini ne zaman gösterdiğini [ayrı bir yazıda](/blog/mezoterapi-ne-zaman-etkisini-gosterir) inceledik.
+Amaçları farklıdır. Dermapen deriyi uyarıp onarım başlatır; mezoterapi ise deriye bir madde vermeyi hedefler. İkisi bir arada yapıldığında FDA'nın birlikte kullanım uyarısı geçerlidir. Mezoterapinin etkisini ne zaman gösterdiğini [ayrı bir yazıda](/blog/mezoterapi-ne-zaman-etkisini-gosterir) inceledik. Serumun iğne yerine elektrik akımıyla verildiği yöntemin yan etkileri için [iğnesiz mezoterapi zararları](/blog/ignesiz-mezoterapi-zararlari) yazısına bakabilirsiniz.
 
 ## Kaynaklar
 

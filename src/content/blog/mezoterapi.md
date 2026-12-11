@@ -49,7 +49,7 @@ Seanslar kişinin ihtiyacına göre genellikle birkaç hafta arayla 2–4 seans 
 
 ## Olası Yan Etkiler
 
-Enjeksiyon noktalarında kızarıklık, şişlik, küçük kabarcıklar ve morarma sık görülür ve genellikle birkaç gün içinde geçer. Steril olmayan koşullarda ya da denetimsiz ürünlerle yapılan uygulamalarda enfeksiyon (atipik mikobakteri enfeksiyonları dahil) bildirilmiştir. Bu nedenle onaylı ürünlerle ve hekim tarafından uygulanması önemlidir.
+Enjeksiyon noktalarında kızarıklık, şişlik, küçük kabarcıklar ve morarma sık görülür ve genellikle birkaç gün içinde geçer. Steril olmayan koşullarda ya da denetimsiz ürünlerle yapılan uygulamalarda enfeksiyon (atipik mikobakteri enfeksiyonları dahil) bildirilmiştir. Bu nedenle onaylı ürünlerle ve hekim tarafından uygulanması önemlidir. İğne yerine elektrik akımı ya da ultrason kullanan yöntemlerin riskleri farklıdır; bunları [iğnesiz mezoterapinin zararları ve faydaları](/blog/ignesiz-mezoterapi-zararlari) yazısında topladık.
 
 ---
 

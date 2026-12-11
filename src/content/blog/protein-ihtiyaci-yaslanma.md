@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/kas-kutlesi-ve-yaslanma.webp"
   - slug: "kreatin-ve-yaslanma"
     category: "Hareket"
-    title: "Kreatin ve Yaşlanma: Kas Gücü İçin Ne Kadar Kanıt Var?"
+    title: "Kreatin ve Yaşlanma: 50 Yaşından Sonra İşe Yarar mı, Böbreğe Zararlı mı?"
     image: "/assets/images/generated/articles/kreatin-ve-yaslanma.webp"
   - slug: "direnc-antrenmani-yaslanma"
     category: "Hareket"

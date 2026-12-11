@@ -1,15 +1,15 @@
 ---
-title: "Dudak Dolgusu Nasıl Yapılır? Adımlar, Kalıcılık ve Olası Zararlar"
-seoTitle: "Dudak Dolgusu Nasıl Yapılır? Süresi, Etkisi, Zararları"
+title: "Dudak Dolgusu Nasıl Yapılır, Kaç Ay Gider? Adımlar ve Olası Zararlar"
+seoTitle: "Dudak Dolgusu Nasıl Yapılır, Kaç Ay Gider? Zararları"
 date: 2026-11-10
-updated: 2026-11-10
-description: "Dudak dolgusu nasıl yapılır, etkisi ne zaman geçer? Uygulama adımlarını, şişliğin seyrini, olası zararları ve acil belirtileri kaynaklarla öğrenin."
+updated: 2026-12-11
+description: "Dudak dolgusu kaç ay gider, nasıl yapılır, kaç günde oturur? 6. ve 12. ayda etkinin kimlerde sürdüğünü, olası zararları ve acil belirtileri okuyun."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/dudak-dolgusu-nasil-yapilir.webp"
 readTime: "7 dk"
 takeaways:
   - "Dudak dolgusunda çoğunlukla hyaluronik asit jeli, ince iğne ya da kanülle dudak kenarına ve gövdesine küçük miktarlarda verilir; etki işlem bitince görülür."
-  - "AAD'ye göre hyaluronik asit dolgular 4–12 ay sürer; süre ürüne, miktara ve bölgeye göre değişir."
+  - "Dudak dolgusu genellikle 4–12 ay gider; çalışmalarda dolgunluk 6. ayda kişilerin %74'ünde, 12. ayda %46'sında sürüyordu."
   - "Şişlik ve morarma beklenen yan etkilerdir; dudak komplikasyonlarını tarayan bir derlemede en sık bildirilen sorun yumru (nodül) oldu, uçuk alevlenmesi ve dolgunun yer değiştirmesi de bildirildi."
   - "Olağandışı ağrı, enjeksiyon yakınında beyaz, gri ya da mavi renk değişikliği ve görme değişikliği acil değerlendirme gerektirir."
 relatedArticles:
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/hyaluronik-asit-faydalari.webp"
 ---
 
-Dudak dolgusu, çoğunlukla hyaluronik asit içeren yumuşak bir jelin ince bir iğne ya da ucu küt bir kanülle dudağın sınır çizgisine ve gövdesine küçük miktarlar halinde enjekte edilmesiyle yapılır. Bölge önce uyuşturulur, jel verildikten sonra hafif masajla şekil verilir; uygulama kısa sürer ve aynı gün günlük yaşama dönülebilir. Etki hemen görülür, ancak ilk günlerdeki şişlik nedeniyle son görünüm bir iki hafta sonra oturur.
+Dudak dolgusu, çoğunlukla hyaluronik asit içeren yumuşak bir jelin ince bir iğne ya da ucu küt bir kanülle dudağın sınır çizgisine ve gövdesine küçük miktarlar halinde enjekte edilmesiyle yapılır. Bölge önce uyuşturulur, jel verildikten sonra hafif masajla şekil verilir; uygulama kısa sürer ve aynı gün günlük yaşama dönülebilir. Etki hemen görülür, son görünüm bir iki hafta sonra oturur ve dolgu **genellikle 4 ile 12 ay gider**.
 
 Bu yazı uygulamanın kendisine odaklanır: adımlar, ne kadar kaldığı, işlemden sonraki günler ve dudak bölgesine özgü riskler. Dolgu maddelerinin genel sınıflaması için [dermal dolgu nedir](/blog/dermal-dolgu) yazısına bakabilirsiniz.
 
@@ -61,11 +61,34 @@ Uygulama hekimden hekime küçük farklar gösterse de genel akış şöyledir:
 
 İkisi de kullanılır. İğne, sınır çizgisi gibi ince ayrıntılarda daha hassas yerleştirme sağlar. Ucu küt kanül tek giriş noktasından daha geniş bir alanı tarar ve morarmayı azaltabilir. Hangisinin seçileceği hedefe ve uygulayıcının deneyimine bağlıdır; hiçbiri damar riskini tamamen ortadan kaldırmaz.
 
-## Dudak dolgusu ne kadar kalıcı, ne zaman geçer?
+## Dudak dolgusu kaç ay gider?
 
-AAD'ye göre hyaluronik asit dolguların etkisi 4 ile 12 ay sürer. Bu aralık geniştir; ürünün yoğunluğu, verilen miktar, uygulama bölgesi ve kişinin metabolizması süreyi değiştirir. Konuşma ve yemek sırasında sürekli hareket eden dudakta sürenin, yanak gibi daha sabit bölgelere göre kısa kalabileceği sık dile getirilir.
+Hyaluronik asitli dudak dolgusu çoğu kişide 4 ile 12 ay gider. [AAD](https://www.aad.org/public/cosmetic/wrinkles/fillers-faqs) bu aralığı bütün hyaluronik asit dolgular için verir. Dudak için daha ayrıntılı bir yanıt, dudak dolgusu çalışmalarını birleştiren [2021 tarihli meta-analizde](https://pubmed.ncbi.nlm.nih.gov/34422892/) var. Araştırmacılar, dudak dolgunluğu başlangıca göre en az bir derece daha iyi kalanların oranını hesapladı:
 
-Dolgu bir anda kaybolmaz; vücut jeli aylar içinde yavaş yavaş emer ve dudak işlem öncesindeki hâline döner. [FDA'nın tüketici notu](https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more), geçici dolgularda etkinin sürmesi için işlemin tekrarlanması gerekebileceğini hatırlatır.
+| İşlemden sonra | Dolgunluğu süren kişilerin oranı |
+|---|---|
+| 2. ay | %91 |
+| 6. ay | %74 |
+| 12. ay | %46 |
+
+Yani altıncı ayda dört kişiden üçü farkı hâlâ taşıyor, birinci yılda ise yarıdan azı. On ikinci ay tahmini daha belirsiz; çalışmalara göre gerçek oran %28 ile %65 arasında olabilir. Üretici firmanın da yer aldığı [213 kişilik ayrı bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/26618456/) bir yıl sonra etkisi sürenler %56'ydı.
+
+### Süreyi neler değiştirir?
+
+- **Ürün:** Jelin yoğunluğu ve çapraz bağ yapısı emilme hızını etkiler.
+- **Miktar:** Küçük bir dokunuşun farkı, daha belirgin bir dolgunlaştırmaya göre daha erken silikleşebilir.
+- **Hareket:** [2026 tarihli bir derleme](https://pubmed.ncbi.nlm.nih.gov/41261256/), dokunun hareketliliğini kalıcılığı belirleyen etkenler arasında sayar. Dudak konuşurken ve yemek yerken sürekli hareket eder.
+- **Kişisel farklar:** Aynı ürün ve aynı miktar iki kişide farklı sürebilir; kimde ne kadar kalacağını önceden söyleyen bir test yok.
+
+### Etki geçince jel tamamen erimiş mi olur?
+
+Her zaman değil. Orta yüzüne dolgu yapılmış 33 kişinin [MR görüntülerinde](https://pubmed.ncbi.nlm.nih.gov/39015357/) jel, son enjeksiyondan en az iki yıl sonra bile seçilebiliyordu. Bu çalışma dudakta yapılmadı, ama tekrar kararı için önemli bir uyarı taşıyor: görünür dolgunluğun azalması, dokuda hiç jel kalmadığı anlamına gelmez. Takvime bakıp "altı ay oldu" diye üst üste ekleme yapmak, dudağın gereğinden dolgun görünmesine ve jelin yer değiştirmesine zemin hazırlayabilir.
+
+[FDA'nın tüketici notu](https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more), geçici dolgularda etkinin sürmesi için işlemin tekrarlanması gerekebileceğini hatırlatır. Tekrar zorunlu değildir; yapılmazsa dudak aylar içinde işlem öncesindeki görünümüne yaklaşır.
+
+## Dudak dolgusu kaç günde oturur?
+
+Şişlik ilk üç gün en belirgin hâlindedir, son görünüm ise yaklaşık iki haftada ortaya çıkar. Haftalara göre genel seyir şöyledir:
 
 | Dönem | Genellikle ne olur? |
 |---|---|
@@ -133,13 +156,17 @@ AAD, dudağı çok ince olanlarda belirgin biçimde dolgun bir dudak hedeflenmem
 
 Uyuşturma yapıldığı için çoğu kişi batma ya da basınç hissinden söz eder. AAD, jel verilirken kısa süreli yanma hissedilebileceğini belirtir. Dudak yüzün en hassas bölgelerinden biri olduğu için uyuşturma burada genellikle diğer bölgelerden daha kapsamlı yapılır.
 
+### Dudak dolgusu 1 yıl gider mi?
+
+Bazı kişilerde evet. Çalışmalarda 12. ayda dolgunluğu sürenlerin oranı kabaca yarıdır, ama o noktada etki ilk aylardakinden azdır.
+
 ### Dudak dolgusunun etkisi hemen görülür mü?
 
 Evet, hacim işlem bitince görünür. Ancak ilk günlerdeki şişlik gerçek sonucu olduğundan büyük gösterir; değerlendirme için yaklaşık iki hafta beklenir.
 
 ### Dudak dolgusu bitince dudak sarkar mı?
 
-Hyaluronik asit emildiğinde dudak işlem öncesindeki hâline döner. Dolgunun dudağı kalıcı olarak incelttiğini gösteren güçlü bir kanıt yoktur; dudak yine yaşla birlikte kendi doğal seyrinde değişir.
+Beklenen bir sonuç değildir; dolgunluk azaldıkça dudak işlem öncesindeki görünümüne yaklaşır. Dolgunun dudağı kalıcı olarak incelttiğini gösteren güçlü bir kanıt yoktur; dudak yine yaşla birlikte kendi doğal seyrinde değişir.
 
 ### Dudak dolgusu ile botoks aynı şey mi?
 
@@ -156,6 +183,10 @@ Dolgu maddelerinin türlerini ve hangi bölgelere uygulandığını [dermal dolg
 - [FDA: Dermal Fillers (Soft Tissue Fillers)](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers)
 - [FDA: Dermal Filler Do's and Don'ts for Wrinkles, Lips and More](https://www.fda.gov/consumers/consumer-updates/dermal-filler-dos-and-donts-wrinkles-lips-and-more)
 - [American Academy of Dermatology: Fillers FAQs](https://www.aad.org/public/cosmetic/wrinkles/fillers-faqs)
+- [Czumbel LM ve ark. Hyaluronic Acid Is an Effective Dermal Filler for Lip Augmentation: A Meta-Analysis. Front Surg. 2021](https://pubmed.ncbi.nlm.nih.gov/34422892/)
+- [Dayan S ve ark. Safety and Effectiveness of the Hyaluronic Acid Filler, HYC-24L, for Lip and Perioral Augmentation. Dermatol Surg. 2015](https://pubmed.ncbi.nlm.nih.gov/26618456/)
+- [de Castro Costa M ve ark. Clinical Durability of Hyaluronic Acid-Based Dermal Fillers for Facial Application: A Systematic Review. Aesthetic Plast Surg. 2026](https://pubmed.ncbi.nlm.nih.gov/41261256/)
+- [Master M ve ark. Hyaluronic Acid Filler Longevity in the Mid-face: A Review of 33 Magnetic Resonance Imaging Studies. Plast Reconstr Surg Glob Open. 2024](https://pubmed.ncbi.nlm.nih.gov/39015357/)
 - [Safran T ve ark. Evaluating safety in hyaluronic acid lip injections. Expert Opin Drug Saf. 2021](https://pubmed.ncbi.nlm.nih.gov/34328377/)
 - [Diwan Z ve ark. Evaluation of Current Literature on Complications Secondary to Lip Augmentation Following Dermal Filler Injection. J Clin Aesthet Dermatol. 2023](https://pubmed.ncbi.nlm.nih.gov/37560504/)
 - [Kroumpouzos G, Treacy P. Hyaluronidase for Dermal Filler Complications: Review of Applications and Dosage Recommendations. JMIR Dermatol. 2024](https://pubmed.ncbi.nlm.nih.gov/38231537/)

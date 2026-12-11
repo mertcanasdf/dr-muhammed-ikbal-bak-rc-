@@ -15,7 +15,7 @@ takeaways:
 relatedArticles:
   - slug: "dudak-dolgusu-nasil-yapilir"
     category: "Skin Longevity"
-    title: "Dudak Dolgusu Nasıl Yapılır? Adımlar, Kalıcılık ve Olası Zararlar"
+    title: "Dudak Dolgusu Nasıl Yapılır, Kaç Ay Gider? Adımlar ve Olası Zararlar"
     image: "/assets/images/generated/articles/dudak-dolgusu-nasil-yapilir.webp"
   - slug: "dermal-dolgu-guvenligi"
     category: "Skin Longevity"

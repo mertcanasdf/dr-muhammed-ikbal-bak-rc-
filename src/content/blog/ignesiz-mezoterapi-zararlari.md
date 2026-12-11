@@ -86,7 +86,7 @@ Yöntemin amacı, serumdaki maddenin cilde elle sürüldüğünden daha fazla gi
 | Hyaluronik asitle nem | İnsan çalışması bulamadık | [Sıçan derisinde](https://pubmed.ncbi.nlm.nih.gov/37914367/) nem ve esneklik geçici olarak arttı |
 | Selülit, bölgesel incelme | İnsan çalışması bulamadık | Etkisi gösterilmemiş |
 
-Tabloda en güçlü satırlar lekeyle ilgili olanlar. 2026 derlemesi de en tutarlı yararın renk bozukluklarında görüldüğünü, buna karşılık çalışmaların küçük, protokollerin dağınık ve uzun süreli izlemin yetersiz olduğunu belirtir. Aynı yazarlar kozmetik alanda olumsuz sonuçların yayımlanmamış olabileceği konusunda da uyarır. Leke tedavisinin temelini oluşturan güneşten korunma ve diğer seçenekler için [güneş lekesi nasıl geçer](/blog/gunes-lekesi-nasil-gecer) yazısına bakabilirsiniz.
+Tabloda en güçlü satırlar lekeyle ilgili olanlar. 2026 derlemesi de en tutarlı yararın renk bozukluklarında ve bazı deri enfeksiyonlarında görüldüğünü, buna karşılık çalışmaların küçük, protokollerin dağınık ve uzun süreli izlemin yetersiz olduğunu belirtir. Aynı yazarlar kozmetik alanda olumsuz sonuçların yayımlanmamış olabileceği konusunda da uyarır. Leke tedavisinin temelini oluşturan güneşten korunma ve diğer seçenekler için [güneş lekesi nasıl geçer](/blog/gunes-lekesi-nasil-gecer) yazısına bakabilirsiniz.
 
 Elektroporasyonda ise sorun daha temel. [2020 tarihli bir değerlendirme](https://pubmed.ncbi.nlm.nih.gov/32192364/) cihazların atım ayarlarının çoğu zaman bildirilmediğini, bu yüzden çalışmaların birbiriyle karşılaştırılamadığını yazar. Pratikteki karşılığı şu: bir cihazla alınan sonuç, başka bir merkezdeki başka bir cihaz için fikir vermez.
 

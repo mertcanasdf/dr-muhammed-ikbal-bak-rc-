@@ -1,12 +1,12 @@
 ---
-title: "Nabız Neden Yükselir? Belirtiler, Zararlar ve Düşük Nabız"
-seoTitle: "Nabız Neden Yükselir? Yüksek Nabız Belirtileri"
+title: "Nabız Neden Yükselir? Dinlenirken, Uykuda ve Hastayken Nedenleri"
+seoTitle: "Nabız Neden Yükselir? Dinlenirken, Uykuda, Hastayken"
 date: 2026-11-04
-updated: 2026-11-04
-description: "Nabız neden yükselir, ne zaman normaldir? Yüksek nabız belirtilerini, zararlarını, düşük nabzın ne zaman sorun olduğunu ve acil işaretleri görün."
+updated: 2026-12-11
+description: "Nabız neden yükselir, yüksekse ne yapmalı? Durduk yere, uykuda ve soğuk algınlığında hızlanan nabzın nedenlerini ve 112 gerektiren belirtileri öğrenin."
 category: "Hareket"
 image: "/assets/images/generated/articles/nabiz-neden-yukselir.webp"
-readTime: "8 dk"
+readTime: "10 dk"
 takeaways:
   - "Yetişkinde dinlenme nabzı genellikle dakikada 60–100 atımdır; egzersiz, heyecan ve ateşle yükselmesi normal bir yanıttır."
   - "Dinlenirken sürekli 100'ün üzerinde kalan nabız; kansızlık, tiroidin fazla çalışması, sıvı kaybı, ilaçlar ya da ritim bozukluğu gibi bir nedeni düşündürür."
@@ -65,9 +65,23 @@ Sağlıklı birinin nabzı gün içinde sürekli değişir. Ayağa kalktığın�
 
 Ayağa kalkınca nabzın belirgin biçimde yükselip baş dönmesi, çarpıntı ya da bayılacak gibi olma hissinin tekrar tekrar yaşanması ise farklıdır. [NHS'nin postural taşikardi sendromu (PoTS) sayfası](https://www.nhs.uk/conditions/postural-tachycardia-syndrome/), bu tablonun uzun COVID, kronik yorgunluk sendromu ve eklem gevşekliği olanlarda daha sık görüldüğünü; sıcak, uzun süre ayakta kalma, karbonhidratı yüksek öğün ve sıvı eksikliğinin tetikleyebildiğini yazar.
 
-### Dinlenirken nabız neden yüksek olur?
+### Durduk yere, dinlenirken nabız neden yüksek olur?
 
 Dinlenme nabzının günlerce 100'ün üzerinde seyretmesine taşikardi denir. Kaygı ve uykusuzluk bunu açıklayabilir, ama tablodaki sürekli nedenler, yani kansızlık, tiroid, sıvı kaybı, ilaçlar ve ritim sorunları da bu durumda akla gelir. Kaygı ile ilişkili bedensel yanıtı [kronik anksiyetenin fizyolojisini anlattığımız yazıda](/blog/anksiyete-ve-obsesyonun-fizyolojisi) daha ayrıntılı ele aldık. MedlinePlus sürekli yüksek ya da sürekli düşük dinlenme nabzını, düzensiz nabzı ve birkaç dakikadan uzun süren çok güçlü, vurucu nabzı değerlendirme gerektiren durumlar arasında sayar.
+
+Bir ayrıntı yol gösterir: nabız dakikalar içinde yavaş yavaş mı yükseliyor, yoksa bir anda mı? Kaygı, ateş ve susuzlukta artış kademelidir. [NHS'nin anlattığı supraventriküler taşikardide (SVT)](https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/) ise kalp dinlenirken bile birden 100'ün üzerine çıkar, genellikle birkaç dakika sürer ve yine birden yavaşlar. Ataklar yılda bir de olabilir, günde birkaç kez de; çoğu zaman belirgin bir tetikleyici bulunmaz. Çoğunlukla hayati tehlike yaratmaz, ama tanısı atak sırasında çekilen EKG ile konur. Bu yüzden atağın saatini ve süresini not etmek değerlidir.
+
+### Uykuda nabız neden yükselir?
+
+Uyku boyunca nabız düz bir çizgi izlemez. Derin uykuda vagus siniri baskındır ve kalp yavaşlar. Rüyaların yoğunlaştığı REM döneminde ise [sempatik sistem öne geçer](https://pubmed.ncbi.nlm.nih.gov/24137133/) ve nabız dalgalanır. Saatinizin gece kaydındaki kısa tepeler çoğunlukla buna ya da fark etmediğiniz küçük uyanmalara denk gelir.
+
+Gece nabzının **tümüyle** alışılmış düzeyinizin üzerinde seyretmesinin sık nedenleri ateş, akşam içilen alkol, sıcak oda, geç saatteki ağır öğün ya da egzersiz ve stresli bir gündür. Horlama, soluğun kesilmesi ve gündüz uyuklama eşlik ediyorsa uyku apnesi düşünülür: [bir derlemeye göre](https://pubmed.ncbi.nlm.nih.gov/15301332/) apnede sempatik etkinlik hem gece hem gündüz artar, dinlenme nabzı da yükselir. Çarpıntıyla uyanıyor ve bu tekrarlıyorsa değerlendirme gerekir.
+
+### Soğuk algınlığı nabzı yükseltir mi?
+
+Evet, iki yoldan. İlki ateş: acil servise başvuran 4.493 hastanın verisinde vücut ısısındaki [her 1 derecelik artış](https://pubmed.ncbi.nlm.nih.gov/31536050/) dakikada yaklaşık 7 atımlık yükselmeyle birlikteydi. Yani normalde 70 olan nabzın 39 derece ateşte 85 dolayında olması şaşırtıcı değildir. Az sıvı almak bunu artırır.
+
+İkincisi burun açıcı ilaçlardır. Psödoefedrin 24 çalışmanın [birleşik sonucunda](https://pubmed.ncbi.nlm.nih.gov/16087815/) nabzı ortalama 3 atım yükseltti; bazı kişilerde çarpıntı da yapabilir. Bu madde birçok soğuk algınlığı ilacının içinde bulunur. Kalp hastalığı, yüksek tansiyonu ya da tiroid fazlalığı olanların kullanmadan önce hekime ya da eczacıya danışması gerekir. Ateş düştüğü hâlde nabız yüksek kalıyor, nefes darlığı ya da göğüs ağrısı ekleniyorsa bu artık basit bir soğuk algınlığı tablosu değildir.
 
 ## Yüksek nabız belirtileri nelerdir?
 
@@ -91,6 +105,17 @@ Egzersizde ya da heyecanla yükselen nabız kalbe zarar vermez; aksine, kalbin d
 - **Uzun vadeli risk göstergesi:** 46 çalışmayı ve 1,2 milyondan fazla kişiyi bir araya getiren [2016 tarihli bir meta-analizde](https://pubmed.ncbi.nlm.nih.gov/26598376/), dinlenme nabzındaki her 10 atımlık artış, tüm nedenlere bağlı ölüm riskinde yaklaşık %9, kalp-damar kaynaklı ölüm riskinde yaklaşık %8 artışla ilişkili bulundu. Bu bir gözlemsel ilişkidir; yüksek nabzın kendisi mi, yoksa ona eşlik eden kondisyon eksikliği ve hastalıklar mı belirleyici, bu çalışmadan çıkarılamaz.
 
 Uzun vadeli dinlenme nabzını en tutarlı biçimde aşağı çeken alışkanlık düzenli aerobik harekettir; [bölge 2 kardiyo](/blog/bolge-2-kardiyo) ve [VO₂max yazılarımızda](/blog/vo2max-ve-longevity) kondisyonun kalp üzerindeki etkisini ayrıca anlattık. Konunun genel çerçevesi [Hareket ve longevity sayfasında](/longevity/hareket) yer alıyor.
+
+## Nabız yüksekse ne yapmalı?
+
+Göğüs ağrısı, nefes darlığı ya da bayılma hissi yoksa şu sıra işe yarar:
+
+1. Oturun, 10 dakika dinlenin ve nabzı elle bir dakika sayın. Saatin gösterdiği değer yanlış olabilir.
+2. Olası nedeni arayın: kahve, sigara, uykusuzluk, ateş, susuzluk, yeni başlanan bir ilaç.
+3. Su için ve nefes verişinizi uzatarak yavaşça soluyun.
+4. Değeri, saati ve o an ne yaptığınızı yazın; ertesi sabah kalkmadan önce yeniden ölçün.
+
+Nabız birkaç gün boyunca dinlenirken 100'ün üzerinde kalıyorsa değerlendirme gerekir. Amaç sayıyı düşürmek değil, nedeni bulmaktır. [Amerikan Kalp Derneği](https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate), hızlı nabız başka bir sorunun belirtisiyse yalnızca kalbi yavaşlatmanın zarar verebileceğini yazar. Başkasına ait bir tansiyon ya da çarpıntı ilacını almak bu yüzden tehlikelidir.
 
 ## Nabız nasıl yükseltilir?
 
@@ -123,6 +148,10 @@ Değerlendirmeye giderken yanınızda şu notlar olursa işe yarar: nabzın kaç
 
 Dinlenirken ölçülen 100, normal aralığın üst sınırıdır. Hareketten, kahveden ya da heyecandan hemen sonra görülmesi olağandır. Sakin bir ortamda, birkaç farklı günde ölçüldüğünde sürekli 100'ün üzerinde kalıyorsa nedeni araştırılır.
 
+### "Küçük nabız" neden yükselir?
+
+Nabzın büyüğü ve küçüğü yoktur. Bu soruyla genellikle **küçük tansiyon** kastedilir: tansiyon aletindeki ikinci değer küçük (diyastolik) tansiyon, üçüncüsü nabızdır. İki değer ayrı nedenlerle yükselebilir ve ayrı değerlendirilir.
+
 ### Yüksek nabız tansiyonu da yükseltir mi?
 
 Nabız ve tansiyon farklı ölçümlerdir; biri dakikadaki atım sayısını, diğeri damar içindeki basıncı gösterir. Egzersiz ve stres ikisini birlikte yükseltebilir, ama biri yüksekken öteki normal olabilir. Tansiyonun neden çoğu zaman hissedilmediğini [tansiyon yüksekliği belirtileri yazısında](/blog/tansiyon-yuksekligi-belirtileri) anlattık.
@@ -140,7 +169,13 @@ Bilek tabanlı sensörler hareketsizken genellikle makul sonuç verir; yoğun ha
 - [MedlinePlus: Pulse](https://medlineplus.gov/ency/article/003399.htm)
 - [NHS: Heart palpitations](https://www.nhs.uk/conditions/heart-palpitations/)
 - [NHS: Postural tachycardia syndrome (PoTS)](https://www.nhs.uk/conditions/postural-tachycardia-syndrome/)
+- [NHS: Supraventricular tachycardia (SVT)](https://www.nhs.uk/conditions/supraventricular-tachycardia-svt/)
+- [American Heart Association: Tachycardia: Fast Heart Rate](https://www.heart.org/en/health-topics/arrhythmia/about-arrhythmia/tachycardia--fast-heart-rate)
 - [British Heart Foundation: What is a normal pulse rate?](https://www.bhf.org.uk/informationsupport/heart-matters-magazine/medical/ask-the-experts/pulse-rate)
 - [NHLBI: Arrhythmias](https://www.nhlbi.nih.gov/health/arrhythmias)
 - [NHLBI: Arrhythmias – Causes and Triggers](https://www.nhlbi.nih.gov/health/arrhythmias/causes)
 - [Zhang D, Shen X, Qi X. Resting heart rate and all-cause and cardiovascular mortality in the general population: a meta-analysis. CMAJ. 2016;188(3):E53–E63.](https://pubmed.ncbi.nlm.nih.gov/26598376/)
+- [Jensen MM ve ark. Fever increases heart rate and respiratory rate; a prospective observational study of acutely admitted medical patients. Acute Med. 2019](https://pubmed.ncbi.nlm.nih.gov/31536050/)
+- [Salerno SM ve ark. Effect of oral pseudoephedrine on blood pressure and heart rate: a meta-analysis. Arch Intern Med. 2005](https://pubmed.ncbi.nlm.nih.gov/16087815/)
+- [Tobaldini E ve ark. Heart rate variability in normal and pathological sleep. Front Physiol. 2013](https://pubmed.ncbi.nlm.nih.gov/24137133/)
+- [Parish JM, Somers VK. Obstructive sleep apnea and cardiovascular disease. Mayo Clin Proc. 2004](https://pubmed.ncbi.nlm.nih.gov/15301332/)

@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/ferritin-nasil-yukseltilir.webp"
   - slug: "c-vitamini-ne-zaman-icilir"
     category: "Beslenme"
-    title: "C Vitamini Ne Zaman İçilir? Saat, Öğün ve Emilim Rehberi"
+    title: "C Vitamini Ne Zaman İçilir? Aç mı Tok mu, Sıcak mı Soğuk mu?"
     image: "/assets/images/generated/articles/c-vitamini-ne-zaman-icilir.webp"
   - slug: "yesil-cay-nasil-yapilir"
     category: "Beslenme"

@@ -1,12 +1,12 @@
 ---
-title: "C Vitamini Ne Zaman İçilir? Saat, Öğün ve Emilim Rehberi"
-seoTitle: "C Vitamini Ne Zaman İçilir? Aç Karnına mı, Tok mu?"
+title: "C Vitamini Ne Zaman İçilir? Aç mı Tok mu, Sıcak mı Soğuk mu?"
+seoTitle: "C Vitamini Ne Zaman İçilir? Aç mı Tok mu, Sıcak mı?"
 date: 2026-11-09
-updated: 2026-11-09
-description: "C vitamini aç karnına içilir mi, sabah mı akşam mı alınır? Bir seferde ne kadarının emildiğini, mide hassasiyetini ve demirle birlikte kullanımı okuyun."
+updated: 2026-12-11
+description: "C vitamini ne zaman içilir, aç karnına olur mu? Sabah-akşam farkını, efervesan tablette sıcak ve soğuk suyu, günde kaç kez alınacağını kaynaklarla okuyun."
 category: "Beslenme"
 image: "/assets/images/generated/articles/c-vitamini-ne-zaman-icilir.webp"
-readTime: "6 dk"
+readTime: "7 dk"
 takeaways:
   - "Sabah ya da akşam içmenin üstünlüğünü gösteren bir çalışma bulamadık; belirleyici olan saatten çok bir seferde alınan miktardır."
   - "Bir seferde yaklaşık 200 mg'a kadar neredeyse tamamı emilir; 500 mg'ın üzerinde emilen oran düşer."
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/d3-k2-birlikte-kullanilir-mi.webp"
 ---
 
-C vitamini günün herhangi bir saatinde içilebilir; incelediğimiz kaynaklarda sabah ya da akşam alımın birbirine üstün olduğunu gösteren bir çalışma yok. Asıl fark bir seferde alınan miktarda ortaya çıkar: [yaklaşık 200 mg'a kadar neredeyse tamamı emilir, 500 mg'ın üzerinde emilen oran düşer](https://lpi.oregonstate.edu/mic/vitamins/vitamin-C). Aç ya da tok içilebilir; mideniz rahatsız oluyorsa yemekle almak makul bir seçimdir.
+C vitamini günün herhangi bir saatinde içilebilir; incelediğimiz kaynaklarda sabah ya da akşam alımın birbirine üstün olduğunu gösteren bir çalışma yok. Asıl fark bir seferde alınan miktarda ortaya çıkar: [yaklaşık 200 mg'a kadar neredeyse tamamı emilir, 500 mg'ın üzerinde emilen oran düşer](https://lpi.oregonstate.edu/mic/vitamins/vitamin-C). Aç ya da tok içilebilir; mideniz rahatsız oluyorsa yemekle almak makul bir seçimdir. Efervesan tableti kaynar suda değil, soğuk ya da oda sıcaklığındaki suda eritin.
 
 ## C vitamini sabah mı akşam mı içilir?
 
@@ -42,6 +42,21 @@ Cilde sürülen C vitamini serumu ise ayrı bir konudur. Burada anlatılan, ağ�
 İkisi de olur. Linus Pauling Enstitüsü'nün [takviye biçimleri derlemesi](https://lpi.oregonstate.edu/mic/vitamins/vitamin-C/supplemental-forms), yiyecekle almanın mide boşalmasını yavaşlatarak emilimi kuramsal olarak artırabileceğini yazar, ama bunu doğrulayan doğrudan bir insan çalışması aktarmaz. Yani tok içmenin emilimi belirgin artırdığı söylenemez.
 
 Pratik karar mide konforuna göre verilir. Aç karnına içince yanma ya da bulantı oluyorsa yemekle almak mantıklıdır. Gastrit ya da reflü yakınması olanlar için tok alımı karşılaştıran bir çalışma görmedik; bu öneri deneyime dayanır.
+
+## Efervesan C vitamini sıcak suyla mı, soğuk suyla mı içilir?
+
+Soğuk ya da oda sıcaklığında suyla. Isı C vitaminini parçalar: saf C vitamini çözeltisini 50 ile 120 derece arasında inceleyen [laboratuvar çalışmasında](https://pubmed.ncbi.nlm.nih.gov/15545050/) sıcaklık yükseldikçe kayıp hızlandı. Bir bardak sıcak suda birkaç dakikada ne kadarının kaybolduğunu ölçen bir çalışma bulamadık; ılık suyla içtiyseniz boşa gittiğini düşünmeyin. Ama tableti kaynar suya ya da yeni demlenmiş çaya atmanın bir yararı yok.
+
+Efervesan tablet kullanırken işe yarayan birkaç ayrıntı:
+
+- **Tamamen erimesini bekleyin.** Tableti yutmayın, çiğnemeyin; köpürme bitince için.
+- **Bekletmeyin.** C vitamini suda, ışıkta ve havayla temasta zamanla azalır. Hazırlanan bardak sonraya saklanmaz.
+- **Aç karnına içmek** zorunlu da yasak da değildir. Kutunun üzerinde "tok karnına" yazıyorsa o tarife uyun; asitli ve gazlı içecek boş midede daha çok yakabilir.
+- **Tuz kısıtlamanız varsa etikete bakın.** Köpürmeyi sağlayan bileşikler çoğunlukla sodyum içerir. Sodyumlu efervesan ve çözünen ilaçları inceleyen [1,2 milyon kişilik bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/24284017/) bu biçimler, aynı ilacın sodyumsuz biçimine göre daha sık yüksek tansiyonla birlikteydi. Çalışma C vitaminini değil reçeteli ilaçları kapsıyordu, yani burada yalnızca bir dikkat noktasıdır.
+
+## C vitamini günde kaç kere içilir?
+
+Takviye kullanılıyorsa çoğu kişi için günde bir kez yeterlidir; günlük ihtiyaç zaten 75–90 mg dolayındadır ve tek seferde rahatça emilir. Aynı gün iki ayrı C vitaminli ürün (örneğin efervesan tablet ve multivitamin) alıyorsanız miktarları toplayın. Toplam için üst sınır günde 2.000 mg'dır.
 
 ## Bir seferde ne kadar C vitamini emilir?
 
@@ -157,5 +172,7 @@ C vitamini açısından çoğu kişide evet. Meyvenin kendisi lif de sağladığ
 - [Levine M ve ark. Vitamin C pharmacokinetics in healthy volunteers. PNAS, 1996](https://europepmc.org/article/MED/8623000)
 - [Hemilä H, Chalker E. Vitamin C for preventing and treating the common cold. Cochrane Database Syst Rev, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC8078152/)
 - [Teucher B ve ark. Enhancers of iron absorption: ascorbic acid and other organic acids. Int J Vitam Nutr Res, 2004](https://europepmc.org/article/MED/15743017)
+- [Nisha P ve ark. A study on degradation kinetics of ascorbic acid in amla during cooking. Int J Food Sci Nutr, 2004](https://pubmed.ncbi.nlm.nih.gov/15545050/)
+- [George J ve ark. Association between cardiovascular events and sodium-containing effervescent, dispersible, and soluble drugs. BMJ, 2013](https://pubmed.ncbi.nlm.nih.gov/24284017/)
 - [Lertsooksawat W ve ark. Erosive potential of children's chewable vitamin supplements. J Dent Res Dent Clin Dent Prospects, 2024](https://europepmc.org/article/MED/39895684)
 - [The influence of vitamin C on the urine dipstick tests in the clinical specimens: a multicenter study. J Clin Lab Anal, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC6816989/)

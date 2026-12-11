@@ -80,7 +80,7 @@ Miktar kadar dağılım da tartışılır. [Cleveland Clinic](https://my.clevela
 
 ICFSR, sarkopeni tedavisi olarak D vitamini takviyesi için lehte ya da aleyhte bir öneri vermez. Bu, D vitamininin önemsiz olduğu anlamına gelmez: eksikliği kas ve kemik sağlığını ayrıca etkileyebilir ve kan testiyle saptandığında kendi başına ele alınır. Eksiklik olmayan kişide takviyenin kası güçlendirdiğini söyleyecek kadar kanıt kılavuzda yer almaz. Besinlerdeki kaynakları için [D vitamini nelerde var yazımıza](/blog/d-vitamini-nelerde-var) bakabilirsiniz.
 
-Lösin, HMB, kreatin ve omega-3 gibi takviyeler araştırılmaya devam ediyor. Bunlar egzersizin yerine geçen seçenekler olarak değil, olsa olsa egzersize eşlik eden yardımcılar olarak sınanıyor ve kılavuzlar hiçbiri için güçlü bir öneri yapmıyor. Etiketinde "kas erimesini durdurur" yazan bir ürün, kılavuzların verdiğinden daha büyük bir söz veriyor demektir.
+Lösin, HMB, kreatin ve omega-3 gibi takviyeler araştırılmaya devam ediyor. Bunlar egzersizin yerine geçen seçenekler olarak değil, olsa olsa egzersize eşlik eden yardımcılar olarak sınanıyor ve kılavuzlar hiçbiri için güçlü bir öneri yapmıyor. Aralarında en çok çalışılanın neyi değiştirip neyi değiştirmediğini [kreatin ve yaşlanma](/blog/kreatin-ve-yaslanma) yazısında ele aldık. Etiketinde "kas erimesini durdurur" yazan bir ürün, kılavuzların verdiğinden daha büyük bir söz veriyor demektir.
 
 ## Sarkopeni için ilaç var mı?
 

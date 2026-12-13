@@ -2345,5 +2345,53 @@
     "topic": "postür nasıl düzeltilir",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "sorgu-optimizasyonu",
+    "slug": "niacinamide-zararlari",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "sorgu-optimizasyonu",
+    "slug": "b12-vitamini-nedir-hangi-besinlerde-bulunur",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "sorgu-optimizasyonu",
+    "slug": "prediyabet-tedavisi",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "sorgu-optimizasyonu",
+    "slug": "inflamasyon-nasil-gecer",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "selülit nasıl gider",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "zone 21 nedir",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "yeni-yazi",
+    "slug": "kirisiklik-nasil-olusur",
+    "topic": "kırışıklık nasıl oluşur",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

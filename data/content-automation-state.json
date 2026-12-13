@@ -3615,6 +3615,27 @@
       "preparedAt": "2026-12-11T16:05:23.413Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-11T16:05:26.264Z"
+    },
+    {
+      "day": "2026-12-13",
+      "slug": "kirisiklik-nasil-olusur",
+      "sourceArticleSha256": "ca2fd7196bdf6086320e4954ff6c5810d9a3975ba18f65ef60aff2e156a7f49c",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/kirisiklik-nasil-olusur",
+        "htmlTitle": "Kırışıklık Nasıl Oluşur? Deride Neler Değişir",
+        "metaDescription": "Kırışıklık nasıl ve neden oluşur? Kolajen kaybını, güneşin deride başlattığı yıkımı, mimikleri, uyku çizgilerini, menopozu ve yüz kemiği değişimini okuyun.",
+        "headline": "Kırışıklık Nasıl Oluşur? Deride, Yağ Dokusunda ve Kemikte Neler Değişir",
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "wordCount": 1392,
+        "bodyTextSha256": "b473296e99f811fb8afbe923a375692d347e140afbd7172920fff67a5bcbdc19",
+        "htmlSha256": "1faeae87a02f67ca85a2dd64b7f5c35641eff8e650bce17d76c34dc6acbd59c6"
+      },
+      "commit": "dbf0114723bc25e67ea4680318ad1f10d21da38d",
+      "parent": "2567ddf1bc6ab942d72210b955083ec89efca83a",
+      "preparedAt": "2026-12-13T09:42:36.721Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-13T09:42:39.572Z"
     }
   ],
   "ctrChanges": [

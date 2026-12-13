@@ -102,7 +102,7 @@ C vitamini serumu, peptitler ya da kök hücre içerikli kremler sık önerilir;
 
 ## Mimikler ve uyku pozisyonu kırışıklık yapar mı?
 
-AAD'ye göre aynı kası yıllarca tekrar tekrar kasmak, o bölgedeki çizgileri kalıcı hale getirebilir. Güneşte gözleri kısmak bunun en bilinen örneğidir; güneş gözlüğü burada hem UV'ye hem de kısma alışkanlığına karşı işe yarar. Yüzü hiç oynatmamaya çalışmak ise ne gerçekçi ne gereklidir. Kırışıklığın yaşlara göre nasıl başladığını [kırışıklık ne zaman başlar](/blog/kirisiklik-ne-zaman-baslar) yazısında ele aldık.
+AAD'ye göre aynı kası yıllarca tekrar tekrar kasmak, o bölgedeki çizgileri kalıcı hale getirebilir. Güneşte gözleri kısmak bunun en bilinen örneğidir; güneş gözlüğü burada hem UV'ye hem de kısma alışkanlığına karşı işe yarar. Yüzü hiç oynatmamaya çalışmak ise ne gerçekçi ne gereklidir. Yastığa bastırılan yüzde oluşan uyku çizgilerinin mimik çizgilerinden nasıl ayrıldığını [kırışıklık nasıl oluşur](/blog/kirisiklik-nasil-olusur) yazısında açıkladık. Kırışıklığın yaşlara göre nasıl başladığını [kırışıklık ne zaman başlar](/blog/kirisiklik-ne-zaman-baslar) yazısında ele aldık.
 
 ## Kaç yaşında başlamak gerekir?
 

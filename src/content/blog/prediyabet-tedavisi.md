@@ -1,9 +1,9 @@
 ---
 title: "Prediyabet Tedavisi: Gizli Şeker Nasıl Geçer, İlaç Gerekir mi?"
-seoTitle: "Prediyabet Tedavisi: Gizli Şeker Nasıl Geçer?"
+seoTitle: "Prediyabet Geçer mi? Tedavisi ve Gizli Şekerde 3 Adım"
 date: 2026-11-12
-updated: 2026-11-12
-description: "Prediyabet tedavisi nedir, gizli şeker nasıl geçer? Kilo ve hareket hedeflerini, metforminin kimlerde gündeme geldiğini ve takip sıklığını görün."
+updated: 2026-12-13
+description: "Prediyabet geçer mi? Kan şekeri normale dönebilir; kilo, hareket ve beslenmede kanıtı en güçlü adımları, metforminin yerini ve takip sıklığını görün."
 category: "Beslenme"
 image: "/assets/images/generated/articles/prediyabet-tedavisi.webp"
 readTime: "7 dk"
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/gunluk-yuruyus-sagligi.webp"
 ---
 
-**Prediyabet tedavisi** bir ilaçla başlamaz: temel yaklaşım, vücut ağırlığının %5–7'sini vermeyi ve haftada en az 150 dakika orta tempolu hareketi hedefleyen yaşam tarzı değişikliğidir. Büyük bir ABD çalışmasında bu program tip 2 diyabete geçiş riskini yaklaşık üç yılda %58 azalttı; metformin ise %31 azalttı ve kılavuzlarda yalnızca belirli yüksek riskli gruplar için anılır. Kan şekeri normal aralığa dönebilir, ama bu kalıcı bir "iyileşme" belgesi sayılmaz; ölçümler yılda en az bir kez yinelenir.
+**Prediyabet geçer mi?** Çoğu kişide kan şekeri normal aralığa dönebilir, ama yatkınlık sürdüğü için bu kalıcı bir iyileşme sayılmaz. **Prediyabet tedavisi** de bir ilaçla başlamaz: temel yaklaşım, vücut ağırlığının %5–7'sini vermeyi ve haftada en az 150 dakika orta tempolu hareketi hedefleyen yaşam tarzı değişikliğidir. Büyük bir ABD çalışmasında bu program tip 2 diyabete geçiş riskini yaklaşık üç yılda %58 azalttı; metformin ise %31 azalttı ve kılavuzlarda yalnızca belirli yüksek riskli gruplar için anılır. Değerler normale dönse de ölçümler yılda en az bir kez yinelenir.
 
 ## Prediyabet tedavisi nedir, neyi hedefler?
 
@@ -85,9 +85,9 @@ Evet, kılavuz ikisine de yer verir. Uyku süresi ile tip 2 diyabet arasında U 
 
 Tütün kullanımı diyabet riskini artırır ve bırakmak önerilir. ADA bir ayrıntıyı da not eder: sigarayı bıraktıktan sonraki ilk yıllar diyabet riskinin arttığı bir dönem olabilir; bu dönemde kan şekeri takibi ve yaşam tarzı desteği sürdürülür.
 
-## Prediyabet tamamen geçer mi, ne kadar sürer?
+## Prediyabet geçer mi, ne kadar sürer?
 
-Kan şekeri normal aralığa dönebilir; ancak yatkınlık sürdüğü için "bir daha olmaz" denemez. DPP'nin 15 yıllık izleminde yaşam tarzı grubunun %55'inde, plasebo grubunun %62'sinde diyabet gelişti. Yani program diyabeti herkeste engellemedi, geciktirdi: 10 yıllık izlemde diyabetin başlangıcı yaşam tarzı grubunda yaklaşık 4 yıl, metformin grubunda yaklaşık 2 yıl ertelenmişti.
+Prediyabet geçebilir: kilo verme ve düzenli hareketle açlık şekeri ve HbA1c normal aralığa dönebilir. Ancak yatkınlık sürdüğü için "bir daha olmaz" denemez. DPP'nin 15 yıllık izleminde yaşam tarzı grubunun %55'inde, plasebo grubunun %62'sinde diyabet gelişti. Yani program diyabeti herkeste engellemedi, geciktirdi: 10 yıllık izlemde diyabetin başlangıcı yaşam tarzı grubunda yaklaşık 4 yıl, metformin grubunda yaklaşık 2 yıl ertelenmişti.
 
 Süre için herkese uyan bir takvim yoktur; DPP'nin sonuçları haftalarla değil, yaklaşık üç yıllık izlemle ölçülmüştür. ADA, prediyabeti olanlarda en az yılda bir ölçüm önerir; [Türkiye Diyabet Vakfı](https://www.turkdiab.org/diyabet-hakkinda-hersey.asp?lang=TR&id=49) aralığı 1–2 yıl olarak verir. Yetmiş yaşından sonra ilk kez saptanan prediyabette tablo farklıdır: ADA'nın aktardığı bir izlem çalışmasında bu yaş grubunda diyabete ilerleme, normale dönüşe ya da başka nedenlerle ölüme göre daha seyrek görülmüştür.
 

@@ -35,7 +35,7 @@ Bu yazı "ne zaman" sorusunun dört farklı anlamını ayrı ayrı yanıtlıyor:
 
 İkisi arasında kanıtlı bir fark yok. Kolajen takviyesi, sindirimde küçük peptitlere ve amino asitlere ayrılan bir proteindir. [Cleveland Clinic'in kolajen rehberi](https://my.clevelandclinic.org/health/articles/23089-collagen), bu parçaların bağırsaktan emildiğini ve vücudun bunları ihtiyaç duyduğu yerde kullandığını, yani doğrudan cilde ya da ekleme gitmediğini açıklar. Bu yolda gün saatinin belirleyici olduğunu düşündüren bir veri bulunmuyor.
 
-Türkçe sayfalarda sık geçen iki iddia var:
+Zamanlama konusunda en çok dolaşan iki inanış şunlar:
 
 - **"Gece alınırsa uykuda onarıma katılır."** Bunu test eden bir çalışma yok. Uyku sırasında doku onarımının sürdüğü doğru, ama bu, gece alınan kolajenin daha çok işe yaradığı anlamına gelmiyor.
 - **"Sabah aç karnına alınmazsa emilmez."** Kolajen, yumurta ya da yoğurttaki protein gibi sindirilir. Tok karnına alınan proteinin emilmediğini gösteren bir bulgu yok.
@@ -68,7 +68,7 @@ Belirli bir başlama yaşı yok. Kolajen üretimi yaşla yavaşlar ve var olan k
 
 | Kimlerde çalışıldı? | Ne ölçüldü? | Ne bulundu? |
 |---|---|---|
-| 20–70 yaş arası, %95'i kadın 1.125 kişi (19 çalışma) | Cilt nemi, esnekliği, kırışıklık | Plaseboya göre iyileşme bildirildi; yazarlar 90 günlük kullanımı önerdi |
+| 20–70 yaş arası, %95'i kadın 1.125 kişi (19 çalışma) | Cilt nemi, esnekliği, kırışıklık | Plaseboya göre iyileşme bildirildi; yazarlar 90 günlük kullanımın etkili olduğu sonucuna vardı |
 | 1.474 kişi (23 çalışma), finansman kaynağına göre ayrıldı | Aynı cilt ölçümleri | Sektör desteği almayan ve kaliteli çalışmalarda etki görülmedi |
 | Diz kireçlenmesi olan erişkinler | Ağrı ve eklem sertliği skorları | Toplam skorda ve ağrı ölçeğinde azalma; ağrı alt skorunda fark yok |
 | Kemik yoğunluğu düşmüş, menopoz sonrası 131 kadın | Omurga ve kalça kemik yoğunluğu | 12 ayda küçük bir artış; tek çalışma |
@@ -85,11 +85,11 @@ Bu yüzden iki hafta sonra aynada fark arayan biri büyük olasılıkla bir şey
 
 ### Kolajen gerçekten işe yarıyor mu?
 
-Bu soruya dürüst yanıt "emin değiliz". Yukarıdaki olumlu meta-analizlere karşın 2025'te *American Journal of Medicine*'de yayımlanan [bir meta-analiz](https://pubmed.ncbi.nlm.nih.gov/40324552/), 23 çalışmayı finansman kaynağına göre ayırdı. İlaç ya da takviye şirketlerinden destek almayan çalışmalarda cilt nemi, esnekliği ve kırışıklıkta etki görülmedi; kaliteli çalışmalarda da durum aynıydı. Yazarlar, kolajenin cilt yaşlanmasını önlemek ya da tedavi etmek için kullanılmasını destekleyen klinik kanıt olmadığı sonucuna vardı.
+Bu soruya dürüst yanıt "emin değiliz". Yukarıdaki olumlu meta-analizlere karşın 2025'te *American Journal of Medicine*'de yayımlanan [bir meta-analiz](https://pubmed.ncbi.nlm.nih.gov/40324552/), 23 çalışmayı finansman kaynağına göre ayırdı. İlaç şirketlerinden destek almayan çalışmalarda cilt nemi, esnekliği ve kırışıklıkta etki görülmedi; kaliteli çalışmalarda da durum aynıydı. Yazarlar, kolajenin cilt yaşlanmasını önlemek ya da tedavi etmek için kullanılmasını destekleyen klinik kanıt olmadığı sonucuna vardı.
 
 2026'da yayımlanan [bir yeniden analiz](https://pubmed.ncbi.nlm.nih.gov/43047302/) de önceki meta-analizlerde veri aktarım hataları ve birbirine benzemeyen ölçümlerin bir araya getirildiğini bildirdi; doz farklarını hesaba katınca yarar kanıtı bulamadı. [Harvard Halk Sağlığı Okulu](https://nutritionsource.hsph.harvard.edu/collagen/) da kolajen araştırmalarının neredeyse tamamının sektörden destek aldığını not ediyor.
 
-Eklem tarafında tablo biraz daha olumlu. [García-Coronado ve arkadaşlarının 2019 meta-analizinde](https://pubmed.ncbi.nlm.nih.gov/30368550/) diz kireçlenmesinde kolajen kullananların toplam belirti skoru ve ağrı ölçeği plaseboya göre düştü; ama ayrı bakılan ağrı ve işlev alt skorlarında fark çıkmadı. Kireçlenmede diğer takviyelerle karşılaştırma için [eklem sağlığı için hangi vitamin](/blog/eklem-sagligi-icin-hangi-vitamin) yazısına bakabilirsiniz.
+Eklem tarafında tablo biraz daha olumlu. [García-Coronado ve arkadaşlarının 2019 meta-analizinde](https://pubmed.ncbi.nlm.nih.gov/30368550/) diz kireçlenmesinde kolajen kullananların toplam belirti skoru, ağrı ölçeği ve sertlik alt skoru plaseboya göre düştü; ama ayrı bakılan ağrı ve işlev alt skorlarında fark çıkmadı. Kireçlenmede diğer takviyelerle karşılaştırma için [eklem sağlığı için hangi vitamin](/blog/eklem-sagligi-icin-hangi-vitamin) yazısına bakabilirsiniz.
 
 ## Kolajen kimler için uygun olmayabilir?
 
@@ -101,7 +101,7 @@ Kolajen çalışmalarında ciddi yan etki bildirilmedi. Harvard'ın vurguladığ
 - **Gebelik ve emzirme:** Bu dönemlerde kolajen takviyesinin güvenliğini inceleyen yeterli çalışma bulunmuyor.
 - **Ek maddeler:** Biotin, yüksek doz vitamin ya da bitki özütü eklenmiş karışım ürünlerde risk kolajenden değil bu eklerden gelebilir. Biotin bazı kan testlerinin sonucunu etkileyebilir; tahlilden önce kullandığınızı belirtmek iyi olur.
 
-## Eklem ağrısı ya da cilt değişikliği ne zaman kolajenle beklenmemeli?
+## Hangi eklem ya da cilt belirtisi yaşa bağlanmamalı?
 
 Kolajen çoğu zaman yaşla gelen genel şikâyetler için alınır. Bazı belirtiler ise yaşa bağlanıp ertelenmemesi gereken durumlara işaret eder:
 

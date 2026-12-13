@@ -29,7 +29,7 @@ relatedArticles:
 
 Akne vulgaris, halk arasında **sivilce** dediğimiz şeyin tıbbi adıdır. Kıl kökünü ve ona bağlı yağ bezini (pilosebase ünite) tutan, aylar hatta yıllar süren iltihabi bir cilt hastalığıdır; en çok yüzde, ardından göğüs, sırt ve omuzlarda görülür. "Vulgaris" Latincede "yaygın" demektir ve ad hakkını verir: [StatPearls derlemesine](https://www.ncbi.nlm.nih.gov/books/NBK459173/) göre akne dünyada en sık görülen sekizinci hastalıktır ve gençlerin yaklaşık %85'ini etkiler.
 
-Ergenlikte birkaç siyah nokta ile 30'lu yaşlarda çenede tekrarlayan ağrılı şişlikler aynı hastalığın farklı yüzleridir. Hangisiyle karşı karşıya olduğunuzu anlamak, neyin işe yarayacağını da belirler.
+Ergenlikte birkaç siyah nokta ile 30'lu yaşlarda çenede tekrarlayan ağrılı şişlikler aynı hastalığın farklı yüzleridir. Hangisiyle karşı karşıya olduğunuzu anlamak, tedavinin yönünü de belirler.
 
 ## Akne ile sivilce aynı şey mi?
 
@@ -39,7 +39,7 @@ Akneye benzeyen ama başka bir hastalık olan durumlar da var. Yüzün ortasınd
 
 ## Akne vulgaris nasıl oluşur?
 
-Süreç, gözle görülmeyen bir tıkaçla başlar. [NIAMS'ın anlatımıyla](https://www.niams.nih.gov/health-topics/acne) sağlıklı ciltte yağ bezinin ürettiği sebum gözenekten deri yüzeyine çıkar, kıl kökünü kaplayan hücreler de dökülüp gider. Aknede bu hücreler sebumla birbirine yapışır ve gözenek ağzını kapatır. Mikroskopla görülebilen bu ilk tıkaca **mikrokomedon** denir; bütün akne lezyonları ondan gelişir.
+Süreç, gözle görülmeyen bir tıkaçla başlar. [NIAMS'ın anlatımıyla](https://www.niams.nih.gov/health-topics/acne) sağlıklı ciltte yağ bezinin ürettiği sebum gözenekten deri yüzeyine çıkar, kıl kökünü kaplayan hücreler de dökülüp gider. Aknede bu hücreler sebumla birbirine yapışır ve gözenek ağzını kapatır. Mikroskopla görülebilen bu ilk tıkaca **mikrokomedon** denir; [StatPearls'ün özetlediği gibi](https://www.ncbi.nlm.nih.gov/books/NBK459173/) gözle görülen iltihaplı ya da iltihapsız lezyonlar bu aşamadan gelişir.
 
 Dört etken bu tıkacı büyütür:
 
@@ -70,7 +70,7 @@ Bu ayrım pratikte önemlidir: yalnızca siyah ve beyaz noktadan oluşan akne il
 Akne tek bir nedene bağlı değildir. Kaynaklarda öne çıkan etkenler şunlar:
 
 - **Hormon değişimleri:** Ergenlik, adet döngüsünün ikinci yarısı, gebelik ve menopoz. StatPearls'e göre adet döneminden önce alevlenme, adet gören kişilerin %70'ine kadarında görülür.
-- **Aile öyküsü:** Birinci derece yakınında akne olanlarda risk, olmayanlara göre 3 kata kadar yüksek bulunmuştur.
+- **Aile öyküsü:** StatPearls'e göre birinci derece yakınında akne olanlarda risk, olmayanlara göre 3 kata kadar yüksek olabilir.
 - **Hormonal hastalıklar:** Polikistik over sendromu gibi androjen fazlalığına yol açan durumlar.
 - **İlaçlar:** Kortikosteroidler, lityum, bazı epilepsi ilaçları ve hormon içeren ilaçlar.
 - **Sürtünme ve basınç:** Kask, sıkı giysi, sırt çantası, bant.
@@ -81,7 +81,7 @@ Akne tek bir nedene bağlı değildir. Kaynaklarda öne çıkan etkenler şunlar
 
 Kanıt sınırlı ama tamamen boş da değil. StatPearls, gençlerde yüksek glisemik yüklü beslenme ve fazla süt tüketimiyle akne arasında ilişki bulan çalışmalara dikkat çeker; çikolatanın akneyi kötüleştirdiğine dair ise güçlü bir kanıt yoktur. Bu ilişkiler gözlemseldir, yani bir besini kesmenin sivilceyi geçireceğini göstermez. Şekeri ve rafine karbonhidratı azaltmanın genel sağlık açısından mantığını [beslenme rehberimizde](/longevity/beslenme) bulabilirsiniz. Vitamin ve mineral eksikliklerinin akneyle ilişkisini ise [demir eksikliği akne yapar mı](/blog/demir-eksikligi-akne-yapar-mi) yazısında ayrıca inceledik.
 
-Stres de akneyi doğrudan başlatmasa da şiddetini artırabilir.
+StatPearls, psikolojik stresin de daha ağır akneyle ilişkili olduğunu, bunun büyük olasılıkla stres hormonları üzerinden gerçekleştiğini belirtir.
 
 ## Akne vulgaris kaç yaşında başlar, ne zaman geçer?
 

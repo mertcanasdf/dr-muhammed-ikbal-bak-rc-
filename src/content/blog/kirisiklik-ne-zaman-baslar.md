@@ -9,7 +9,7 @@ image: "/assets/images/generated/articles/kirisiklik-ne-zaman-baslar.webp"
 readTime: "7 dk"
 takeaways:
   - "İnce çizgiler 25 yaştan sonra başlayabilir; belirgin kırışıklık çoğu kişide 40'lı yaşlarda dikkat çeker, 65'ten sonra daha da belirginleşir."
-  - "Kırışıklığın ne zaman başlayacağını takvim yaşından çok güneş ve sigara belirler: 186 tek yumurta ikizinde daha uzun sigara ve daha çok güneş, daha yaşlı görünümle ilişkili bulundu."
+  - "Kırışıklığın ne zaman başlayacağını takvim yaşından çok güneş ve sigara belirler: 186 tek yumurta ikizi çiftinde daha uzun sigara ve daha çok güneş, daha yaşlı görünümle ilişkili bulundu."
   - "Her gün güneş kremi sürenlerde 4,5 yıl boyunca ölçülebilir cilt yaşlanması artışı görülmedi; ara sıra sürenlere göre yaşlanma %24 daha azdı."
   - "Var olan ince çizgilerde en tutarlı kanıt topikal retinoidlerdedir; kremlerin etkisi için en az 6 hafta, bazen 3 ay gerekir."
 relatedArticles:

@@ -1,9 +1,9 @@
 ---
 title: "İnflamasyon Nasıl Geçer? Akut ve Kronik İltihapta Süreç"
-seoTitle: "İnflamasyon Nasıl Geçer? Akut ve Kronik İltihap"
+seoTitle: "İnflamasyon Nasıl Geçer? Kronik İnflamasyonda Ne Yapılır"
 date: 2026-11-08
-updated: 2026-11-08
-description: "İnflamasyon nasıl geçer, ne kadar sürer? Akut ve kronik iltihabın farkını, CRP sonucunun anlamını, beslenme, uyku ve hareketin kanıtını öğrenin."
+updated: 2026-12-13
+description: "İnflamasyon nasıl geçer, kronik inflamasyon iyileşir mi? Akut ve kronik iltihabın farkı, CRP sonucunun anlamı, beslenme, uyku ve hareketin kanıtı."
 category: "Longevity Bilimi"
 image: "/assets/images/generated/articles/inflamasyon-nasil-gecer.webp"
 readTime: "7 dk"
@@ -61,7 +61,7 @@ Bu dönemde şişliği her ne pahasına olursa olsun bastırmak gerekmez. Ağrı
 
 ## Kronik inflamasyon nasıl geçer?
 
-İlk soru "ne yemeliyim?" değil, "bunu ne sürdürüyor?" olmalıdır. StatPearls'e göre kronik inflamasyonun kaynağı temizlenemeyen bir enfeksiyon, silika tozu gibi uzun süreli bir maruziyet, romatoid artrit ya da lupus gibi otoimmün hastalık, Ailevi Akdeniz Ateşi gibi otoinflamatuvar bir bozukluk veya tekrarlayan akut ataklar olabilir. Böyle bir tanı varsa asıl yol hastalığın kendi tedavisidir. Yaşam tarzı onun yanında yer alır, yerine geçmez.
+Kronik inflamasyon, onu sürdüren neden bulunup tedavi edildiğinde ve karın yağı, hareketsizlik, sigara ya da yetersiz uyku gibi değiştirilebilir etkenler azaltıldığında geriler. Bu yüzden ilk soru "ne yemeliyim?" değil, "bunu ne sürdürüyor?" olmalıdır. StatPearls'e göre kronik inflamasyonun kaynağı temizlenemeyen bir enfeksiyon, silika tozu gibi uzun süreli bir maruziyet, romatoid artrit ya da lupus gibi otoimmün hastalık, Ailevi Akdeniz Ateşi gibi otoinflamatuvar bir bozukluk veya tekrarlayan akut ataklar olabilir. Böyle bir tanı varsa asıl yol hastalığın kendi tedavisidir. Yaşam tarzı onun yanında yer alır, yerine geçmez.
 
 Düşük dereceli, belirli bir hastalığa bağlanmayan inflamasyonda ise değiştirilebilir etkenlerin ağırlığı artar:
 
@@ -114,6 +114,10 @@ Antibiyotik yalnız bakterileri hedefler, inflamasyonun kendisini söndürmez. B
 ### Vücuttaki iltihap kendiliğinden geçer mi?
 
 Akut olanların çoğu geçer. Kronik inflamasyonda ise onu sürdüren etken devam ettiği sürece kendiliğinden kaybolması beklenmez.
+
+### Kronik inflamasyon iyileşir mi?
+
+Nedenine bağlıdır. Sigara, hareketsizlik ya da karın bölgesinde biriken yağla ilişkili düşük dereceli inflamasyon, bu etkenler değiştikçe azalabilir. Romatoid artrit ya da lupus gibi otoimmün hastalıklarda ise inflamasyon çoğu zaman tamamen ortadan kalkmaz; hastalığa özgü tedaviyle kontrol altına alınması hedeflenir.
 
 ### İnflamasyon evde nasıl azalır?
 

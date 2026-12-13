@@ -57,7 +57,7 @@ Güneşin kırışıklıktaki payı en iyi bilinen dış etkendir, ama mekanizma
 
 [1997'de NEJM'de yayımlanan bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/9358139/) araştırmacılar 21–58 yaş arası gönüllülerin kalça derisini kontrollü UV ışığına tuttu ve biyopsiyle inceledi:
 
-- **Tek bir maruziyet** üç ayrı kolajen parçalayıcı enzimin yapımını artırdı.
+- **Tek bir maruziyet** kolajeni parçalayan üç matriks metalloproteinaz enziminin (kolajenaz, jelatinaz, stromelizin) yapımını artırdı.
 - Işınlanan deride tip I kolajen liflerinin yıkımı, ışınlanmayan bölgeye göre **%58 yüksekti**.
 - İki günde bir yapılan dört maruziyette bu enzimlerin etkinliği bir hafta boyunca yüksek kaldı.
 
@@ -88,7 +88,7 @@ Pratikte uyku çizgisini tanımanın yolu basittir: sık yattığınız taraftak
 
 Östrojen, deri hücrelerinde kolajen ve nem tutan maddelerin yapımını destekler. [Brincat ve arkadaşlarının 1985 çalışmasında](https://pubmed.ncbi.nlm.nih.gov/3978054/), hormon tedavisi almayan menopoz sonrası kadınlarda deri kolajeni takvim yaşıyla değil, menopozdan bu yana geçen süreyle ilişkili olarak azalıyordu. [1987'deki devam çalışması](https://pubmed.ncbi.nlm.nih.gov/3828252/) da aynı düşüşü uyluk derisinde gösterdi.
 
-[Aynı grubun 2003 derlemesi](https://pubmed.ncbi.nlm.nih.gov/12762829/) mekanizmayı şöyle özetler: östrojen eksikliği kolajeni azaltır, deriye su bağlayan glikozaminoglikanları düşürür, deri hem esnekliğini hem dolgunluğunu kaybeder ve sonuç kırışıklık olarak görünür. 186 tek yumurta ikizini karşılaştıran [Guyuron çalışmasında](https://pubmed.ncbi.nlm.nih.gov/19337100/) hormon tedavisi kullananların daha genç göründüğü bulundu. Bu bir gözlemdir; hormon tedavisinin kırışıklık için kullanılmasını desteklemez, kararı başka sağlık konuları belirler.
+[Aynı grubun 2003 derlemesi](https://pubmed.ncbi.nlm.nih.gov/12762829/) mekanizmayı şöyle özetler: östrojen eksikliği kolajeni azaltır, deriye su bağlayan glikozaminoglikanları düşürür, deri hem esnekliğini hem dolgunluğunu kaybeder ve sonuç kırışıklık olarak görünür. 186 tek yumurta ikizi çiftini karşılaştıran [Guyuron çalışmasında](https://pubmed.ncbi.nlm.nih.gov/19337100/) hormon tedavisi kullananların daha genç göründüğü bulundu. Bu bir gözlemdir; hormon tedavisinin kırışıklık için kullanılmasını desteklemez, kararı başka sağlık konuları belirler.
 
 ## Yüzün iskeleti de değişir mi?
 
@@ -109,7 +109,7 @@ Bu yüzden 60'lı yaşlarda yüzdeki kırışıklık ve sarkmanın bir kısmı, 
 
 ## Oluşma şekli neyi değiştirir?
 
-Kırışıklığın nasıl oluştuğunu bilmek, neyin işe yarayacağını da gösterir. Güneşe bağlı kolajen yıkımı her gün tekrarlandığı için en güçlü koruma günlük güneş korumasıdır. Retinoidler bu yıkımı başlatan enzim artışını baskılar; aynı NEJM çalışmasında UV öncesi sürülen tretinoin enzim etkinliğini %70–80 azalttı. Yağ ve kemik kaybına bağlı derin çizgilerde ise kremlerin etkisi sınırlıdır.
+Bu mekanizmalar, korumanın nereden başlaması gerektiğini de belirler. Güneşe bağlı kolajen yıkımı her gün tekrarlandığı için en güçlü koruma günlük güneş korumasıdır. Retinoidler bu yıkımı başlatan enzim artışını baskılar; aynı NEJM çalışmasında UV öncesi sürülen tretinoin enzim etkinliğini %70–80 azalttı. Yağ ve kemik kaybına bağlı derin çizgilerde ise kremlerin etkisi sınırlıdır.
 
 Hangi yaşta neyin kanıtı olduğunu ve yaşa göre seyri [kırışıklık ne zaman başlar](/blog/kirisiklik-ne-zaman-baslar) yazısında, günlük korunmanın sırasını [cilt yaşlanmasını önlemek için ne yapılmalı](/blog/cilt-yaslanmasini-onlemek-icin-ne-yapilmali) yazısında anlattık. Konunun genel çerçevesi [Skin Longevity ve medikal estetik rehberimizde](/medikal-estetik).
 
@@ -118,7 +118,7 @@ Hangi yaşta neyin kanıtı olduğunu ve yaşa göre seyri [kırışıklık ne z
 Kırışıklık yavaş oluşur. Birkaç gün ya da saat içinde ortaya çıkan değişiklik farklı değerlendirilmelidir:
 
 - **Yüzün bir tarafı birden düştüyse:** Ağız kenarı ya da göz kapağı aniden sarktıysa, gülümsemek zorlaştıysa bu inme ya da yüz felcinin belirtisi olabilir. [NHS](https://www.nhs.uk/conditions/stroke/symptoms/) yüzün bir tarafındaki ani düşmede acil yardım çağrılmasını önerir; belirtiler geçse bile. [Yüz felcinde de](https://www.nhs.uk/conditions/bells-palsy/) tedavi ilk 72 saatte başlandığında daha etkilidir.
-- **Güneş gören deride büyüyen ya da değişen bir leke veya kabarıklık:** [NHS'e göre](https://www.nhs.uk/conditions/non-melanoma-skin-cancer/symptoms/) büyüyen, rengi ya da dokusu değişen ya da dört haftadan uzun süre kanayan, kabuklanan, kaşınan bir alan muayene edilmelidir. Güneş hasarı hem kırışıklığa hem bu değişikliklere yol açtığı için ikisi aynı bölgede görülebilir.
+- **Güneş gören deride büyüyen ya da değişen bir leke veya kabarıklık:** [NHS'e göre](https://www.nhs.uk/conditions/non-melanoma-skin-cancer/symptoms/) büyüyen ya da rengi veya dokusu değişen bir oluşum ile dört haftadan uzun süre ağrıyan, kaşınan, kanayan ya da kabuklanan bir alan muayene edilmelidir. Güneş hasarı hem kırışıklığa hem bu değişikliklere yol açtığı için ikisi aynı bölgede görülebilir.
 
 ## Sık sorulan sorular
 

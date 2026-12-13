@@ -2,7 +2,7 @@
 title: "Niacinamide (Niasinamid) Nedir? Zararları, Faydaları ve Kullanımı"
 seoTitle: "Niacinamide Zararları ve Faydaları: Nasıl Kullanılır?"
 date: 2026-10-29
-updated: 2026-10-29
+updated: 2026-12-13
 description: "Niacinamide zararları neler, cilde faydası ne kadar kanıtlı? Tahriş riskini, serumun rutindeki yerini, asit ve retinolle kullanımını görün."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/niacinamide-zararlari.webp"
@@ -64,9 +64,13 @@ Cilde sürülen niacinamide genellikle iyi tolere edilir; bildirilen yakınmalar
 
 Molekül aynıdır, fark oran ve formüldedir. Serumlar genellikle daha yüksek oran ve daha az yağ içerir; hassas ciltte tahriş riski kremden biraz daha yüksek olabilir. Burada aktarılan çalışmalarda %1 ile %5 arası oranlar kullanılmıştır; piyasadaki %10 ve üzeri ürünlerin bundan daha etkili olduğunu gösteren karşılaştırmalı kanıt sınırlıdır. Yani yüksek oran, daha fazla fayda değil, bazen yalnızca daha fazla tahriş demektir. Serum ile krem arasında seçim yaparken önce [cilt tipinizi evde nasıl anlayacağınıza](/blog/cilt-tipimi-nasil-anlarim) bakmak işinizi kolaylaştırır.
 
-### Niacinamide sivilce yapar mı?
+### Niacinamide sivilce kusturur mu, sivilce yapar mı?
 
-Niacinamide'in kendisinin gözenek tıkadığına dair kanıt yoktur. Yeni bir ürünle beliren küçük kabarcıklar çoğu zaman formüldeki yağlardan, silikonlardan ya da parfümden kaynaklanır; bazen de tahrişin kendisi sivilceye benzeyen bir görüntü oluşturur. Bu yüzden suçlu, etiketin tamamına bakmadan yalnızca niacinamide sayılmamalıdır.
+Niacinamide'in sivilce kusturduğunu gösteren bir çalışma yoktur. Halk arasında "sivilce kusturma" (İngilizcede *purging*) denen geçici alevlenme, cildin yenilenmesini hızlandıran retinoidler ve peeling asitleriyle ilişkilendirilen bir durumdur; niacinamide bu grupta değildir, cildi soymaz ve hücre yenilenmesini hızlandıran bir içerik olarak tanımlanmaz. [DermNet](https://dermnetnz.org/topics/nicotinamide) de nikotinamidin iyi tolere edildiğini ve retinoidleri kaldıramayan kişilerde çoğu zaman kullanılabildiğini belirtir.
+
+Bu yüzden niacinamide'e başladıktan sonra çıkan sivilceyi "kusma, geçer" diye beklemek yerine nedenine bakmak daha doğrudur. Aynı rutine yeni bir retinol ya da asit eklendiyse alevlenme büyük olasılıkla ondandır. Sivilce daha önce hiç çıkmayan bir bölgede beliriyor, kızarıklık ve batmayla birlikte geliyor ya da haftalar geçtikçe artıyorsa, ürünü bırakıp cildin sakinleşip sakinleşmediğini izlemek en açıklayıcı denemedir.
+
+Niacinamide'in kendisinin gözenek tıkadığına dair de kanıt yoktur. Yeni bir ürünle beliren küçük kabarcıklar çoğu zaman formüldeki yağlardan, silikonlardan ya da parfümden kaynaklanır; bazen de tahrişin kendisi sivilceye benzeyen bir görüntü oluşturur. Bu yüzden suçlu, etiketin tamamına bakmadan yalnızca niacinamide sayılmamalıdır.
 
 ### Ağızdan alınan nikotinamid ayrı bir konu
 
@@ -132,6 +136,10 @@ Bir ürünü bıraktıktan sonra birkaç gün içinde geçen hafif kızarıklık
 Cilt yaşlanmasıyla ilgili diğer rehberler [Skin Longevity ve medikal estetik sayfasında](/medikal-estetik) bir arada.
 
 ## Sık sorulan sorular
+
+### Niacinamide kaç günde etki eder?
+
+Günler değil haftalar söz konusudur. Yağlanmadaki azalma çalışmalarda 4–6 haftada, leke ve ince çizgi görünümündeki değişiklik 8–12 haftada ölçülmüştür. İlk hafta içinde belirgin bir fark beklemek gerçekçi değildir; o dönemde fark edilen şey çoğu zaman tahriş olup olmadığıdır.
 
 ### Niacinamide her gün kullanılır mı?
 

@@ -1,9 +1,9 @@
 ---
 title: "B12 Vitamini Nedir, Hangi Besinlerde Bulunur? Ne İşe Yarar?"
-seoTitle: "B12 Vitamini Nedir, Hangi Besinlerde Bulunur?"
+seoTitle: "B12 Vitamini Ne İşe Yarar, Hangi Besinlerde Bulunur?"
 date: 2026-11-13
-updated: 2026-11-13
-description: "B12 vitamini nedir, ne işe yarar, hangi besinlerde bulunur? Et, balık, süt, yumurtadaki miktarları, bitkisel kaynak yanılgılarını ve günlük ihtiyacı görün."
+updated: 2026-12-13
+description: "B12 vitamini ne işe yarar, hangi besinlerde bulunur? Et, balık, süt ve yumurtadaki miktarlar, cevizde B12 olup olmadığı ve günlük ihtiyaç tek sayfada."
 category: "Beslenme"
 image: "/assets/images/generated/articles/b12-vitamini-nedir-hangi-besinlerde-bulunur.webp"
 readTime: "7 dk"
@@ -119,6 +119,10 @@ Vitamin ve mineral kaynaklarını birlikte düşünmek isteyenler için [D vitam
 ### B12 vitamini nelerde bulunur, en çok hangi besinde var?
 
 Et, sakatat, balık, deniz ürünleri, süt ürünleri ve yumurtada bulunur. Okunan tablolarda en yüksek değerler kabuklu deniz ürünleri ile ahtapotta (100 gramda 15–20 mikrogram), ardından kırmızı ette görülür; karaciğer de en zengin kaynaklar arasında sayılır.
+
+### Ceviz B12'ye iyi gelir mi?
+
+Hayır, cevizde B12 vitamini yoktur. Ceviz omega-3 (ALA), lif ve magnezyum açısından değerli bir kuruyemiştir, ama [NHS](https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/) B12'nin bitkisel besinlerde doğal olarak bulunmadığını belirtir. B12 düzeyi düşük çıkan biri için ceviz yemek değeri yükseltmez; düşüklüğün nedeni (yetersiz alım mı, emilim sorunu mu) ayrıca araştırılır.
 
 ### Yumurta ve yoğurt B12 için yeterli mi?
 

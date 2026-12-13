@@ -78,7 +78,7 @@ Bu, proteinli besinlerin önemsiz olduğu anlamına gelmez. [MedlinePlus protein
 
 [2019 tarihli küçük bir insan çalışması](https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2019.00163/full), 15 sağlıklı ve aktif erkekte süt proteinleri, kolajen kaynakları ve kemik suyu tüketimi sonrasındaki kan amino asitlerini üç saat boyunca izledi. Kaynaklara göre glisin ve lösin yanıtları farklıydı. Araştırmacılar kandaki artışın hedef dokuda ne ölçüde kullanılacağını ayrıca bilmek gerektiğini belirtti.
 
-Bu araştırma kırışıklık tedavisini veya eklem ağrısının düzelmesini ölçmedi. Katılımcıların özellikleri de sonucu bütün yaşlara ve hastalıklara genellemeyi sınırlar. Bir kan ölçümündeki değişiklikten “bu çorba cildi yeniler” sonucu çıkarılamaz.
+Bu araştırma kırışıklık tedavisini veya eklem ağrısının düzelmesini ölçmedi. Katılımcıların özellikleri de sonucu bütün yaşlara ve hastalıklara genellemeyi sınırlar. Bir kan ölçümündeki değişiklikten “bu çorba cildi yeniler” sonucu çıkarılamaz. Takviye kullananların sık sorduğu saat, aç-tok ve süre sorularına [kolajen ne zaman kullanılır](/blog/kolajen-ne-zaman-kullanilir) yazısında yanıt verdik.
 
 ## Kemik suyu ve paça çorbasında ne kadar kolajen var?
 

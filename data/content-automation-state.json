@@ -3636,6 +3636,27 @@
       "preparedAt": "2026-12-13T09:42:36.721Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-13T09:42:39.572Z"
+    },
+    {
+      "day": "2026-12-13",
+      "slug": "kolajen-ne-zaman-kullanilir",
+      "sourceArticleSha256": "45c2faf3a44322d3f856804221373566d9c509fd77af9f27997cfc8f913f108c",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/kolajen-ne-zaman-kullanilir",
+        "htmlTitle": "Kolajen Ne Zaman Kullanılır? Sabah mı, Akşam mı?",
+        "metaDescription": "Kolajen sabah mı akşam mı, aç mı tok mu alınır? Hangi yaşta başlanır, kaç ayda etki eder? Araştırmaların gösterdiğini ve göstermediğini açıkça okuyun.",
+        "headline": "Kolajen Ne Zaman Kullanılır? Saat, Yaş ve Süre Rehberi",
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "wordCount": 1295,
+        "bodyTextSha256": "23514ceee17ba67822c18dc6067d46557ea8fe3d317c29f2ed57371da8eaef98",
+        "htmlSha256": "ba7f76acf5ae43b04827a25d5f5310367f3372b51aa336a703401ce6a6dac44a"
+      },
+      "commit": "582c21c154ec13ae37e0b18a345720ccd66aafd7",
+      "parent": "dbf0114723bc25e67ea4680318ad1f10d21da38d",
+      "preparedAt": "2026-12-13T10:10:32.291Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-13T10:10:35.210Z"
     }
   ],
   "ctrChanges": [

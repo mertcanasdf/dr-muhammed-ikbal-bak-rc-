@@ -111,7 +111,7 @@ Lazer ya da benzeri bir işlem sonrası hangi ürünün ne zaman sürüleceğini
 
 ## Nemlendirici yüze zararlı mı?
 
-Nemlendirici zararı çoğunlukla bileşenden ya da uyumsuz üründen gelir. AAD, kuru ciltte alkol, alfa hidroksi asit (AHA) ve parfümden kaçınmayı, "doğal" etiketinin alerjiye karşı güvence olmadığını ("doğal" ifadesi hipoalerjenik demek değildir) belirtir. Çok kuru ciltte "komedojenik değil" (non-comedogenic) ibaresi aranabilir. Yüzde sivilce artışı, yanma ya da döküntü ürünün size uymadığına işaret edebilir; yeni ürünleri aynı anda değil, birer birer eklemek nedeni bulmayı kolaylaştırır.
+Nemlendirici zararı çoğunlukla bileşenden ya da uyumsuz üründen gelir. AAD, kuru ciltte alkol, alfa hidroksi asit (AHA) ve parfümden kaçınmayı, "doğal" etiketinin alerjiye karşı güvence olmadığını ("doğal" ifadesi hipoalerjenik demek değildir) belirtir. Çok kuru ciltte "komedojenik değil" (non-comedogenic) ibaresi aranabilir. Yüzde sivilce artışı, yanma ya da döküntü ürünün size uymadığına işaret edebilir (gözenek tıkayan ürünlerin akneyle ilişkisini [akne vulgaris nedir](/blog/akne-vulgaris-nedir) yazısında ele aldık); yeni ürünleri aynı anda değil, birer birer eklemek nedeni bulmayı kolaylaştırır.
 
 ## Alışveriş öncesi kısa karar listesi
 

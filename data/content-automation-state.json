@@ -3657,6 +3657,27 @@
       "preparedAt": "2026-12-13T10:10:32.291Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-13T10:10:35.210Z"
+    },
+    {
+      "day": "2026-12-13",
+      "slug": "akne-vulgaris-nedir",
+      "sourceArticleSha256": "96ab1ca34527eded676c1f17695edfca41c8ce02048cf8520852c4695685e601",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/akne-vulgaris-nedir",
+        "htmlTitle": "Akne Vulgaris Nedir? Türleri, Nedenleri ve Tedavisi",
+        "metaDescription": "Akne vulgaris nedir, sivilceden farkı var mı? Siyah nokta, papül ve nodül gibi türleri, oluşum nedenleri, evrelemesi ve kılavuzlardaki tedavi seçenekleri.",
+        "headline": "Akne Vulgaris Nedir? Sivilce Türleri, Nedenleri ve Tedavi Seçenekleri",
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "wordCount": 1247,
+        "bodyTextSha256": "e5f1965f057f3795b59598604b08efbc1f36e9ab707f45dfb54a5ab689c3b91b",
+        "htmlSha256": "2b77ad7f690c2950bb738da4448161486dab0e6dff147b8d4a108e66398a44a2"
+      },
+      "commit": "d8bf78c9400a47f8fdd8f874b09febd35616108c",
+      "parent": "582c21c154ec13ae37e0b18a345720ccd66aafd7",
+      "preparedAt": "2026-12-13T14:10:35.944Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-13T14:10:39.125Z"
     }
   ],
   "ctrChanges": [

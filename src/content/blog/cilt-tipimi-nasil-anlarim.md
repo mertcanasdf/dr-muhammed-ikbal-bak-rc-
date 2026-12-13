@@ -43,6 +43,8 @@ Sonuç bir kere bakmakla kesinleşmez; cilt mevsimle, yaşla ve kullandığını
 | Normal | Ne kuru yama ne yağlı his; yağ ve nem dengede |
 | Hassas | Batma, yanma, kaşıntı, kızarıklık; her tiple birlikte görülebilir |
 
+Yağlı ciltte sık görülen siyah nokta ve sivilce, cilt tipinin bir özelliği değil, ayrı bir hastalığın işareti olabilir; bu ayrımı [akne vulgaris nedir](/blog/akne-vulgaris-nedir) yazısında anlattık.
+
 ## Cilt tipimi nasıl anlarım? Evde 30 dakikalık test
 
 Test için özel alet gerekmez. Önemli olan, cildi ürünlerden arındırıp kendi hâline bırakmaktır.

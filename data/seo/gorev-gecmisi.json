@@ -2417,5 +2417,29 @@
     "topic": "kolajen ne zaman kullanılır",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "rozasea hastalığı nedir",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "retinoid kremler nedir",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-13",
+    "type": "yeni-yazi",
+    "slug": "akne-vulgaris-nedir",
+    "topic": "akne vulgaris nedir",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

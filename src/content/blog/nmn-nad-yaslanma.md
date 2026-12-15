@@ -87,7 +87,7 @@ Yukarıdaki derlemede, 4–12 hafta süren çalışmalarda ciddi bir yan etki g�
 - **Süre:** En uzun çalışmalar üç ay sürdü. Yıllarca kullanımın güvenliği bilinmiyor.
 - **Kim çalışıldı:** Katılımcılar çoğunlukla sağlıklı yetişkinlerdi. Gebeler, emzirenler, kanser tanısı olanlar ve çok sayıda ilaç kullananlar çalışmalara alınmadı.
 
-NAD+ metabolizması hücre büyümesi ve iltihapla da ilişkili olduğundan bu gruplar için güvenlik verisi yoktur. Düzenli ilaç kullanan birinde herhangi bir takviyenin ilaçlarla etkileşimi ayrıca değerlendirilmelidir.
+NAD+ metabolizması hücre büyümesi ve iltihapla da ilişkili olduğundan bu gruplar için güvenlik verisi yoktur. Düzenli ilaç kullanan birinde herhangi bir takviyenin ilaçlarla etkileşimi ayrıca değerlendirilmelidir. Hücre enerjisi için pazarlanan bir başka molekül olan [koenzim Q10'un varfarinle etkileşimi](/blog/koenzim-q10-nedir) buna bilinen bir örnektir.
 
 ## NMN takviyesi ilaç mı?
 

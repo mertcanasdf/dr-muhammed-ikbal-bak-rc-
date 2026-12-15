@@ -75,7 +75,7 @@ Akne tek bir nedene bağlı değildir. Kaynaklarda öne çıkan etkenler şunlar
 - **İlaçlar:** Kortikosteroidler, lityum, bazı epilepsi ilaçları ve hormon içeren ilaçlar.
 - **Sürtünme ve basınç:** Kask, sıkı giysi, sırt çantası, bant.
 - **Gözenek tıkayan ürünler:** Yağlı makyaj ve saç ürünleri.
-- **Ovalamak ve sıkmak:** Sert peeling ve sivilceyi patlatmak iltihabı artırır.
+- **Ovalamak ve sıkmak:** Sert peeling ve sivilceyi patlatmak iltihabı artırır. Klinikte asitle yapılan [kimyasal peeling](/blog/kimyasal-peeling-nedir) ise bundan farklı bir işlemdir.
 
 ### Beslenme sivilce yapar mı?
 

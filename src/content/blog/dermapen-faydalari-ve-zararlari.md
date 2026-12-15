@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/altin-igne.webp"
   - slug: "kimyasal-peeling-nedir"
     category: "Skin Longevity"
-    title: "Kimyasal Peeling Nedir? Nasıl Yapılır, Ne İşe Yarar, Zararları"
+    title: "Kimyasal Peeling Nedir, Ne İşe Yarar? Nasıl Yapılır, Zararları"
     image: "/assets/images/generated/articles/kimyasal-peeling-nedir.webp"
   - slug: "gunes-lekesi-nasil-gecer"
     category: "Skin Longevity"

@@ -1,8 +1,8 @@
 ---
 title: "Koenzim Q10 Nedir, Ne İşe Yarar? Faydaları ve Besin Kaynakları"
-seoTitle: "Koenzim Q10 Nedir, Ne Demek? Ne İşe Yarar, Nelerde Var"
+seoTitle: "Koenzim Q10 Nedir, Ne İşe Yarar? Faydaları, Kaynakları"
 date: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-15
 description: "Koenzim Q10 ne demek, ne işe yarar? Hücrede enerji üretimindeki rolü, kalp ve migren kanıtları, en çok hangi besinlerde bulunduğu ve varfarin etkileşimi."
 category: "Beslenme"
 image: "/assets/images/generated/articles/koenzim-q10-nedir.webp"
@@ -27,13 +27,19 @@ relatedArticles:
     image: "/assets/images/generated/articles/omega-3-ne-ise-yarar.webp"
 ---
 
-Koenzim Q10 (CoQ10), vücudun çoğu dokuda kendisinin ürettiği, hücrelerin enerji elde etmesinde görev alan ve [antioksidan olarak da çalışan](https://www.cancer.gov/about-cancer/treatment/cam/patient/coenzyme-q10-pdq) yağda çözünür bir bileşiktir. En çok kalp, karaciğer, böbrek ve pankreasta bulunur. Takviye olarak en çok konuşulan faydası kalp yetmezliğindeki ek tedavi verisidir; migrende atak sıklığı için umut veren, statin kas ağrısı için ise çelişkili sonuçlar var.
+Koenzim Q10 (CoQ10), vücudun kendi ürettiği, yağda çözünen bir maddedir; hücrenin besinden enerji elde etmesine yardım eder ve [antioksidan olarak çalışır](https://www.cancer.gov/about-cancer/treatment/cam/patient/coenzyme-q10-pdq). Takviyesinin en güçlü verisi, kalp yetmezliğinde ilaç tedavisine ek kullanımdan gelir; sağlıklı kişide enerji ya da performans artırdığı gösterilmemiştir.
+
+En çok kalp, karaciğer, böbrek ve pankreasta bulunur. Migrende atak sıklığı için umut veren, statin kas ağrısı için çelişkili sonuçlar var.
 
 Türkçe sayfalardaki uzun "9 fayda" listeleri bu farkı genellikle göstermez. Bu yazıda her iddiayı, arkasındaki insan araştırmasının gücüyle birlikte okuyabilirsiniz.
 
+## Koenzim ne demek?
+
+Koenzim, bir enzimin işini yapabilmesi için gereken yardımcı moleküldür. Enzimi bir makineye benzetirsek koenzim ona takılan, parçayı bir istasyondan diğerine taşıyan uçtur. Vücutta birçok koenzim vardır; B3 vitamininden yapılan NAD bunlardan biridir. Koenzim Q10'daki "Q" molekülün kinon yapısını, "10" ise kuyruğundaki on tekrarlı birimi anlatır. Yani 10 bir doz ya da güç derecesi değildir.
+
 ## Koenzim Q10 ne işe yarar? Vücuttaki iki temel görevi
 
-CoQ10'un adındaki "koenzim", bir enzimin işini yapabilmesi için gereken yardımcı molekül demektir. Görevleri iki başlıkta toplanır:
+CoQ10'un görevleri iki başlıkta toplanır:
 
 - **Enerji üretimi:** Hücrenin enerji santrali olan [mitokondride](/blog/mitokondri-sagligi-nasil-desteklenir) elektron taşıma zincirinin bir parçasıdır. Bu nedenle enerji ihtiyacı yüksek dokularda yoğun bulunur.
 - **Antioksidan koruma:** İndirgenmiş biçimi olan ubikinol, hücre zarlarını oksidatif hasara karşı korumaya katılır.
@@ -132,6 +138,10 @@ Hayır, takviye olarak satılır. Ulusal Kanser Enstitüsü, ABD'de takviyelerin
 ### Koenzim Q10 kilo verdirir mi?
 
 Okuduğumuz kaynaklarda kilo kaybını destekleyen bir bulgu yok.
+
+### Koenzim Q10 her gün içilir mi?
+
+Kalp yetmezliği çalışmasında katılımcılar onu iki yıl boyunca her gün aldı, yani uzun süreli kullanımın verisi hekim izlemindeki hastalardan geliyor. Sağlıklı kişiler için resmî bir günlük alım önerisi yoktur ve her gün alması gerektiğini gösteren bir çalışmaya rastlamadık. Düzenli ilaç kullanıyorsanız, özellikle varfarin alıyorsanız, başlamadan önce hekiminize ya da eczacınıza sorun.
 
 ### Besinlerle takviyedeki miktara ulaşılır mı?
 

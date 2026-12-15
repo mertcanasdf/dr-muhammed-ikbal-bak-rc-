@@ -15,7 +15,7 @@ takeaways:
 relatedArticles:
   - slug: "kitap-okuma-ve-beyin"
     category: "Zihin & Sosyal Yaşam"
-    title: "Kitap Okumak Beyni ve Bilişsel Yaşlanmayı Nasıl Etkiler?"
+    title: "Kitap Okumak Beyne Nasıl Fayda Sağlar? Okuyunca Beyinde Ne Olur?"
     image: "/assets/images/generated/articles/kitap-okuma-ve-beyin.webp"
   - slug: "muzik-ve-stres-kortizol"
     category: "Zihin & Sosyal Yaşam"

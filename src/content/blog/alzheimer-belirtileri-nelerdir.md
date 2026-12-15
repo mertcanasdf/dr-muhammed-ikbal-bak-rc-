@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/uyku-bozukluklari-ve-glymphatic-temizlik.webp"
   - slug: "kitap-okuma-ve-beyin"
     category: "Zihin & Sosyal Yaşam"
-    title: "Kitap Okumak Beyni ve Bilişsel Yaşlanmayı Nasıl Etkiler?"
+    title: "Kitap Okumak Beyne Nasıl Fayda Sağlar? Okuyunca Beyinde Ne Olur?"
     image: "/assets/images/generated/articles/kitap-okuma-ve-beyin.webp"
   - slug: "sosyal-baglanti-ve-uzun-omur"
     category: "Zihin & Sosyal Yaşam"

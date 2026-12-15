@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/sanat-ve-beyin-sagligi.webp"
   - slug: "kitap-okuma-ve-beyin"
     category: "Zihin & Sosyal Yaşam"
-    title: "Kitap Okumak Beyni ve Bilişsel Yaşlanmayı Nasıl Etkiler?"
+    title: "Kitap Okumak Beyne Nasıl Fayda Sağlar? Okuyunca Beyinde Ne Olur?"
     image: "/assets/images/generated/articles/kitap-okuma-ve-beyin.webp"
   - slug: "alzheimer-belirtileri-nelerdir"
     category: "Zihin & Sosyal Yaşam"

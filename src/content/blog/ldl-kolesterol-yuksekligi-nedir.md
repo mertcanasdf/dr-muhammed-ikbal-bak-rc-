@@ -115,7 +115,7 @@ Aşağıdakiler genel kurum önerileridir, kişisel bir plan değildir.
 
 Bu önerilerin günlük sofraya çevrilmesi için [Akdeniz diyeti rehberi](/blog/akdeniz-diyeti-nedir) ve baklagil, bulgur, yulaf gibi lifli seçenekleri anlatan [tam tahıl](/blog/tam-tahil-nasil-anlasilir) yazısı yardımcı olur. Hareket tarafında [günlük yürüyüş](/blog/gunluk-yuruyus-sagligi) yazısı, haftalık hareket hedefini kademeli kurmanın yolunu açıklar. Alanın genel çerçevesi için [beslenme ve sağlıklı yaşlanma](/longevity/beslenme) sayfasına bakabilirsiniz.
 
-Yaşam tarzı değişikliği bazı kişilerde yeterli olurken, NHS bazı kişilerin ilaç kullanması gerektiğini de belirtir. Bu karar kişinin toplam riskine göre verilir; “doğal yollarla her zaman düşürülür” ya da “ilaç şart” gibi genel cümleler yanlış olur.
+Yaşam tarzı değişikliği bazı kişilerde yeterli olurken, NHS bazı kişilerin ilaç kullanması gerektiğini de belirtir. Bu karar kişinin toplam riskine göre verilir; “doğal yollarla her zaman düşürülür” ya da “ilaç şart” gibi genel cümleler yanlış olur. Kolesterol ilacı statinlerle birlikte sık sorulan takviyenin kas ağrısına etkisini ise [koenzim Q10 yazısında](/blog/koenzim-q10-nedir) çalışmalarıyla ele aldık.
 
 ## “LDL nasıl yükseltilir?” sorusu
 

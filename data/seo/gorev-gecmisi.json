@@ -2441,5 +2441,45 @@
     "topic": "akne vulgaris nedir",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-15",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kimyasal-peeling-nedir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-15",
+    "type": "sorgu-optimizasyonu",
+    "slug": "koenzim-q10-nedir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-15",
+    "type": "sorgu-optimizasyonu",
+    "slug": "hba1c-nasil-dusurulur",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-15",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kitap-okuma-ve-beyin",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-15",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "selülit kremi ne işe yarar",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-15",
+    "type": "yeni-yazi",
+    "slug": "rem-uyku-suresi-nasil-uzatilir",
+    "topic": "rem uyku süresi nasıl uzatılır",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

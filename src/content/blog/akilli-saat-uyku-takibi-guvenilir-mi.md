@@ -37,7 +37,7 @@ Bu ayrım pratikte önemlidir. Saatte “uyku” yazan sessiz bir aralıkta ger�
 
 ## Uyku süresi ve uyku evreleri neden ayrı değerlendirilir?
 
-“Ne kadar uyudum?” ile “hangi dakikada derin uykudaydım?” farklı sorulardır. [NHLBI uyku evreleri sayfasında](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep), evrelerin beyin etkinliği ve göz hareketleri gibi kayıtlarla sınıflandırıldığı açıklanır. Bilekte gösterilen “hafif”, “derin” ve “REM” alanları, o cihazın bu evrelere ilişkin tahminleridir.
+“Ne kadar uyudum?” ile “hangi dakikada derin uykudaydım?” farklı sorulardır. [NHLBI uyku evreleri sayfasında](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep), evrelerin beyin etkinliği ve göz hareketleri gibi kayıtlarla sınıflandırıldığı açıklanır. Bilekte gösterilen “hafif”, “derin” ve “REM” alanları, o cihazın bu evrelere ilişkin tahminleridir. Ekrandaki REM süresi düşükse önce [REM'in kaç dakika olması beklendiğine](/blog/rem-uyku-suresi-nasil-uzatilir) bakmak, tek gecelik bir sayıya takılmayı önler.
 
 [2024'te yayımlanan üç cihaz karşılaştırmasında](https://mdpi-res.com/d_attachment/sensors/sensors-24-06532/article_deploy/sensors-24-06532.pdf?version=1728568223), uyku bozukluğu olmayan 35 yetişkin bir gece boyunca hem cihazlarla hem polisomnografiyle izlendi. Toplam süre tahminleriyle evreleri ayırma sonuçları aynı değildi; bazı evrelerin süresi daha yüksek veya düşük tahmin edildi. Bu bulgu, her veri kutucuğuna aynı kesinliği atfetmemek gerektiğini gösterir.
 

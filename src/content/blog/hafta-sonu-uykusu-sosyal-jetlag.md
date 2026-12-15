@@ -39,7 +39,7 @@ Hafta sonu uykusu, hafta içindeki kısa gecelerden sonra dinlenme fırsatı sa�
 
 Bu kavram, pazartesi günü her yorgunluğun nedenini açıklayan tanı etiketi değildir. İş yükü, kısa uyku, ağrı, bakım sorumluluğu veya bir uyku hastalığı benzer yakınmalara eşlik edebilir. Hafta sonu geç kalkmak tek başına hastalık anlamına gelmez. Daha ayrıntılı biyolojik saat çerçevesi [sirkadiyen ritim ve uyku rehberinde](/blog/sirkadiyen-ritim-ve-uyku) bulunur.
 
-Süre ve zamanlamayı ayırmak için basit bir örnek düşünün. 23.00–07.00 yerine 01.00–09.00 arasında uyumak iki saat daha uzun uyumak değildir; iki program da sekiz saatlik aralık sağlar. Buna karşılık yatış aynı kalıp kalkış gecikirse süre de uzar. Gerçekte uykuya dalma ve gece uyanıklığı bu aralıklardan ayrıca değerlendirilir.
+Süre ve zamanlamayı ayırmak için basit bir örnek düşünün. 23.00–07.00 yerine 01.00–09.00 arasında uyumak iki saat daha uzun uyumak değildir; iki program da sekiz saatlik aralık sağlar. Buna karşılık yatış aynı kalıp kalkış gecikirse süre de uzar. Gerçekte uykuya dalma ve gece uyanıklığı bu aralıklardan ayrıca değerlendirilir. Hafta içi erken alarm en çok gecenin son bölümünü keser; bu bölümde yoğunlaşan evre için [REM uyku süresi nasıl uzatılır](/blog/rem-uyku-suresi-nasil-uzatilir) yazısına bakabilirsiniz.
 
 ## Hafta sonu telafi uykusu bütün açığı kapatır mı?
 

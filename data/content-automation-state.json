@@ -3678,6 +3678,27 @@
       "preparedAt": "2026-12-13T14:10:35.944Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-13T14:10:39.125Z"
+    },
+    {
+      "day": "2026-12-15",
+      "slug": "rem-uyku-suresi-nasil-uzatilir",
+      "sourceArticleSha256": "1540ef55f2a8964493726f4ae3fb42112bbc6213e89934eb7f7e33f201d6f46c",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/rem-uyku-suresi-nasil-uzatilir",
+        "htmlTitle": "REM Uyku Süresi Nasıl Uzatılır? Kaç Dakika Olmalı?",
+        "metaDescription": "REM uyku süresi nasıl uzatılır, kaç dakika olmalı? Sabah uykusunu kısaltmanın, akşam alkolünün, sıcak odanın ve bazı ilaçların REM'e etkisini öğrenin.",
+        "headline": "REM Uyku Süresi Nasıl Uzatılır? REM'i Kısaltan Nedenler ve Çözümler",
+        "datePublished": "2026-12-15",
+        "dateModified": "2026-12-15",
+        "wordCount": 1056,
+        "bodyTextSha256": "801f23ba7270438a447b5fff42687b762d543b7277b0dd7cf329917217dbf0b2",
+        "htmlSha256": "7c6b1b9b4c984dd715e9ed9d4730be2ced121367bc1d53773bc05fc52537c0af"
+      },
+      "commit": "35e4a6e1915944487f64960a5f82528975b98642",
+      "parent": "ae49c0ccf9fd8c1da623271db958eaae06302cf4",
+      "preparedAt": "2026-12-15T18:39:57.926Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-15T18:40:01.558Z"
     }
   ],
   "ctrChanges": [

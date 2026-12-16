@@ -3725,8 +3725,15 @@
       "commit": "7d5367639aa636fbb8005beccad56bf12dbd309b",
       "parent": "35e4a6e1915944487f64960a5f82528975b98642",
       "preparedAt": "2026-12-16T06:13:42.933Z",
-      "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-16T06:13:45.996Z"
+      "status": "live_verified",
+      "pushedAt": "2026-12-16T06:13:45.996Z",
+      "liveVerifiedAt": "2026-12-16T06:15:10.109Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
     }
   ],
   "ctrChanges": [

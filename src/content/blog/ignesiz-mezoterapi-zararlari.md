@@ -101,7 +101,7 @@ Elektroporasyonda ise sorun daha temel. [2020 tarihli bir değerlendirme](https:
 
 ### "İğnesiz dolgu" aynı şey değil
 
-Basınçlı "hyaluron kalemi" ile yapılan iğnesiz dolgu, adı benzediği için iğnesiz mezoterapiyle karıştırılıyor. Oysa burada jel, basınçla derinin içine püskürtülür. [FDA](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers) bu cihazların dolgu için onaylı olmadığını, ciddi istenmeyen olaylar bildirildiğini ve kullanılmaması gerektiğini açıkça yazar.
+Basınçlı "hyaluron kalemi" ile yapılan iğnesiz dolgu, adı benzediği için iğnesiz mezoterapiyle karıştırılıyor. Oysa burada jel, basınçla derinin içine püskürtülür. [FDA](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers) bu cihazların dolgu için onaylı olmadığını, ciddi istenmeyen olaylar bildirildiğini ve kullanılmaması gerektiğini açıkça yazar. Dudakta bu yöntem sıklıkla [baby lips](/blog/baby-lips-dudak-dolgusu-nedir) adıyla tanıtılır.
 
 ## Kızarıklık mı, yanık mı? İşlemden sonra nasıl anlaşılır?
 

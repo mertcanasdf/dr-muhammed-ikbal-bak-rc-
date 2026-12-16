@@ -3706,6 +3706,27 @@
         "urlCount": 1,
         "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
       }
+    },
+    {
+      "day": "2026-12-16",
+      "slug": "baby-lips-dudak-dolgusu-nedir",
+      "sourceArticleSha256": "082a5314beb91851024824ddf630cea8fbffb273be4b3118b2303aaa3a91937e",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/baby-lips-dudak-dolgusu-nedir",
+        "htmlTitle": "Baby Lips Dudak Dolgusu Nedir? İğnesiz Olanı Güvenli mi?",
+        "metaDescription": "Baby lips dudak dolgusu nedir, ne kadar kalıcı? Aynı adla sunulan iğneli dolgu, basınçlı iğnesiz kalem ve dudak vitamininin farkını ve risklerini okuyun.",
+        "headline": "Baby Lips Dudak Dolgusu Nedir? İğneli, İğnesiz ve Dudak Vitamini Farkı",
+        "datePublished": "2026-12-16",
+        "dateModified": "2026-12-16",
+        "wordCount": 1116,
+        "bodyTextSha256": "5875226ec2e3e617c90df7689b28497be6147883d70cdd7bbd05738ae91717ec",
+        "htmlSha256": "83545032aa49cfef225d0218711027dd0b269f7708084392c8528e84f226f8d6"
+      },
+      "commit": "7d5367639aa636fbb8005beccad56bf12dbd309b",
+      "parent": "35e4a6e1915944487f64960a5f82528975b98642",
+      "preparedAt": "2026-12-16T06:13:42.933Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-16T06:13:45.996Z"
     }
   ],
   "ctrChanges": [

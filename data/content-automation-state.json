@@ -3734,6 +3734,27 @@
         "urlCount": 1,
         "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
       }
+    },
+    {
+      "day": "2026-12-17",
+      "slug": "leke-protokolu-ne-ise-yarar",
+      "sourceArticleSha256": "92df399ef6718c21d6558dc4aee772fc2eea62d6f95040b06945e1c9abc985bc",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/leke-protokolu-ne-ise-yarar",
+        "htmlTitle": "Leke Protokolü Ne İşe Yarar, Nedir? Nasıl Yapılır",
+        "metaDescription": "Leke protokolü ne işe yarar, hangi adımlardan oluşur? Kaç günde soyulduğunu, kaç ayda sonuç verdiğini, hangi lekede riskli olduğunu kaynaklarıyla okuyun.",
+        "headline": "Leke Protokolü Nedir, Ne İşe Yarar? Aşamaları ve Nasıl Yapıldığı",
+        "datePublished": "2026-12-17",
+        "dateModified": "2026-12-17",
+        "wordCount": 1242,
+        "bodyTextSha256": "4ae1e05d7ddadc307d847b5ddb11628d741a2e031801c534ec9eb20b8df884a2",
+        "htmlSha256": "38cb12c702a425723b203cea5f42a9203106df43c5457ee015d7148b2574cace"
+      },
+      "commit": "2d03b73a2f7a026570974b5af8ba1d62b47696f0",
+      "parent": "7d5367639aa636fbb8005beccad56bf12dbd309b",
+      "preparedAt": "2026-12-17T16:14:28.936Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-17T16:14:32.778Z"
     }
   ],
   "ctrChanges": [

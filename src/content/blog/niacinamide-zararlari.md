@@ -90,7 +90,7 @@ Aşağıdaki tablo, en çok sözü edilen faydaları ve dayandıkları çalışm
 | Akne | 10 çalışmalık derleme | Sonuçlar umut verici ama belirsiz ([Walocko ve ark., 2017](https://pubmed.ncbi.nlm.nih.gov/28220628/)) |
 | Yağlanma | Küçük çalışmalar | DermNet, %2'lik nemlendiricinin 4–6 haftada yüz yağını azalttığını aktarır |
 
-Leke tarafında dikkat edilecek nokta şudur: melazma çalışmasında katılımcılar tüm süre boyunca güneş kremi de kullanmıştır. Güneşten korunmadan sürülen hiçbir leke ürünü kalıcı sonuç vermez; [güneş kremi seçimi rehberimiz](/blog/gunes-kremi-nasil-secilir) bu yüzden niacinamide'den önce gelir.
+Leke tarafında dikkat edilecek nokta şudur: melazma çalışmasında katılımcılar tüm süre boyunca güneş kremi de kullanmıştır. Güneşten korunmadan sürülen hiçbir leke ürünü kalıcı sonuç vermez; [güneş kremi seçimi rehberimiz](/blog/gunes-kremi-nasil-secilir) bu yüzden niacinamide'den önce gelir. Krem, peeling ve cihazların hangi sırayla birleştirildiği [leke protokolü](/blog/leke-protokolu-ne-ise-yarar) yazısında.
 
 Yaşlanan ciltte niacinamide, [retinoidlerin](/blog/retinoid-nedir) yerini tutmaz; daha hafif ve daha az tahriş eden bir seçenektir. Retinoidi tolere edemeyen ya da gebelik nedeniyle kullanamayan kişiler için bu fark önemlidir.
 

@@ -51,7 +51,7 @@ Hafif ve orta şiddette sivilcede gelebilir. Peelingleri birbiriyle karşılaşt
 
 ### Peelingin yapamadıkları
 
-Yapamadıkları da en az bu kadar önemlidir. [Cleveland Clinic](https://my.clevelandclinic.org/health/treatments/11010-chemical-peels) sarkmaların, derin izlerin, derin yüz çizgilerinin ve belirgin kırışıklıkların peelinge iyi yanıt vermediğini belirtir. Lekelerde de beklenti ölçülü tutulmalıdır: 48 yayını inceleyen [2023 tarihli bir derlemede](https://pubmed.ncbi.nlm.nih.gov/36533790/) güneş lekelerinde tam yanıt oranı peelinglerde %6, lazerlerde %43 bulunmuştur ([güneş lekesi tedavilerinin karşılaştırması](/blog/gunes-lekesi-nasil-gecer)).
+Yapamadıkları da en az bu kadar önemlidir. [Cleveland Clinic](https://my.clevelandclinic.org/health/treatments/11010-chemical-peels) sarkmaların, derin izlerin, derin yüz çizgilerinin ve belirgin kırışıklıkların peelinge iyi yanıt vermediğini belirtir. Lekelerde de beklenti ölçülü tutulmalıdır: 48 yayını inceleyen [2023 tarihli bir derlemede](https://pubmed.ncbi.nlm.nih.gov/36533790/) güneş lekelerinde tam yanıt oranı peelinglerde %6, lazerlerde %43 bulunmuştur ([güneş lekesi tedavilerinin karşılaştırması](/blog/gunes-lekesi-nasil-gecer)). Peeling, "[leke protokolü](/blog/leke-protokolu-ne-ise-yarar)" adıyla sunulan paketlerin de bir parçası olabilir.
 
 Etki zamanla azalır. AAD, cilt yaşlanmayı sürdürdüğü için etkinin zamanla azaldığını; ne kadar süreceğinin güneş hasarının düzeyine ve sonraki korunmaya bağlı olduğunu yazar.
 

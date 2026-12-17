@@ -23,7 +23,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/beyin-sisi-nedir.webp"
   - slug: "isitme-kaybi-neden-olur"
     category: "Zihin & Sosyal Yaşam"
-    title: "İşitme Kaybı Neden Olur? Belirtiler, Türler ve Tedavi Seçenekleri"
+    title: "İşitme Kaybı Neden Olur, Ne İyi Gelir? Belirtiler ve Tedavi"
     image: "/assets/images/generated/articles/isitme-kaybi-neden-olur.webp"
 ---
 

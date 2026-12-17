@@ -44,7 +44,7 @@ Dünya Sağlık Örgütü anksiyete bozukluklarını, yoğun ve durumla orantıs
 
 ### Anksiyete normal kaygıdan nasıl ayrılır?
 
-NIMH'e göre yaygın anksiyete bozukluğu tanısı için çoğu gün, en az 6 ay boyunca kaygıyı kontrol etmekte güçlük ve huzursuzluk, yorgunluk, odaklanma sorunu, sinirlilik, kas gerginliği ya da uyku sorunundan en az üçü gerekir. Sınav öncesi heyecan gibi duruma bağlı ve geçen kaygı ise bedenin normal tepkisidir. Ayırt edici olan süre, şiddet ve işlev kaybıdır.
+NIMH'e göre yaygın anksiyete bozukluğu tanısı için çoğu gün, en az 6 ay boyunca kaygıyı kontrol etmekte güçlük ve huzursuzluk, yorgunluk, odaklanma sorunu, sinirlilik, kas gerginliği ya da uyku sorunundan en az üçü gerekir. Sınav öncesi heyecan gibi duruma bağlı ve geçen kaygı ise bedenin normal tepkisidir. Ayırt edici olan süre, şiddet ve işlev kaybıdır. Kaygıyı besleyen şey belirli bir kötü anıysa, [hafıza silinir mi](/blog/hafiza-nasil-silinir) yazısında anının yükünü azaltan yöntemleri anlattık.
 
 ## Savaş ya da Kaç Modunda Sıkışıp Kalmak: Amigdala ve HPA Aksı
 

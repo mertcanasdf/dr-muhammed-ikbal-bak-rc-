@@ -93,7 +93,7 @@ Müzik bütünüyle risksiz değildir. [WHO güvenli dinleme rehberi](https://ww
 
 - Sesi düşük tutun; gürültülü ortamı bastırmak için sürekli yükseltmeyin.
 - Yüksek ses maruziyetine ara verin ve cihazın ses sınırı/izleme özelliklerini değerlendirin.
-- Kulakta kalıcı çınlama veya konuşmaları anlamada güçlük varsa işitme değerlendirmesi alın.
+- Kulakta kalıcı çınlama veya konuşmaları anlamada güçlük varsa işitme değerlendirmesi alın; olası nedenler [işitme kaybı neden olur](/blog/isitme-kaybi-neden-olur) yazısında.
 - Müziğin duygusal olarak rahatsız edici geldiğini fark ederseniz dinlemeye ara verin.
 
 ## Ne zaman profesyonel destek gerekir?

@@ -1,12 +1,12 @@
 ---
 title: "Kemik Yoğunluğu Nasıl Ölçülür? DEXA, T Skoru ve Takip"
-seoTitle: "Kemik Yoğunluğu Nasıl Ölçülür? DEXA ve T Skoru Rehberi"
+seoTitle: "Kemik Yoğunluğu Nasıl Ölçülür? T Skoru Kaç Olmalı"
 date: 2026-11-07
-updated: 2026-11-07
-description: "Kemik yoğunluğu DEXA taramasıyla ölçülür. Hazırlığı, T ve Z skorunun anlamını, kimlere yapıldığını ve iki sonucun nasıl karşılaştırıldığını görün."
+updated: 2026-12-17
+description: "Kemik yoğunluğu nasıl ölçülür, T skoru kaç olmalı ve nasıl hesaplanır? DEXA çekimini, −1 ile −2,5 arasının anlamını ve raporu okumayı örnekle görün."
 category: "Hareket"
 image: "/assets/images/generated/articles/kemik-yogunlugu-nasil-olculur.webp"
-readTime: "7 dk"
+readTime: "8 dk"
 takeaways:
   - "Kemik yoğunluğu standart olarak kalça ve bel omurgasından yapılan DEXA taramasıyla ölçülür; işlem ağrısızdır ve 10–30 dakika sürer."
   - "T skoru −1 ve üzeri normal, −1 ile −2,5 arası osteopeni, −2,5 ve altı osteoporoz olarak okunur; premenopozal kadınlarda ve 50 yaş altı erkeklerde Z skoruna bakılır."
@@ -68,6 +68,18 @@ Doz çok düşüktür. RadiologyInfo'ya göre standart akciğer filminin onda bi
 | Omurga kırığı değerlendirmesi (VFA) | Omurga | Fark edilmemiş kırıkları aramak | Yoğunluk değil, kırık bakar |
 
 Eczanede ya da gezici araçta yapılan topuk veya bilek ölçümü riskli görünürse [MedlinePlus](https://medlineplus.gov/lab-tests/bone-density-scan/) merkezi DXA'ya geçilebileceğini söyler. Normal çıkması da kalça ve omurganın durumunu göstermez; [USPSTF](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening), bir bölgedeki kırık riskinin en iyi o bölgenin ölçümüyle tahmin edildiğini belirtir.
+
+## T skoru kaç olmalı?
+
+T skorunun **−1 ve üzerinde** olması normal kabul edilir. −1 ile −2,5 arası düşük kemik kütlesini (osteopeni), −2,5 ve altı osteoporozu gösterir. Bu eşikler menopoz sonrası kadınlar ve 50 yaş üstü erkekler içindir. Sıfır, genç ve sağlıklı bir yetişkinin ortalamasıdır; yaşla birlikte eksiye kaymak beklenir, bu yüzden hafif eksi bir sayı hastalık anlamına gelmez.
+
+### T skoru nasıl hesaplanır?
+
+Cihaz, ölçtüğü yoğunluğu genç yetişkin ortalamasıyla karşılaştırır ve farkı standart sapmaya böler:
+
+**T skoru = (sizin kemik yoğunluğunuz − genç yetişkin ortalaması) ÷ genç yetişkin grubunun standart sapması**
+
+Yalnızca hesabı göstermek için uydurulmuş sayılarla: ölçüm 0,74 g/cm², ortalama 0,86, standart sapma 0,12 ise sonuç (0,74 − 0,86) ÷ 0,12 = −1,0 olur. Ortalama ve standart sapma ölçülen kemiğe ve cihaza göre değiştiği için g/cm² değerinden T skorunu evde hesaplamak güvenilir olmaz; rapordaki skor kullanılır. [ISCD](https://iscd.org/official-positions-2023/) referans olarak 20–29 yaş arası kadınlardan oluşan ortak bir veri tabanını esas alır. Z skorunda aynı hesap bu kez yaşıtların ortalamasıyla yapılır.
 
 ## T skoru ve Z skoru nasıl okunur?
 

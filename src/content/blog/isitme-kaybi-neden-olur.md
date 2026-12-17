@@ -1,12 +1,12 @@
 ---
-title: "İşitme Kaybı Neden Olur? Belirtiler, Türler ve Tedavi Seçenekleri"
-seoTitle: "İşitme Kaybı Neden Olur? Belirtileri ve Ne Zaman Acil"
+title: "İşitme Kaybı Neden Olur, Ne İyi Gelir? Belirtiler ve Tedavi"
+seoTitle: "İşitme Kaybı Neden Olur, Ne İyi Gelir? Ne Zaman Acil"
 date: 2026-11-03
-updated: 2026-11-03
-description: "İşitme kaybı neden olur, nasıl fark edilir? Yaş, gürültü, kulak kiri ve enfeksiyon gibi nedenler ve ani işitme kaybında neden hemen davranılması gerektiği."
+updated: 2026-12-17
+description: "Kulak az duymasına ne iyi gelir? Kulak kiri, enfeksiyon, yaş ve gürültüye bağlı işitme kaybında işe yarayan adımlar, zararlı yöntemler ve acil belirtiler."
 category: "Zihin & Sosyal Yaşam"
 image: "/assets/images/generated/articles/isitme-kaybi-neden-olur.webp"
-readTime: "7 dk"
+readTime: "9 dk"
 takeaways:
   - "Yetişkinlerde en sık iki neden yaşlanma ve yıllar içinde biriken gürültü hasarıdır; kulak kiri, enfeksiyon ve bazı ilaçlar da işitmeyi düşürebilir."
   - "Kulak kiri ya da orta kulak sıvısı gibi sesin geçişini engelleyen kayıplar çoğu zaman tedaviyle düzelir; iç kulaktaki tüy hücreleri ise ölünce yenilenmez."
@@ -116,6 +116,25 @@ Tek kulakta tıkanma hissi çoğu kişiye kulak kiri ya da nezle gibi gelir. Tı
 
 En çok merak edilen bağlantı demansla olandır. DSÖ, giderilmeyen işitme kaybını demans riskinde artış ve daha hızlı bilişsel gerilemeyle ilişkilendirir; işitme kaybı, [Alzheimer belirtileri](/blog/alzheimer-belirtileri-nelerdir) yazısında sıraladığımız değiştirilebilir risk etkenlerinden biridir. Ayrıca duyulmayan sorular bilişsel testlerde puanı düşürebildiği için [demans testinde](/blog/demans-testi) işitmenin de hesaba katılması gerekir. Ancak ilişki, tedavinin herkeste demansı önlediği anlamına gelmez. 70–84 yaş arasında, işitme kaybı tedavi edilmemiş 977 kişiyi üç yıl izleyen [ACHIEVE çalışmasında](https://europepmc.org/article/MED/37478886) işitme cihazı ve danışmanlık, genel bilişsel gerilemeyi tüm grupta anlamlı biçimde yavaşlatmadı; etkinin yalnızca bilişsel gerileme riski daha yüksek olan alt grupta görüldüğü bildirildi. Beyin sağlığına dair diğer konular [zihin ve beyin sağlığı rehberimizde](/longevity/zihin) toplanıyor.
 
+## Kulak az duymasına ne iyi gelir?
+
+Az duyan kulağa neyin iyi geleceğini nedeni belirler. Kulak kiri ve enfeksiyonda işitme çoğu zaman geri gelir; yaşa ve gürültüye bağlı kayıpta ise işitmeyi geri getiren bir besin, vitamin ya da damla yoktur, fark yaratan işitme cihazıdır.
+
+| Az duymanın nedeni | Ne iyi gelir? | Ne yapılmamalı? |
+|---|---|---|
+| Kulak kiri | Kiri yumuşatan yağ ya da damla, geçmezse sağlık kuruluşunda temizlik | Kulak çubuğu, kulak mumu, sivri cisim |
+| Kulak enfeksiyonu | Nedene yönelik tedavi | Ağrı ve akıntı varken kendi başına damla kullanmak |
+| Yaş ya da gürültü | İşitme testi, uygun işitme cihazı, gürültüden korunma | "Duymayı açan" ürünlerle zaman kaybetmek |
+| Saatler ya da günler içinde gelen kayıp | Aynı gün değerlendirme | Geçmesini beklemek |
+
+### Kulağım tıkalı, az duyuyorum: evde ne yapılabilir?
+
+Yalnızca tıkanıklık varsa ilk şüpheli kulak kiridir. [NHS'nin kulak kiri sayfası](https://www.nhs.uk/conditions/earwax-build-up/) zeytinyağı ya da badem yağından 2–3 damlanın, kulak yukarı gelecek biçimde yan yatarak damlatılmasını ve 5–10 dakika öyle kalınmasını tarif eder; bu günde 3–4 kez, 3–5 gün yinelenir ve kirin yaklaşık iki haftada dökülmesi beklenir. Badem alerjisi olan badem yağı kullanmaz. Kulak zarında delik varsa hiçbir damla kullanılmaz. Aynı sayfa kulak mumunun işe yaradığına dair kanıt olmadığını da belirtir. Beş günde geçmeyen yakınmada kulağa baktırmak gerekir.
+
+### İşitme kaybına iyi gelen besin ya da vitamin var mı?
+
+Kaybolan işitmeyi geri getirdiği gösterilmiş bir besin yok. Beslenme daha çok korunma tarafında araştırıldı: 81.818 kadını yaklaşık yirmi yıl izleyen [bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/29757402/) Akdeniz tipi beslenmeye en çok uyanlarda orta ve ileri işitme kaybı riski, en az uyanlardan yaklaşık %30 düşüktü. Bu gözlemsel bir ilişkidir ve kaybı anketle sormuştur; beslenmenin işitmeyi düzelttiğini göstermez. Örüntünün kendisi [Akdeniz diyeti](/blog/akdeniz-diyeti-nedir) yazısında.
+
 ## İşitme kaybı tedavisi
 
 Tedavi nedene göre değişir. NHS'nin özetlediği yol şöyledir:
@@ -148,6 +167,10 @@ NHS ölçütleri iki grupta toplanabilir:
 
 ## Sık sorulan sorular
 
+### Mastoid hücrelerde havalanma kaybı ne demek?
+
+Mastoid, kulağın arkasındaki kemiktir ve içinde orta kulakla bağlantılı küçük hava boşlukları bulunur. Tomografi ya da MR raporundaki "havalanma kaybı", bu boşlukların havayla değil sıvı, iltihap ya da kalınlaşmış dokuyla dolu olduğunu veya az geliştiğini anlatan bir görüntü tarifidir; işitme kaybı tanısı değildir. [Bir derleme](https://pubmed.ncbi.nlm.nih.gov/36000105/) çocuklukta süren orta kulak iltihabının bu boşlukların gelişimini engelleyebildiğini bildirir. Ne anlama geldiği kulak muayenesi ve işitme testiyle birlikte yorumlanır. Kulak arkasında şişlik, kızarıklık, ağrı ve ateş varsa beklenmez.
+
 ### İşitme kaybı kendiliğinden geçer mi?
 
 Nedene bağlıdır. Kulak kiri ve orta kulak sıvısına bağlı kayıp çoğu zaman düzelir; ani işitme kaybında kişilerin yaklaşık yarısında işitme kendiliğinden kısmen ya da tamamen döner. Yaşa ve gürültüye bağlı kayıp ise geri dönmez, ancak ilerlemesi yavaşlatılabilir ve etkisi cihazla azaltılabilir.
@@ -168,6 +191,9 @@ Bu yazıda kullanılan kaynaklar stresi doğrudan bir işitme kaybı nedeni olar
 
 - Dünya Sağlık Örgütü. [Deafness and hearing loss](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss). Bilgi notu.
 - NHS. [Hearing loss](https://www.nhs.uk/conditions/hearing-loss/).
+- NHS. [Earwax build-up](https://www.nhs.uk/conditions/earwax-build-up/).
+- Curhan SG ve ark. Adherence to Healthful Dietary Patterns Is Associated with Lower Risk of Hearing Loss in Women. [J Nutr, 2018](https://pubmed.ncbi.nlm.nih.gov/29757402/).
+- Khan FQ ve ark. Pneumatization Pattern and Status of the Mastoid Antrum in Chronic Otitis Media. [Cureus, 2022](https://pubmed.ncbi.nlm.nih.gov/36000105/).
 - NIDCD. [Sudden Deafness](https://www.nidcd.nih.gov/health/sudden-deafness).
 - NIDCD. [Age-Related Hearing Loss (Presbycusis)](https://www.nidcd.nih.gov/health/age-related-hearing-loss).
 - NIDCD. [Noise-Induced Hearing Loss](https://www.nidcd.nih.gov/health/noise-induced-hearing-loss).

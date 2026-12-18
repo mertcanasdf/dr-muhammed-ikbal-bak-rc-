@@ -27,9 +27,9 @@ relatedArticles:
     image: "/assets/images/generated/articles/dermal-dolgu.webp"
 ---
 
-Burun ip askının bilinen zararları enfeksiyon, ipin burun ucundan ya da burun içinden dışarı çıkması, ciltte çöküntü ve ipin çevresinde sert bir kitle oluşmasıdır. İlk günlerdeki şişlik ve morarma çoğunlukla kendiliğinden geçer; asıl sorun yaratanlar haftalar, bazen yıllar sonra ortaya çıkanlardır. Daha önce burun ameliyatı olanlarda ya da burnunda implant bulunanlarda risk belirgin biçimde artar.
+Burun ip askının bilinen zararları enfeksiyon, ipin burun ucundan ya da burun içinden dışarı çıkması, ciltte çöküntü ve ipin çevresinde sert bir kitle oluşmasıdır. İlk günlerdeki şişlik ve morarma çoğunlukla kendiliğinden geçer; asıl sorun yaratanlar haftalar, bazen yıllar sonra ortaya çıkanlardır. Daha önce burun ameliyatı olanlarda ve burnunda implant bulunanlarda ağır enfeksiyonlar bildirilmiştir.
 
-Bu sorunların işlemi yaptıran kaç kişide bir görüldüğünü ise kimse güvenle söyleyemiyor. Eldeki yayınlar ya birkaç kişilik deneyimler ya da yalnızca sorun yaşayıp hastaneye gelenlerin dosyaları.
+Bu sorunların işlemi yaptıran kaç kişide bir görüldüğünü ise kimse güvenle söyleyemiyor. Yayınların çoğu küçük hasta grupları, tek olgular ya da yalnızca sorun yaşayıp hastaneye gelenlerin dosyaları.
 
 ## Burun ip askı zararları nelerdir?
 
@@ -46,19 +46,19 @@ Bu sorunların işlemi yaptıran kaç kişide bir görüldüğünü ise kimse g�
 
 Çin'de ip işleminden sonra sorun yaşayan 30 kişiyi inceleyen [2022 tarihli bir seride](https://pubmed.ncbi.nlm.nih.gov/35577032/) başvuru nedeni %46,7 oranla en çok enfeksiyondu. Bunu %30 ile ipin çıkması, %16,7 ile süregelen iltihap, %6,7 ile çöküntü izledi. Bu kişilerin %70'i işlemi sağlık kuruluşu olmayan yasa dışı yerlerde yaptırmıştı. Yazarlar, etkisi kısa süren bir yöntem için bu sorunların fazla olduğunu belirtip ipi olağan bir burun şekillendirme yolu olarak önermediklerini yazıyor.
 
-Burun ucu neden hassas? [Olgulara dayalı bir derleme](https://pmc.ncbi.nlm.nih.gov/articles/PMC10818120/), bu bölgenin kan dolaşımının görece zayıf olduğunu ve enfeksiyona daha yatkın hale geldiğini belirtiyor. Aynı yazarlar yalnız eriyen iple yapılan, önceden ameliyat geçirmemiş burunlarda enfeksiyonu çok nadir görüyor. İki yayının farklı tonu, hangi hastaların incelendiğinden kaynaklanıyor.
+Burun ucu neden hassas? [Olgulara dayalı bir derleme](https://pmc.ncbi.nlm.nih.gov/articles/PMC10818120/), bu bölgenin kan dolaşımının görece zayıf olduğunu ve enfeksiyona daha yatkın hale geldiğini belirtiyor. Aynı yazarlar yalnız eriyen iple yapılan, önceden ameliyat geçirmemiş burunlarda enfeksiyonu çok nadir görüyor. İki yayının farklı tonu, hangi hastaların incelendiğinden kaynaklanıyor olabilir.
 
 ### İpin burun ucundan ya da burun içinden çıkması
 
 İp yüzeye yakın yerleşirse deriden görünebilir, ele gelebilir ya da ucu dışarı çıkabilir. Derlemede üç hafta boyunca ağrısı süren bir kişide ipin burun ucunda belirdiği, bir başkasında ise ucun burnun iç zarını deldiği anlatılıyor. Burun ucuna yerleştirilen uzun ipler üst dudağın içine, ağız boşluğuna da çıkabiliyor.
 
-Okurların en çok atladığı işaret şu: burun ucunda geçmeyen küçük bir "kabuk" aslında ipin ucu olabilir. Koparmaya çalışmak enfeksiyona yol açabilir.
+Kolay atlanan bir işaret: burun ucunda geçmeyen küçük bir "kabuk" aslında ipin ucu olabilir. Koparmaya çalışmak enfeksiyona yol açabilir.
 
 ### Eriyen ipin erimemesi
 
 Polidioksanon (PDO) iplerin aylar içinde erimesi beklenir. Ancak sorun nedeniyle yeniden ameliyat edilen yedi kişilik [bir Kore serisinde](https://pmc.ncbi.nlm.nih.gov/articles/PMC9441499/) çıkarılan iplerin neredeyse tamamı, bazılarında yıllar geçmesine karşın, biçimini koruyordu. Yazarlar üç olası açıklama sayıyor: kalın ipin ince burun dokusunda zor erimesi, birlikte kullanılan dolgunun erimeyi geciktirmesi ya da aslında erimeyen bir ip kullanılmış olması.
 
-İpler çıkarıldığında burun ucunun desteği zayıflamış, sırtta düzensizlik oluşmuş ve kişinin kendi dokusundan greft gerekmiş. "Beğenmezsem aldırırım" düşüncesinin zayıf noktası burası.
+İpler çıkarıldığında burun ucunun desteği zayıflamış, sırtta düzensizlik oluşmuş ve kişinin kendi dokusundan alınan parçalarla (greft) onarım gerekmiş. "Beğenmezsem aldırırım" düşüncesinin zayıf noktası burası.
 
 ### Yıllar sonra çıkan sorunlar
 
@@ -77,7 +77,7 @@ Bunlar tek tek olgulardır, sıklık bilgisi vermez. Yine de ortak bir ders var:
 
 **İşlemi tekrar tekrar yaptıranlar.** Derlemenin yazarları, birkaç uygulamadan sonra sertleşen nedbe dokusunun hem sonucu bozduğunu hem de ileride yapılacak ameliyatı zorlaştırdığını aktarıyor.
 
-Aktif cilt enfeksiyonu, kanama bozukluğu, kan sulandırıcı kullanımı, gebelik ve bağışıklığı baskılayan ilaçlar da işlemden önce mutlaka söylenmesi gereken durumlardır. İlaç, yazan hekime danışmadan kesilmez.
+Aktif cilt enfeksiyonu, kanama bozukluğu, kan sulandırıcı kullanımı, gebelik ve bağışıklığı baskılayan ilaçlar da işlemden önce söylenmelidir. Kan sulandırıcıyı işlem için kendi kararınızla bırakmayın.
 
 ## Burun ucu ip askı nasıl yapılır?
 
@@ -87,17 +87,18 @@ Aktif cilt enfeksiyonu, kanama bozukluğu, kan sulandırıcı kullanımı, gebel
 2. Yüz steril örtüyle kapatılır, burna ve burun dibine lokal anestezi yapılır.
 3. **Burun ucu için** kılçıklı ip, iki burun deliği arasındaki sütun (kolumella) boyunca, burun dibindeki kemik çıkıntıya doğru yerleştirilir.
 4. **Burun sırtı için** ip aynı girişten, kemik ve kıkırdağın hemen üzerindeki plana ilerletilir.
-5. Sonunda ipin ciltten, burun içinden ya da ağız içinden çıkıp çıkmadığına bakılır; bu kontrolü yukarıdaki derleme özellikle öneriyor.
+
+İşlem bitince ipin ciltten, burun içinden ya da ağız içinden çıkıp çıkmadığına bakılması gerekir; bu kontrolü yukarıdaki derleme özellikle öneriyor.
 
 Sırt için daha uzun, uç için daha kısa ipler kullanılır. Yüzün diğer bölgelerindeki uygulamayla farkını ve genel bakım adımlarını [ip askı nasıl yapılır](/blog/ip-aski-nasil-yapilir) yazısında bulabilirsiniz.
 
-Burada dikkat edilecek iki nokta var. Çalışmada yalnızca altı kişi yer aldı. Ayrıca burun ucunun dudakla yaptığı açı, ip sadece bölmeye konduğunda ortanca 15 derece artarken sırta da ip eklenen grupta neredeyse değişmedi. Yani "burun ip askı" tek bir işlem değil; ipin nereye konduğu sonucu değiştiriyor.
+Burada dikkat edilecek iki nokta var. Çalışmada yalnızca altı kişi yer aldı. Ayrıca burun ucunun dudakla yaptığı açı, ip sadece bu orta hatta (burun bölmesi yönünde) konduğunda ortanca 15 derece artarken sırta da ip eklenen grupta neredeyse değişmedi. Yani "burun ip askı" tek bir işlem değil; ipin nereye konduğu sonucu değiştiriyor.
 
 ## Burun ip askı kalıcı mı, ne kadar sürer?
 
 Kalıcı değildir. 553 kişilik [bir klinik serisinde](https://pubmed.ncbi.nlm.nih.gov/37020992/) memnuniyet altıncı ayda %95, birinci yılda %62 idi. Aynı yayında yöntemin standartlaşmadığı, sonuçların değişken ve kısa ömürlü olabildiği de yazılı.
 
-Değişim küçüktür. Yalnız iple tedavi edilen on kişilik [bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/37539496/) katılımcılar burunlarından daha memnun olduklarını söyledi; kemerdeki azalma ve burun ucu açısındaki artış ise istatistiksel olarak anlamlı çıkmadı. Ölçüm, işlemden yalnızca iki hafta sonra yapılmıştı.
+Ölçülebilir değişime dair kanıt da zayıf. Yalnız iple tedavi edilen on kişilik [bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/37539496/) katılımcılar burunlarından daha memnun olduklarını söyledi; kemerdeki azalma ve burun ucu açısındaki artış ise istatistiksel olarak anlamlı çıkmadı. Ölçüm, işlemden yalnızca iki hafta sonra yapılmıştı.
 
 ## Burun ucu ip askı neyi düzeltmez?
 
@@ -139,7 +140,7 @@ Lokal anestezi yapıldığı için işlem sırasında çoğunlukla baskı hissed
 
 ### Burun ip askı sonrası burun eski haline döner mi?
 
-İpin etkisi azaldıkça burun büyük ölçüde önceki görünümüne yaklaşır. Enfeksiyon, nedbe ya da çöküntü gelişmişse değişiklik kalıcı olabilir.
+İp eridikçe önceki görünüme yaklaşması beklenir, ama bunun ne kadar sürdüğü belli değildir. İp erimezse ya da enfeksiyon, nedbe veya çöküntü gelişirse değişiklik kalabilir.
 
 ### Burun ip askı mı, burun dolgusu mu daha güvenli?
 
@@ -149,7 +150,7 @@ Bunu gösteren iyi bir karşılaştırma çalışması bulunmuyor. Riskleri fark
 
 Olunabilir, ancak ip ve çevresindeki nedbe ameliyatı zorlaştırabilir. Ameliyatı yapacak hekime ipin türü, sayısı ve tarihi söylenmelidir.
 
-Yüze uygulanan diğer işlemlerin genel çerçevesi [Skin Longevity ve medikal estetik rehberinde](/medikal-estetik) yer alıyor.
+Burun dışındaki yüz işlemlerini karşılaştırmak isterseniz [medikal estetik rehberi](/medikal-estetik) iyi bir başlangıç noktası.
 
 ## Kaynaklar
 

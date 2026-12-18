@@ -79,7 +79,7 @@ FDA, enjekte edilebilir sıvı silikonun yüzde ya da vücutta hiçbir estetik a
 - **El sırtı:** Yaşla belirginleşen tendon ve damarların görünümünü azaltmak için.
 - **Göz altı:** Göz altındaki çöküklüğün yarattığı gölgeyi azaltabilir; pigmente bağlı koyu halkayı gidermez. Bu bölge ince deri ve yoğun damar ağı nedeniyle daha hassastır.
 
-FDA, kaş arası, burun, alın, göz çevresi ve boyun gibi bölgeleri genel olarak dolguların onaylı kullanım alanları arasında saymaz; bu bölgelerdeki damar yapısı, dolgunun bir damara girme riskini artırır.
+FDA, kaş arası, burun, alın, göz çevresi ve boyun gibi bölgeleri genel olarak dolguların onaylı kullanım alanları arasında saymaz; bu bölgelerdeki damar yapısı, dolgunun bir damara girme riskini artırır. Burunda dolgunun yerine ya da onunla birlikte ip kullanıldığında ise enfeksiyon ve ipin dışarı çıkması gibi başka sorunlar gündeme gelir ([burun ip askının zararları](/blog/burun-ip-aski-zararlari)).
 
 ## Dermal dolgu işlemi nasıl yapılır?
 

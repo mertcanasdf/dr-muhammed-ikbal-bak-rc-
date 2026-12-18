@@ -3762,6 +3762,27 @@
         "urlCount": 1,
         "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
       }
+    },
+    {
+      "day": "2026-12-18",
+      "slug": "burun-ip-aski-zararlari",
+      "sourceArticleSha256": "32ac24a7fbab261937460427fed9be2f0e06da41cb790946fbd4572b8051cda5",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/burun-ip-aski-zararlari",
+        "htmlTitle": "Burun İp Askı Zararları ve Burun Ucu İp Askı Nasıl Yapılır",
+        "metaDescription": "Burun ip askı zararları neler? Enfeksiyon, ipin deriden çıkması, çöküntü ve yıllar sonra çıkan kitleyi, işlemin nasıl yapıldığını ve kalıcılığını okuyun.",
+        "headline": "Burun İp Askı Zararları: Enfeksiyon, İpin Çıkması ve Geç Sorunlar",
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "wordCount": 1263,
+        "bodyTextSha256": "f124f690186ee9b9a03c689e991cebc99a9b69f94436a3e05c5eb07f48601c09",
+        "htmlSha256": "709e03d5d1d7c0dd404a98a23a6d83a80562231343e1cd9ec0d04858d13a8f56"
+      },
+      "commit": "78fd4f6083a21081804923ab828d28ad07966e38",
+      "parent": "a985bfac592559936470926196cced441d6eaabf",
+      "preparedAt": "2026-12-18T16:33:55.387Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-18T16:33:58.913Z"
     }
   ],
   "ctrChanges": [

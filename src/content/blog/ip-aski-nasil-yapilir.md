@@ -56,7 +56,7 @@ Giriş noktalarına ve ipliğin geçeceği hatta lokal anestezik verilir. Clevel
 - İplik planlanan yönde hafifçe gerdirilir, yüzün iki tarafı karşılaştırılır.
 - Dışarıda kalan uç kesilir; ek dikiş genellikle gerekmez.
 
-Kaç iplik kullanılacağı bölgeye ve sarkmanın derecesine göre değişir. ASPS'nin örnek verdiği uygulamalar 30–45 dakika sürüyor; Cleveland Clinic yaklaşık bir saat diyor. Kaş ucunun kaldırılması, çene hattı, yanak ve boyun en sık uygulanan bölgelerdir.
+Kaç iplik kullanılacağı bölgeye ve sarkmanın derecesine göre değişir. ASPS'nin örnek verdiği uygulamalar 30–45 dakika sürüyor; Cleveland Clinic yaklaşık bir saat diyor. Kaş ucunun kaldırılması, çene hattı, yanak ve boyun en sık uygulanan bölgelerdir. Burunda ise ipler farklı bir planda yerleştirilir ve sorunlar da farklıdır; bunları [burun ip askı zararları](/blog/burun-ip-aski-zararlari) yazısında ayrıca ele aldık.
 
 ### Bittikten sonra: ilk günler
 

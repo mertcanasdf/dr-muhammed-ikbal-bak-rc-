@@ -2569,5 +2569,37 @@
     "topic": "leke protokolü ne işe yarar",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-18",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kolajen-eksikligi-belirtileri",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-18",
+    "type": "sorgu-optimizasyonu",
+    "slug": "otofaji-nedir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-18",
+    "type": "sorgu-optimizasyonu",
+    "slug": "nmn-nad-yaslanma",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-18",
+    "type": "sorgu-optimizasyonu",
+    "slug": "ekran-kullanimi-ve-uyku",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-18",
+    "type": "yeni-yazi",
+    "slug": "burun-ip-aski-zararlari",
+    "topic": "burun ip askı zararları",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

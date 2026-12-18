@@ -2,11 +2,11 @@
 title: "Ekran Kullanımı ve Uyku: Telefonu Ne Zaman Bırakmalı?"
 seoTitle: "Yatmadan Kaç Saat Önce Telefon Bırakılmalı? Uykuya Etkisi"
 date: 2026-09-15
-updated: 2026-10-28
-description: "Telefonu yatmadan 30–60 dakika önce bırakmak en sık verilen öneri. Mavi ışık mı içerik mi daha etkili, gece modu işe yarar mı, çocuklarda ekran kuralları."
+updated: 2026-12-18
+description: "Uykudan önce ekran kullanımı uykuya nasıl etki eder, çocuklara nasıl anlatılır? Yaşa göre hazır cümleler, kaç saat önce bırakmalı ve gece modu."
 category: "Uyku"
 image: "/assets/images/generated/articles/ekran-kullanimi-ve-uyku.webp"
-readTime: "6 dk"
+readTime: "8 dk"
 takeaways:
   - "Uyku kuruluşlarının genel önerisi, ekranları yatmadan 30–60 dakika önce bırakmak ve telefonu yatak odası dışında tutmaktır."
   - "Ekranın uykuya etkisi yalnızca mavi ışıktan gelmez; heyecanlı içerik, bildirimler ve 'bir video daha' diye kısalan uyku süresi daha belirleyici olabilir."
@@ -35,7 +35,7 @@ video:
 
 Telefonu yatmadan **30–60 dakika önce** bırakmak, uyku kuruluşlarının en sık verdiği öneridir. Amerikan Uyku Tıbbı Akademisi (AASM), elektronik cihazları yatmadan en az yarım saat ile bir saat önce kapatmayı ve telefonu mümkünse başka bir odada bırakmayı önerir. Bu süre kesin bir sınır değil, bir başlangıç noktasıdır: Ekranın uykuya etkisi ışıktan çok, ne izlediğinize ve uykuyu ne kadar ertelediğinize bağlıdır.
 
-## Ekran uykuyu neden etkiler?
+## Uykudan önce ekran kullanımı uykuya nasıl etki eder?
 
 Akşam ekran kullanımı uykuyu birkaç yoldan etkileyebilir ve bunlar çoğu zaman birlikte işler:
 
@@ -85,6 +85,25 @@ Ailece uygulanabilecek kurallar:
 - Yatmadan önceki saat ekransızdır; AASM çocuklar için de 30–60 dakikalık bir ara önerir.
 - Kurallar ebeveynler için de geçerlidir; çocuklar söyleneni değil yapılanı taklit eder.
 
+## Ekranın uykuya etkisi çocuklara nasıl anlatılır?
+
+Çocuğa yasağı değil nedenini anlatmak işi kolaylaştırır. Tek cümlelik özeti şu: **“Ekran beynine gündüz olduğunu düşündürür, izlediklerin de onu uyanık tutar; uyku bu yüzden gecikir.”** Aşağıdaki cümleler yaşa göre uyarlanabilir.
+
+| Yaş | Söylenebilecek cümle | Birlikte yapılacak şey |
+|---|---|---|
+| 3–5 | “Tablet de uyuyacak. Onu yatağına koyalım, sonra senin kitabını okuyalım.” | Cihazı her akşam aynı kutuya koymak |
+| 6–9 | “Beynimizde uyku zamanını haber veren bir saat var. Parlak ekran ona ‘daha gündüz’ diyor, saat şaşırıyor.” | Lambaları kısıp odanın nasıl akşama döndüğünü izlemek |
+| 10–12 | “Oyun bitince kalbin hızlı atıyor ya, beynin de öyle hızlı çalışıyor. Yavaşlaması için zamana ihtiyacı var.” | Bir hafta ekranlı, bir hafta ekransız uykuya dalma süresini not etmek |
+| Ergen | “Uygulamalar seni bırakmamak için tasarlanıyor. Saati sen seç, ama telefon gece mutfakta kalsın.” | Kuralı birlikte yazmak, anne babanın da uyması |
+
+Bunlar anlatımı kolaylaştıran benzetmelerdir; korkutmaya gerek yoktur. “Ekran gözünü bozar” ya da “hiç uyuyamazsın” gibi abartılar çocuğun güvenini azaltır.
+
+### Çocuklarda ekran yatmadan kaç saat önce kapanmalı?
+
+Amerikan Pediatri Akademisi'nin [aile rehberi](https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx) bütün ekranların yatmadan en az 60 dakika önce kapatılmasını ve gece çocuğun odasında bulunmamasını öneriyor.
+
+Bunun denendiği küçük bir araştırma da var. [2024'te yayımlanan randomize çalışmada](https://pubmed.ncbi.nlm.nih.gov/39432278/) 16–30 aylık çocuğu olan 105 aile üç gruba ayrıldı; bir grup yatmadan önceki saatte ekranı kaldırıp yerine kitap ve yapboz koydu. Ailelerin %94'ü kurala uyabildi, çocukların uykusunda küçük iyileşmeler görüldü. Araştırmacılar sonucu ön bulgu sayıyor ve daha büyük bir çalışma istiyor.
+
 ## Uyku düzelmiyorsa
 
 Ekranı azaltmanıza rağmen uykusuzluk haftalarca sürüyorsa neden başka bir yerde olabilir: kaygı, depresyon, ağrı, reflü, kullanılan ilaçlar, vardiyalı çalışma ya da uyku apnesi bunların başındadır. Uykunuzun nasıl değiştiğini görmek için birkaç hafta [uyku günlüğü tutmak](/blog/uyku-gunlugu-nasil-tutulur) işe yarar. Akıllı saatlerin verdiği uyku skorları ise tanı aracı değildir; nasıl okunacağını [akıllı saat uyku takibi](/blog/akilli-saat-uyku-takibi-guvenilir-mi) yazısında ele aldık. Vardiyalı çalışanlar için [vardiyalı çalışanlarda uyku düzeni](/blog/vardiyali-calisanlarda-uyku-duzeni), hafta sonu geç kalkma alışkanlığı için de [sosyal jetlag](/blog/hafta-sonu-uykusu-sosyal-jetlag) yazıları ayrıntı veriyor.
@@ -120,6 +139,8 @@ Bu yazıyla bağlantılı olarak [sirkadiyen ritim](/blog/sirkadiyen-ritim-ve-uy
 - [Chang AM ve ark. Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness. PNAS. 2015](https://doi.org/10.1073/pnas.1418490112)
 - [Duraccio KM ve ark. Does iPhone night shift mitigate negative effects of smartphone use on sleep outcomes in emerging adults? Sleep Health. 2021](https://doi.org/10.1016/j.sleh.2021.03.005)
 - [Carter B ve ark. Association between portable screen-based media device access or use and sleep outcomes: a systematic review and meta-analysis. JAMA Pediatrics. 2016](https://doi.org/10.1001/jamapediatrics.2016.2341)
+- [Pickard H ve ark. Toddler Screen Use Before Bed and Its Effect on Sleep and Attention: A Randomized Clinical Trial. JAMA Pediatrics. 2024](https://pubmed.ncbi.nlm.nih.gov/39432278/)
+- [HealthyChildren.org (Amerikan Pediatri Akademisi): Healthy Sleep Habits](https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx)
 - [Singh S ve ark. Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults. Cochrane Database Syst Rev. 2023](https://doi.org/10.1002/14651858.CD013244.pub2)
 - [CDC: Uyku hakkında temel bilgiler](https://www.cdc.gov/sleep/about/index.html)
 - [NHLBI: Uyku-uyanıklık döngüsü](https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle)

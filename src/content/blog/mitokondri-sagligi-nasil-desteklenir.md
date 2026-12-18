@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/bolge-2-kardiyo.webp"
   - slug: "nmn-nad-yaslanma"
     category: "Longevity Bilimi"
-    title: "NMN ve NAD+: Hücresel Yaşlanma Hakkında Ne Biliyoruz?"
+    title: "NMN Nedir, Ne İşe Yarar? NAD+ ve Yaşlanma Araştırmaları"
     image: "/assets/images/generated/articles/nmn-nad-yaslanma.webp"
   - slug: "biyolojik-yas-nasil-olculur"
     category: "Longevity Bilimi"

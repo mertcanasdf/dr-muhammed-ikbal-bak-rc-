@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/mitokondri-sagligi-nasil-desteklenir.webp"
   - slug: "nmn-nad-yaslanma"
     category: "Longevity Bilimi"
-    title: "NMN ve NAD+: Hücresel Yaşlanma Hakkında Ne Biliyoruz?"
+    title: "NMN Nedir, Ne İşe Yarar? NAD+ ve Yaşlanma Araştırmaları"
     image: "/assets/images/generated/articles/nmn-nad-yaslanma.webp"
   - slug: "omega-3-ne-ise-yarar"
     category: "Beslenme"

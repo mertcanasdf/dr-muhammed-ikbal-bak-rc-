@@ -3783,6 +3783,27 @@
       "preparedAt": "2026-12-18T16:33:55.387Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-18T16:33:58.913Z"
+    },
+    {
+      "day": "2026-12-19",
+      "slug": "kolajen-zararlari",
+      "sourceArticleSha256": "ff95332412c8099a7bd36c7cd2977390a37e42d71448d310a9936e0bf20c4cda",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/kolajen-zararlari",
+        "htmlTitle": "Kolajen Zararları Var mı? Yan Etkileri ve Riskler",
+        "metaDescription": "Kolajen zararları nelerdir, kimler kullanmamalı? Mide şikâyeti, balık alerjisi, böbrek taşı ve ürün içeriği risklerini araştırma sonuçlarıyla okuyun.",
+        "headline": "Kolajen Zararları Var mı? Yan Etkiler ve Dikkat Etmesi Gerekenler",
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-19",
+        "wordCount": 1163,
+        "bodyTextSha256": "1e79a1db377d7b35ad5e5a2e315887b07e3941b4de24c7d89927f86bfd2f1fe1",
+        "htmlSha256": "8183d9a0542839f5dda10b9beb66c4d9d808058c68678aaa683cd063e50c92b8"
+      },
+      "commit": "ab16de4d25b35e0d1249a03c12ccf38a759ada2b",
+      "parent": "61d72dfe0aabfd529f2298ec2c68d7a1d8223fe9",
+      "preparedAt": "2026-12-19T07:44:34.583Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-19T07:44:37.617Z"
     }
   ],
   "ctrChanges": [

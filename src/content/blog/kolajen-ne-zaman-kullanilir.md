@@ -93,7 +93,7 @@ Eklem tarafında tablo biraz daha olumlu. [García-Coronado ve arkadaşlarının
 
 ## Kolajen kimler için uygun olmayabilir?
 
-Kolajen çalışmalarında ciddi yan etki bildirilmedi. Harvard'ın vurguladığı sorun daha çok ürünün içeriği: takviyeler satışa çıkmadan önce güvenlik ve etkinlik açısından incelenmiyor, bu nedenle ağır metal bulaşması ve etiketle uyuşmayan içerik kaygısı var. Şu durumlarda dikkatli olmak gerekir:
+Kolajen çalışmalarında ciddi yan etki bildirilmedi. Harvard'ın vurguladığı sorun daha çok ürünün içeriği: takviyeler satışa çıkmadan önce güvenlik ve etkinlik açısından incelenmiyor, bu nedenle ağır metal bulaşması ve etiketle uyuşmayan içerik kaygısı var. Bildirilen yan etkileri, alerji olgularını ve böbrek taşı tartışmasını [kolajen zararları](/blog/kolajen-zararlari) yazısında tek tek inceledik. Şu durumlarda dikkatli olmak gerekir:
 
 - **Balık ya da deniz ürünü alerjisi:** Deniz kaynaklı kolajen bu kaynaklardan elde edilir; etiketteki kaynağa bakmak gerekir.
 - **Dini ya da beslenme tercihleri:** Ürünler sığır, domuz, balık ya da tavuk kaynaklı olabilir. Bitkilerde kolajen bulunmaz; "vegan kolajen" adıyla satılan ürünlerin içeriğini etiketten kontrol etmek gerekir, çoğu kolajenin kendisini değil yapımını destekleyen maddeleri içerir.

@@ -65,7 +65,7 @@ Tablonun gösterdiği gibi bir alanda elde edilen sonuç diğerine taşınamaz.
 
 ## PRP'nin Yan Etkileri ve Kimlere Uygun Değildir?
 
-AAD; ağrı, morarma ve şişliğin olası olduğunu, bunların genellikle birkaç gün içinde geçtiğini belirtir. Asıl risk kanın işlenmesiyle ilgilidir: sterilizasyon uygun değilse enfeksiyon gelişebilir ve kişiye yalnızca kendi kanının verildiğinden emin olunmalıdır. Eklem uygulamalarında AAOS, enjeksiyon yerindeki ağrının bir-iki hafta artabildiğini, enfeksiyon ve sinir hasarı riskinin kortizon enjeksiyonlarından farklı görünmediğini bildirir.
+AAD; ağrı, morarma ve şişliğin olası olduğunu, bunların genellikle birkaç gün içinde geçtiğini belirtir. Asıl risk kanın işlenmesiyle ilgilidir: sterilizasyon uygun değilse [enfeksiyon gelişebilir](/blog/prp-sonrasi-enfeksiyon-belirtileri) ve kişiye yalnızca kendi kanının verildiğinden emin olunmalıdır. Eklem uygulamalarında AAOS, enjeksiyon yerindeki ağrının bir-iki hafta artabildiğini, enfeksiyon ve sinir hasarı riskinin kortizon enjeksiyonlarından farklı görünmediğini bildirir.
 
 AAD'ye göre PRP şu durumlarda önerilmez: hepatit C, HIV, herhangi bir kan kanseri, kan sulandırıcı gerektiren kalp-damar hastalığı ya da uygulama bölgesinde cilt kanseri.
 

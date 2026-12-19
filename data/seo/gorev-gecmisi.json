@@ -2633,5 +2633,21 @@
     "topic": "kolajen zararları var mı",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-19",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "mavi ışık nasıl elde edilir",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-19",
+    "type": "yeni-yazi",
+    "slug": "prp-sonrasi-enfeksiyon-belirtileri",
+    "topic": "prp sonrası enfeksiyon belirtileri",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

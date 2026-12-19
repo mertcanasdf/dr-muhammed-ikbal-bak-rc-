@@ -93,7 +93,7 @@ Bu nedenle bir merkezde uygulanan "PRP" ile çalışmada sınanan PRP aynı ür�
 
 ## PRP sonrası ağrı ve şişlik kaç gün sürer?
 
-AAD'ye göre yüz ve saçlı deri uygulamalarından sonra hafif ağrı, morarma ve şişlik görülebilir; bunlar genellikle birkaç gün içinde geçer. Tendon ve eklem enjeksiyonlarında ağrının bir-iki hafta artabileceğini AAOS belirtir. Aşağıdaki durumlar bu beklenen seyrin dışındadır ve uygulamayı yapan hekime ya da bir sağlık kuruluşuna gecikmeden gösterilmelidir:
+AAD'ye göre yüz ve saçlı deri uygulamalarından sonra hafif ağrı, morarma ve şişlik görülebilir; bunlar genellikle birkaç gün içinde geçer. Tendon ve eklem enjeksiyonlarında ağrının bir-iki hafta artabileceğini AAOS belirtir. Beklenen tepkiyle enfeksiyonun gün gün nasıl ayrıldığını ve duş zamanını [PRP sonrası enfeksiyon belirtileri](/blog/prp-sonrasi-enfeksiyon-belirtileri) yazısında karşılaştırdık. Aşağıdaki durumlar bu beklenen seyrin dışındadır ve uygulamayı yapan hekime ya da bir sağlık kuruluşuna gecikmeden gösterilmelidir:
 
 - Günler geçtikçe azalmak yerine artan kızarıklık, sıcaklık ve şişlik, özellikle ateşle birlikteyse (AAD, kan steril tutulmazsa enfeksiyon gelişebileceği uyarısını yapar)
 - Uygulama yerinden akıntı ya da giderek büyüyen, sertleşen ağrılı bir şişlik

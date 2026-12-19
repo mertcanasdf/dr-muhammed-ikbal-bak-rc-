@@ -3811,6 +3811,27 @@
         "urlCount": 1,
         "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
       }
+    },
+    {
+      "day": "2026-12-19",
+      "slug": "prp-sonrasi-enfeksiyon-belirtileri",
+      "sourceArticleSha256": "c092edbd5a000648c204fe8a7ffe4ad91625905b118b510e4ef0d1a4dc6b68b0",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/prp-sonrasi-enfeksiyon-belirtileri",
+        "htmlTitle": "PRP Sonrası Enfeksiyon Belirtileri ve Duş Ne Zaman Alınır?",
+        "metaDescription": "PRP sonrası enfeksiyon belirtileri neler, normal ağrı ve şişlikten nasıl ayrılır? Saç, yüz ve dizde uyarı işaretleri, duş zamanı ve ne zaman acile gidilir.",
+        "headline": "PRP Sonrası Enfeksiyon Belirtileri: Normal Şişlikten Nasıl Ayrılır?",
+        "datePublished": "2026-12-19",
+        "dateModified": "2026-12-19",
+        "wordCount": 1387,
+        "bodyTextSha256": "3d6147f20211d5c049cac0872042f4563c74a72bed8155b5f36eb6f2a6f87ffb",
+        "htmlSha256": "9e6dac9f2f7467fcfd104f6f9562c5d5bd2e5c2192812c3acb54a6db3100bcf4"
+      },
+      "commit": "741c4be4db540de045fbf2d9c3917b8cd2bd64a8",
+      "parent": "ab16de4d25b35e0d1249a03c12ccf38a759ada2b",
+      "preparedAt": "2026-12-19T10:19:26.657Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-19T10:19:29.677Z"
     }
   ],
   "ctrChanges": [

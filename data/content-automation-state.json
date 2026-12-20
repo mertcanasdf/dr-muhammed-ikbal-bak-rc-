@@ -3830,8 +3830,36 @@
       "commit": "741c4be4db540de045fbf2d9c3917b8cd2bd64a8",
       "parent": "ab16de4d25b35e0d1249a03c12ccf38a759ada2b",
       "preparedAt": "2026-12-19T10:19:26.657Z",
+      "status": "live_verified",
+      "pushedAt": "2026-12-19T10:19:29.677Z",
+      "liveVerifiedAt": "2026-12-20T10:15:39.473Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
+    },
+    {
+      "day": "2026-12-20",
+      "slug": "goz-cevresi-mezoterapi",
+      "sourceArticleSha256": "7b85c67fc5fb35e553c941908cf07c29dfe631f5b76e2d601103f18e039bc72e",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/goz-cevresi-mezoterapi",
+        "htmlTitle": "Göz Çevresi Mezoterapi Nedir? Faydaları ve Zararları",
+        "metaDescription": "Göz çevresi mezoterapi morluğa, torbaya ve ince kırışıklığa iyi gelir mi? Çalışmaların bulduğu faydaları, seans düzenini ve olası zararları okuyun.",
+        "headline": "Göz Çevresi Mezoterapi Nedir? Morluk, Torba ve Kırışıklıkta Faydası, Zararları",
+        "datePublished": "2026-12-20",
+        "dateModified": "2026-12-20",
+        "wordCount": 1436,
+        "bodyTextSha256": "2879bde09ba056e5dfc118e9ba589c1cdfc7f490dee1ac258132249ad69c7642",
+        "htmlSha256": "509fb616bfadb048c19a831c9b0a0ef55438f6cec968fd953d41c2e3028fe8d0"
+      },
+      "commit": "a46d6cb9ae0838efccfbdea51c5330a3db23d021",
+      "parent": "741c4be4db540de045fbf2d9c3917b8cd2bd64a8",
+      "preparedAt": "2026-12-20T10:15:19.426Z",
       "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-19T10:19:29.677Z"
+      "pushedAt": "2026-12-20T10:15:22.304Z"
     }
   ],
   "ctrChanges": [

@@ -51,7 +51,7 @@ AAD'nin tablosuna göre hyaluronik asit dolguda sonuç **hemen** görülür; pol
 
 Göz çevresi, dolgu için en hassas bölgelerden biridir. FDA'nın [dolgu bilgilendirme sayfası](https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers), göz çevresine (periorbital bölge) dolgu uygulamasını genel olarak onaylı kullanımlar arasında saymaz. Buna karşın FDA, 2023'te bir hyaluronik asit dolgunun **göz altı çukurluğu** için kullanımını 21 yaş üstü yetişkinlerde onaylamıştır ([FDA onay özeti](https://www.fda.gov/medical-devices/recently-approved-devices/restylane-eyelight-p040024s135)). Bu ayrım, göz altında kullanılan ürünün bu bölge için çalışılmış olup olmadığını sormanın neden önemli olduğunu gösterir.
 
-Dolgu çukurluğu hedefler. Göz altındaki belirgin torba ya da sarkık deriyi küçültmez; çukur ile torba aynı yüzde birlikte varsa dolgu torbayı daha belirgin gösterebilir. Morluğun damar, pigment ya da alerji kaynaklı olup olmadığını ayırmak için [göz altı morluğu ne eksikliği](/blog/goz-alti-morlugu-ne-eksikligi) yazısına bakabilirsiniz.
+Dolgu çukurluğu hedefler. Göz altındaki belirgin torba ya da sarkık deriyi küçültmez; çukur ile torba aynı yüzde birlikte varsa dolgu torbayı daha belirgin gösterebilir. Hacim yerine nem, doku ya da renk için yapılan [göz çevresi mezoterapisi](/blog/goz-cevresi-mezoterapi) ise ayrı bir işlemdir. Morluğun damar, pigment ya da alerji kaynaklı olup olmadığını ayırmak için [göz altı morluğu ne eksikliği](/blog/goz-alti-morlugu-ne-eksikligi) yazısına bakabilirsiniz.
 
 ## Göz altı ışık dolgusu nasıl yapılır?
 

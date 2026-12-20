@@ -35,3 +35,11 @@ Aşağıdaki sayfa görselleri [Unsplash](https://unsplash.com/license) ücretsi
 | `generated/quiz_pss_stress.webp` | Vitor Monthay | https://unsplash.com/photos/tO7jItIoDYE |
 | `generated/quiz_anxiety.webp` | Ismi Fitri Hodijah | https://unsplash.com/photos/wdvO_ipOhWs |
 | `generated/quiz_sleep.webp` | MChe Lee | https://unsplash.com/photos/-Fe_er8ZTuU |
+
+## Stok makale kapakları (geçici, Unsplash Lisansı)
+
+Codex görsel üretemediği günlerde kullanıldı (`scripts/stok-kapak.mjs`). Codex açılınca üretilen kapak bunların yerine geçebilir.
+
+| Dosya | Fotoğrafçı | Kaynak |
+|---|---|---|
+| `generated/articles/goz-cevresi-mezoterapi.webp` | Amanda Dalbjörn | https://unsplash.com/photos/fvInY-Gh7sc |

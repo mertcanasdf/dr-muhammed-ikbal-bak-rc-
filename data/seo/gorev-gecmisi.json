@@ -2649,5 +2649,61 @@
     "topic": "prp sonrası enfeksiyon belirtileri",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-20",
+    "type": "sorgu-optimizasyonu",
+    "slug": "uyku-gunlugu-nasil-tutulur",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-20",
+    "type": "sorgu-optimizasyonu",
+    "slug": "soguk-dus-faydalari",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-20",
+    "type": "sorgu-optimizasyonu",
+    "slug": "biyolojik-yas-nasil-olculur",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-20",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kalsiyum-eksikligi-belirtileri",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-20",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "aknetrent faydası",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-20",
+    "type": "yeni-yazi",
+    "slug": "goz-cevresi-mezoterapi",
+    "topic": "mezoterapi nedir göz",
+    "by": "codex",
+    "durum": "tamam"
+  },
+  {
+    "day": "2026-12-20",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "altın iğne ne zaman etki eder",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-20",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "selülit nedir tıp",
+    "by": "codex",
+    "durum": "atlandi"
   }
 ]

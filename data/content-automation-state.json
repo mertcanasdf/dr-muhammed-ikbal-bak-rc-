@@ -3858,8 +3858,36 @@
       "commit": "a46d6cb9ae0838efccfbdea51c5330a3db23d021",
       "parent": "741c4be4db540de045fbf2d9c3917b8cd2bd64a8",
       "preparedAt": "2026-12-20T10:15:19.426Z",
+      "status": "live_verified",
+      "pushedAt": "2026-12-20T10:15:22.304Z",
+      "liveVerifiedAt": "2026-12-23T06:15:15.122Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
+    },
+    {
+      "day": "2026-12-23",
+      "slug": "gidi-lipoliz-zararlari",
+      "sourceArticleSha256": "99e263874eb92b61626b01dc107b286941abc7652407aa918a9902cde50c5fcc",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/gidi-lipoliz-zararlari",
+        "htmlTitle": "Gıdı Lipoliz Zararları Nelerdir? Ne Zaman Etki Eder?",
+        "metaDescription": "Gıdı lipoliz zararları nelerdir, ne kadar sürer? Şişlik, uyuşma ve sinir zayıflığının görülme oranını, etkinin ne zaman ortaya çıktığını okuyun.",
+        "headline": "Gıdı Lipoliz Zararları Nelerdir? Yan Etkiler, Süreleri ve Etkinin Görülme Zamanı",
+        "datePublished": "2026-12-23",
+        "dateModified": "2026-12-23",
+        "wordCount": 1349,
+        "bodyTextSha256": "b25ac104b5058f16485b92a0244b84cd00aa17f46a653d4c4886f500f1825af6",
+        "htmlSha256": "1b395d28637874b0ee300ee68fef0b3d30a361e3f5ce80acc98ce284f7d2051f"
+      },
+      "commit": "23148d95b3e0dcb65b88768781188a851b785d6c",
+      "parent": "a46d6cb9ae0838efccfbdea51c5330a3db23d021",
+      "preparedAt": "2026-12-23T06:14:57.615Z",
       "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-20T10:15:22.304Z"
+      "pushedAt": "2026-12-23T06:15:00.660Z"
     }
   ],
   "ctrChanges": [

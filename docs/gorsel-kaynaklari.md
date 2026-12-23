@@ -43,3 +43,4 @@ Codex görsel üretemediği günlerde kullanıldı (`scripts/stok-kapak.mjs`). C
 | Dosya | Fotoğrafçı | Kaynak |
 |---|---|---|
 | `generated/articles/goz-cevresi-mezoterapi.webp` | Amanda Dalbjörn | https://unsplash.com/photos/fvInY-Gh7sc |
+| `generated/articles/gidi-lipoliz-zararlari.webp` | Zulfugar Karimov | https://unsplash.com/photos/2CRJLSURBzU |

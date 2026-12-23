@@ -2705,5 +2705,37 @@
     "topic": "selülit nedir tıp",
     "by": "codex",
     "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-23",
+    "type": "sorgu-optimizasyonu",
+    "slug": "omega-3-ne-ise-yarar",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-23",
+    "type": "sorgu-optimizasyonu",
+    "slug": "vardiyali-calisanlarda-uyku-duzeni",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-23",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kavrama-gucu-ve-saglik",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-23",
+    "type": "sorgu-optimizasyonu",
+    "slug": "esneme-nasil-gecer",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-23",
+    "type": "yeni-yazi",
+    "slug": "gidi-lipoliz-zararlari",
+    "topic": "gıdı lipoliz zararları",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

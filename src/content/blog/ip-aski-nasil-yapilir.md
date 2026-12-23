@@ -96,7 +96,7 @@ Hacim kaybından kaynaklanan çökme ipliklerle düzelmez; bu durumda dolgu ayr�
 
 ASPS ve Cleveland Clinic, ip askının en çok **otuzlu yaşların sonu ile ellili yaşların başı** arasında, sarkmanın hafif ya da orta düzeyde olduğu kişilere uyduğunu belirtir. ASPS'ye göre yaklaşık 55 yaşın üzerinde ve belirgin sarkması olanlar cerrahiden daha fazla yarar görür. Yüksek tansiyon, diyabet ya da kalp hastalığı nedeniyle ameliyat olamayan kişilerde ip askı bir alternatif olarak anılır; bu durumda da genel sağlık durumu ayrıca değerlendirilir.
 
-Gerçekçi olmayan beklentiler şunlardır: belirgin gıdı ya da boyun sarkmasının tamamen düzelmesi, kırışıklıkların silinmesi, sonucun kalıcı olması. Örneğin çene altındaki dolgunluğun kaynağı yağ ise iplik bunu azaltmaz; gıdının nedenleri ve kanıtı olan yöntemler [gıdı nasıl gider](/blog/gidi-nasil-gider) yazısında anlatılıyor.
+Gerçekçi olmayan beklentiler şunlardır: belirgin gıdı ya da boyun sarkmasının tamamen düzelmesi, kırışıklıkların silinmesi, sonucun kalıcı olması. Örneğin çene altındaki dolgunluğun kaynağı yağ ise iplik bunu azaltmaz; gıdının nedenleri ve kanıtı olan yöntemler [gıdı nasıl gider](/blog/gidi-nasil-gider) yazısında anlatılıyor. Yağı hedefleyen iğne ve lazer uygulamalarının riskleri için [gıdı lipolizin zararları](/blog/gidi-lipoliz-zararlari) yazısına bakılabilir.
 
 Bölgede aktif enfeksiyon, iltihaplı akne ya da yara varsa işlem genellikle ertelenir.
 

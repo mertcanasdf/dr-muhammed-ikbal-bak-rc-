@@ -3895,6 +3895,27 @@
         "urlCount": 1,
         "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
       }
+    },
+    {
+      "day": "2026-12-26",
+      "slug": "mindfulness-zararlari",
+      "sourceArticleSha256": "28e8294d8d0a291f92cd5089f1dbe7f05a3c9a79236cc774cc3dbb65c0937caa",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/mindfulness-zararlari",
+        "htmlTitle": "Mindfulness Zararları: Kimlere Kötü Gelir, Ne Yapmalı?",
+        "metaDescription": "Mindfulness zararları neler, ne sıklıkta görülür? Kaygı artışı, kopukluk hissi ve travma anılarını, riskli grupları ve kötü gelince ne yapılacağını okuyun.",
+        "headline": "Mindfulness Zararları: Kimlere Kötü Gelebilir, Ne Yapmalı?",
+        "datePublished": "2026-12-26",
+        "dateModified": "2026-12-26",
+        "wordCount": 1218,
+        "bodyTextSha256": "302a70046fb66ab62d706daab205b40b56fb9a575c01d7f1239acd514935f814",
+        "htmlSha256": "aec92a1e172797c37c0470bb8d23e5489fd633ba9bad1625e8fa1ac2543c2a96"
+      },
+      "commit": "3813a3893256e2cfaf7c0c553fcd978ff59b421c",
+      "parent": "23148d95b3e0dcb65b88768781188a851b785d6c",
+      "preparedAt": "2026-12-26T11:15:09.505Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-26T11:15:12.536Z"
     }
   ],
   "ctrChanges": [

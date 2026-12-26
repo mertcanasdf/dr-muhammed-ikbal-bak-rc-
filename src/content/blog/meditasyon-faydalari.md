@@ -95,7 +95,7 @@ Diyelim ki oturur oturmaz aklınıza yarınki toplantı geldi. “Beceremedim”
 
 Hayır. [2020 tarihli güvenlik derlemesi](https://pubmed.ncbi.nlm.nih.gov/32820538/), yetişkinlerdeki 83 deneysel, gözlemsel ve olgu çalışmasını inceledi. Kaygı ve çökkünlük dahil olumsuz deneyimler bildirildi; bildirilen sıklık çalışma türleri arasında büyük farklılık gösterdi. Bu nedenle toplu bir oran, sizin belirli bir uygulamadaki kişisel riskiniz değildir. Olumsuz etkileri sistematik izleyen araştırmaların azlığı da “hiç risk yok” demeyi engeller.
 
-Uygulama sırasında belirgin biçimde kötüleşiyorsanız sürdürmeye zorlanmayın. Rahatsızlığın ne zaman başladığını ve ne yaşadığınızı sağlık değerlendirmesinde paylaşın. Daha önce ruhsal bir sorun yaşamamış olmak, her uygulamanın mutlaka iyi geleceğini göstermez.
+Uygulama sırasında belirgin biçimde kötüleşiyorsanız sürdürmeye zorlanmayın. Rahatsızlığın ne zaman başladığını ve ne yaşadığınızı sağlık değerlendirmesinde paylaşın. Daha önce ruhsal bir sorun yaşamamış olmak, her uygulamanın mutlaka iyi geleceğini göstermez. Hangi etkilerin görüldüğünü ve kimlerin dikkatli olması gerektiğini [mindfulness zararları](/blog/mindfulness-zararlari) yazısında ayrıntılı ele aldık.
 
 NHS de farkındalığın herkese uygun olmadığını, bazı kişilerde kötü hissetmeyi artırabileceğini belirtir. Kaygı, çökkünlük veya uyku yakınmaları günlük yaşamınızı etkiliyorsa yalnızca daha uzun meditasyon yaparak çözmeye çalışmayın. Mevcut tedaviyi kendi kendinize değiştirmeyin.
 

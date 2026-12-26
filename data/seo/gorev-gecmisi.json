@@ -2737,5 +2737,69 @@
     "topic": "gıdı lipoliz zararları",
     "by": "codex",
     "durum": "tamam"
+  },
+  {
+    "day": "2026-12-26",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kirisiklik-ne-zaman-baslar",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-26",
+    "type": "sorgu-optimizasyonu",
+    "slug": "horlama-nasil-onlenir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-26",
+    "type": "sorgu-optimizasyonu",
+    "slug": "noroplastisite-tedavisi-nedir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-26",
+    "type": "sorgu-optimizasyonu",
+    "slug": "denge-egzersizleri-yaslanma",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-26",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "leke nedir görsel sanatlar",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-26",
+    "type": "yeni-yazi",
+    "slug": "mindfulness-zararlari",
+    "topic": "mindfulness zararları",
+    "by": "codex",
+    "durum": "tamam"
+  },
+  {
+    "day": "2026-12-26",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "adım sayısı ile şekil sayısı arasında nasıl bir ilişki vardır",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-26",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "zone 22 nedir",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-26",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "granactive retinoid nedir",
+    "by": "codex",
+    "durum": "atlandi"
   }
 ]

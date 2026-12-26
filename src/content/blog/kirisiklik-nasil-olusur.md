@@ -15,7 +15,7 @@ takeaways:
 relatedArticles:
   - slug: "kirisiklik-ne-zaman-baslar"
     category: "Skin Longevity"
-    title: "Kırışıklık Ne Zaman Başlar? Yüzde İlk Çizgiler ve Nedenleri"
+    title: "Kırışıklık Kaç Yaşında Başlar? Alın, Göz Kenarı ve Nedenleri"
     image: "/assets/images/generated/articles/kirisiklik-ne-zaman-baslar.webp"
   - slug: "ciltte-kollajen-kaybi"
     category: "Skin Longevity"

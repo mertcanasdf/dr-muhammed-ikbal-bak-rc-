@@ -1,12 +1,12 @@
 ---
-title: "Horlama Nasıl Önlenir? Gece Horlamayı Azaltan Yollar"
-seoTitle: "Horlama Nasıl Önlenir? Gece Horlamayı Azaltan Yollar"
+title: "Gece Horlamamak İçin Ne Yapmak Lazım? Horlamayı Önleme Yolları"
+seoTitle: "Gece Horlamamak İçin Ne Yapmak Lazım? Nedene Göre Çözüm"
 date: 2026-11-25
-updated: 2026-11-25
-description: "Horlama nasıl önlenir? Yan yatış, alkol, kilo, burun tıkanıklığı ve aparatlar: hangisi neye iyi gelir ve hangi horlama uyku apnesinin işaretidir?"
+updated: 2026-12-26
+description: "Gece horlamamak için ne yapmak lazım? Bu gece deneyebileceğiniz 5 adımı, nedenine göre çözüm tablosunu ve uyku apnesini düşündüren işaretleri okuyun."
 category: "Uyku"
 image: "/assets/images/generated/articles/horlama-nasil-onlenir.webp"
-readTime: "7 dk"
+readTime: "8 dk"
 takeaways:
   - "Horlamanın çoğu zararsızdır; uykuda gevşeyen dil, damak ve boğaz dokusunun daralan hava yolunda titreşmesinden doğar."
   - "Yan yatmak, akşam alkolünü bırakmak, fazla kiloyu azaltmak ve sigarayı bırakmak ilk denenecek adımlardır."
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/uyku-kalitesi-nasil-artirilir.webp"
 ---
 
-**Horlamayı önlemek** için ilk denenecek yollar sırtüstü yerine yan yatmak, yatmadan önceki saatlerde alkol almamak, fazla kilo varsa vermek ve sigarayı bırakmaktır. Horlama uykuda gevşeyen dil, damak ve boğaz dokusunun daralan hava yolunda titreşmesinden doğar; bu adımlar hava yolunun daralmasını azaltır. Burun tıkalıysa ya da ağız açık uyunuyorsa çözüm o kaynağa göre seçilir.
+**Gece horlamamak için** yan yatın, yatmadan önceki saatlerde alkol almayın, burnunuz tıkalıysa açın; fazla kilonuz varsa vermek ve sigarayı bırakmak da horlamayı azaltır. Horlama uykuda gevşeyen dil, damak ve boğaz dokusunun daralan hava yolunda titreşmesinden doğar; bu adımlar hava yolunun daralmasını azaltır. Burun tıkalıysa ya da ağız açık uyunuyorsa çözüm o kaynağa göre seçilir.
 
 Horlamak çok yaygındır. 2024'te yayımlanan bir [sistematik derlemeye](https://pubmed.ncbi.nlm.nih.gov/39063969/) göre yetişkinlerin yaklaşık yüzde 45'i ara sıra, yüzde 25'i düzenli horlar. [NHS](https://www.nhs.uk/conditions/snoring/) de horlamanın çoğunlukla ciddi bir nedene bağlı olmadığını yazar. Yine de "her horlama aynı" değildir: kimi yalnızca nezleyken horlar, kimi her gece ve her pozisyonda. Hangi önlemin işe yarayacağı da buna göre değişir.
 
@@ -43,6 +43,18 @@ Uyurken boğazdaki kaslar gevşer. Dil geriye kayar, yumuşak damak ve küçük 
 Horlama erkeklerde ve fazla kilolularda daha sık görülür ve yaşla artma eğilimindedir. Aynı [derleme](https://pubmed.ncbi.nlm.nih.gov/39063969/), kadınlarda menopoz sonrasındaki hormon değişiklikleriyle horlamanın arttığını bildirir.
 
 ## Gece horlamamak için ne yapmak lazım?
+
+Bazı önlemler aynı gece sonuç verebilir, bazıları haftalar ister. Bu gece için sıra şöyle olabilir:
+
+1. Akşam içki içmeyin; uyku ilacını horlamaya çözüm diye denemeyin.
+2. Burnunuz tıkalıysa yatmadan önce açın ya da burun bandı takın.
+3. Yan yatın ve sırtüstü dönmenizi engelleyecek bir yastık koyun.
+4. Yatağın baş tarafını gövdenizle birlikte hafifçe yükseltin.
+5. Telefonu ses kaydına alın; hangi adımın işe yaradığını sabah karşılaştırın.
+
+Kilo vermek, sigarayı bırakmak ve boğaz egzersizleri ise haftalar ve aylar içinde etki eder.
+
+### Horlamayı ne keser? Nedenine göre çözüm
 
 Aşağıdaki tablo, horlamanın olası kaynağına göre ilk denenecek önlemi gösteriyor. Birden fazla satır size uyuyorsa birlikte uygulanabilir.
 
@@ -81,7 +93,7 @@ Kış aylarında kalorifer yanan yatak odasının kuru havası da burnu ve boğa
 
 ## Horlamaya doğal çözüm var mı?
 
-"Doğal çözüm" denince akla gelen en iyi kanıtlı yollar zaten yukarıdakilerdir: pozisyon, alkol, kilo, sigara ve burun. Bunların dışında [NHS](https://www.nhs.uk/conditions/sleep-apnoea/), uyku apnesi için ağız ve yüz egzersizlerini tedavi seçenekleri arasında sayar. Dil ve damak kaslarını çalıştıran bu egzersizler bazı kişilere yardımcı olabilir; basit horlamadaki etkisi ise daha az araştırılmıştır.
+"Doğal çözüm" denince akla gelen en iyi kanıtlı yollar zaten yukarıdakilerdir: pozisyon, alkol, kilo, sigara ve burun. Bunların dışında [NHS](https://www.nhs.uk/conditions/sleep-apnoea/), uyku apnesi için ağız ve yüz egzersizlerini tedavi seçenekleri arasında sayar. Dil ve damak kaslarını çalıştıran bu egzersizleri horlama açısından inceleyen [2018 tarihli meta-analizde](https://pubmed.ncbi.nlm.nih.gov/29275425/), 60 yetişkinde uykunun horlayarak geçen payı %26'dan %18'e indi. Çalışmalar küçüktü ve sonuçlar tedavi öncesiyle sonrasını karşılaştırıyordu. Uyku apnesi olanlarda yapılan kontrollü çalışmaları toplayan [Cochrane derlemesi](https://pubmed.ncbi.nlm.nih.gov/33141943/) daha temkinli: horlamanın şiddeti biraz azalabilir, sıklığına etkisi ise çok belirsiz.
 
 Bal, zeytinyağı, nane yağı ya da özel çaylarla horlamanın kesildiğini gösteren güvenilir insan araştırması yoktur. Bunlar zararsız görünse de etkisini beklerken asıl nedeni (örneğin sırtüstü yatış ya da akşam içkisi) gözden kaçırmamak gerekir.
 
@@ -139,4 +151,6 @@ Hayır. Horlayanların çoğunda uyku apnesi yoktur; uyku apnesi olan herkes de 
 - [NHS: Sleep apnoea](https://www.nhs.uk/conditions/sleep-apnoea/)
 - [ENT Health (American Academy of Otolaryngology–Head and Neck Surgery Foundation): Snoring, Sleeping Disorders, and Sleep Apnea](https://www.enthealth.org/conditions/snoring/)
 - [NHLBI (NIH): Sleep Apnea – Symptoms](https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms)
+- [Camacho M. ve ark. Oropharyngeal and tongue exercises (myofunctional therapy) for snoring. Eur Arch Otorhinolaryngol. 2018](https://pubmed.ncbi.nlm.nih.gov/29275425/)
+- [Rueda JR. ve ark. Myofunctional therapy (oropharyngeal exercises) for obstructive sleep apnoea. Cochrane Database Syst Rev. 2020](https://pubmed.ncbi.nlm.nih.gov/33141943/)
 - [Moffa A. ve ark. The Potential Effect of Changing Patient Position on Snoring: A Systematic Review. J Pers Med. 2024](https://pubmed.ncbi.nlm.nih.gov/39063969/)

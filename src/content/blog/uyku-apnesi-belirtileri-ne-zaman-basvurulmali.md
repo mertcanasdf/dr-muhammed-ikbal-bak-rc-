@@ -33,7 +33,7 @@ Uyku apnesi belirtileri arasında uykuda solunumun durup yeniden başlaması, ha
 
 Uyku apnesinde uyku sırasında solunum tekrarlayan biçimde kesintiye uğrar. En yaygın tür olan obstrüktif uyku apnesi, üst hava yolunun daralması veya kapanmasıyla ilişkilidir. Horlama ise tek başına bu kesintilerin varlığını ya da hastalığın şiddetini göstermez. [NHS uyku apnesi rehberi](https://www.nhs.uk/conditions/sleep-apnoea/) başlıca belirtilerde değerlendirme önerir.
 
-“Her gece horluyorum, demek ki apnem var” ve “horlamamı duyan olmadı, demek ki yok” ifadeleri aynı nedenle yeterli değildir: uyku sırasında olanları her zaman fark etmeyebilirsiniz. Yalnız yaşayan bir kişinin gözlemcisi olmaması da hastalığı dışlamaz. Hekim şüpheyi öykü, muayene ve gerekirse uygun testle değerlendirir.
+“Her gece horluyorum, demek ki apnem var” ve “horlamamı duyan olmadı, demek ki yok” ifadeleri aynı nedenle yeterli değildir: uyku sırasında olanları her zaman fark etmeyebilirsiniz. Yalnız yaşayan bir kişinin gözlemcisi olmaması da hastalığı dışlamaz. Hekim şüpheyi öykü, muayene ve gerekirse uygun testle değerlendirir. Nefes durması eşlik etmeyen horlamada evde denenebilecek adımları [gece horlamamak için yapılabilecekler](/blog/horlama-nasil-onlenir) yazısında sıraladık.
 
 Bu yazı erişkinlerde başvuru hazırlığına odaklanır. Çocuklarda belirtiler ve değerlendirme farklı olabilir; erişkinler için hazırlanan bir tablo çocuğa tanı koymak üzere kullanılmamalıdır. Uyku sorunu günlük hayatı etkileyen bir çocuk için kendi hekimiyle görüşmek gerekir.
 

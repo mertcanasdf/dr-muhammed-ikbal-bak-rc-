@@ -1,9 +1,9 @@
 ---
 title: "Yaşlılarda Denge Egzersizleri: Evde Güvenli Hareketler ve Kanıtlar"
-seoTitle: "Yaşlılarda Denge Egzersizleri: Evde 7 Hareket ve Sıklık"
+seoTitle: "Yaşlılarda Denge Egzersizleri: Dengeyi Geliştiren Hareketler"
 date: 2026-09-15
-updated: 2026-11-24
-description: "Yaşlılarda denge egzersizleri evde nasıl yapılır? 7 hareket, tekrar sayıları, nasıl zorlaştırılacağı ve denge kaybının nedenleri; güvenli çalışma kuralları."
+updated: 2026-12-26
+description: "Yaşlılarda denge egzersizleri evde nasıl yapılır? Dengeyi geliştiren 6 egzersizi kolaydan zora sırasıyla, tekrar sayıları ve güvenlik kurallarıyla görün."
 category: "Hareket"
 image: "/assets/images/generated/articles/denge-egzersizleri-yaslanma.webp"
 readTime: "9 dk"
@@ -76,6 +76,21 @@ Aşağıdaki hareketler [NHS denge egzersizleri rehberi](https://www.nhs.uk/live
 5. **Basamak çıkma:** Tırabzanlı bir basamakta ya da duvar yanında, bir ayakla çıkıp diğerini yanına getirin, sonra kontrollü inin. Her bacakla 5 tekrara kadar.
 6. **Sandalyeden kalkma:** CDC'nin örnekleri arasında yer alır. Sağlam bir sandalyenin ön kenarına oturup hafifçe öne eğilin, mümkünse elleri kullanmadan, bacaklarınızla kalkın ve yavaşça oturun. [NHS kuvvet egzersizleri rehberi](https://www.nhs.uk/live-well/exercise/strength-exercises/) 5 tekrarla başlamayı ve tekrarları ne kadar yavaş yaparsanız o kadar iyi olduğunu belirtir.
 7. **Parmak ucunda yükselme:** Ellerinizi sağlam bir sandalyenin arkasına koyun, iki topuğunuzu rahat olduğu kadar yerden kaldırıp yavaşça indirin. 5 tekrar. NHS bu hareketi kuvvet bölümünde verir; ayak bileği ve baldır kaslarını güçlendirdiği için dengeye de katkı sağlar. Zorlaştırmak için zamanla desteksiz yapılabilir.
+
+### Dengeyi geliştiren 6 egzersiz: kolaydan zora sıralama
+
+Hepsini birden denemek yerine listenin başından başlayabilirsiniz. Hareketler NHS ve CDC örneklerinden, sıralama ve "geçiş ölçütü" ise bu yazının pratik düzenlemesidir; resmi bir protokol değildir.
+
+| Sıra | Egzersiz | En çok neyi çalıştırır? | Bir sonrakine ne zaman geçilir? |
+| --- | --- | --- | --- |
+| 1 | Sandalyeden kalkma | Bacak gücü, ağırlığı öne aktarma | 5 tekrarı sallanmadan yapınca |
+| 2 | Yana yürüme | Kalça kasları, yan denge | Her yöne 10 adımı duvara tutunmadan atınca |
+| 3 | Basamak çıkma | Tek bacağa yük verme | Her bacakla 5 tekrar rahat gelince |
+| 4 | Topuk-parmak yürüyüşü | Dar tabanda yürüme | 5 adımı yana kaçmadan tamamlayınca |
+| 5 | Çapraz adım | Yön değiştirme, ayak koordinasyonu | Her tarafa 5 adımı takılmadan atınca |
+| 6 | Tek ayak üzerinde durma | Ayak bileği ve kalça kontrolü | Son basamak; süre 10 saniyeden yavaş yavaş uzatılır |
+
+Takılıp düşme korkunuz varsa çapraz adımı atlayın, onu yanınızda biri varken deneyin.
 
 ### Hareketler nasıl zorlaştırılır?
 

@@ -4232,6 +4232,94 @@
         "description": "Sporu bırakınca kas kaybı 2–3 hafta içinde başlayabilir, ama süre yaşa, hareketsizliğin derecesine ve beslenmeye göre değişir. Diyet ve istirahatte farkı."
       },
       "compareAfter": "2026-12-16"
+    },
+    {
+      "day": "2026-12-26",
+      "slug": "kirisiklik-ne-zaman-baslar",
+      "taskType": "sorgu-optimizasyonu",
+      "queries": [
+        "alında kırışıklık kaç yaşında başlar",
+        "kırışıklık kaç yaşında başlar",
+        "yüzdeki kırışıklık neden olur"
+      ],
+      "before": {
+        "title": "Kırışıklık Ne Zaman Başlar? Yüzde İlk Çizgiler ve Nedenleri",
+        "seoTitle": "Kırışıklık Ne Zaman Başlar? Yaşa Göre Yüz ve Nedenleri",
+        "description": "Kırışıklık ne zaman başlar? İnce çizgiler çoğu kişide 25 yaştan sonra görülür. Güneşin, sigaranın ve menopozun payını, kanıtı olan seçenekleri okuyun."
+      },
+      "after": {
+        "title": "Kırışıklık Kaç Yaşında Başlar? Alın, Göz Kenarı ve Nedenleri",
+        "seoTitle": "Kırışıklık Kaç Yaşında Başlar? Alın, Göz Çevresi, Nedenler",
+        "description": "Kırışıklık kaç yaşında başlar? Alında ve göz kenarında ilk çizgiler çoğunlukla 25 yaştan sonra görülür. Yaşa göre tabloyu ve nedenlerini inceleyin."
+      },
+      "compareAfter": "2027-01-16"
+    },
+    {
+      "day": "2026-12-26",
+      "slug": "horlama-nasil-onlenir",
+      "taskType": "sorgu-optimizasyonu",
+      "queries": [
+        "gece horlamamak için ne yapmak lazım",
+        "horlamamak için ne yapmak lazım",
+        "horlamamak için ne yapmak lazım?",
+        "gece horlamayı ne keser",
+        "horlamayı nasıl engellerim",
+        "horlamayı nasıl kesebiliriz"
+      ],
+      "before": {
+        "title": "Horlama Nasıl Önlenir? Gece Horlamayı Azaltan Yollar",
+        "seoTitle": "Horlama Nasıl Önlenir? Gece Horlamayı Azaltan Yollar",
+        "description": "Horlama nasıl önlenir? Yan yatış, alkol, kilo, burun tıkanıklığı ve aparatlar: hangisi neye iyi gelir ve hangi horlama uyku apnesinin işaretidir?"
+      },
+      "after": {
+        "title": "Gece Horlamamak İçin Ne Yapmak Lazım? Horlamayı Önleme Yolları",
+        "seoTitle": "Gece Horlamamak İçin Ne Yapmak Lazım? Nedene Göre Çözüm",
+        "description": "Gece horlamamak için ne yapmak lazım? Bu gece deneyebileceğiniz 5 adımı, nedenine göre çözüm tablosunu ve uyku apnesini düşündüren işaretleri okuyun."
+      },
+      "compareAfter": "2027-01-16"
+    },
+    {
+      "day": "2026-12-26",
+      "slug": "noroplastisite-tedavisi-nedir",
+      "taskType": "sorgu-optimizasyonu",
+      "queries": [
+        "nöroplastisite tedavisi",
+        "nöroplastisite nedir",
+        "nöroplastisite",
+        "nöroplastisite nasıl yapılır"
+      ],
+      "before": {
+        "title": "Nöroplastisite Tedavisi Nedir? Nasıl Yapılır, Kimde Kullanılır?",
+        "seoTitle": "Nöroplastisite Tedavisi Nedir? Nasıl Yapılır, Kime Uygun?",
+        "description": "Nöroplastisite tedavisi nedir, nasıl yapılır? İnme sonrası rehabilitasyon, rTMS ve beyin oyunlarının kanıtı, iyileşme süresi ve sağlıklı kişideki yeri."
+      },
+      "after": {
+        "title": "Nöroplastisite Nedir? Nöroplastisite Tedavisi Nasıl Yapılır?",
+        "seoTitle": "Nöroplastisite Tedavisi Nedir, Nasıl Yapılır? 5 Adımda",
+        "description": "Nöroplastisite nedir, tedavisi nasıl yapılır? Rehabilitasyonun 5 adımını, inme sonrası çalışmaları, rTMS ve beyin oyunlarının gerçek kanıtını okuyun."
+      },
+      "compareAfter": "2027-01-16"
+    },
+    {
+      "day": "2026-12-26",
+      "slug": "denge-egzersizleri-yaslanma",
+      "taskType": "sorgu-optimizasyonu",
+      "queries": [
+        "yaşlılarda denge egzersizleri",
+        "denge egzersizleri",
+        "dengeyi geliştiren 6 egzersiz"
+      ],
+      "before": {
+        "title": "Yaşlılarda Denge Egzersizleri: Evde Güvenli Hareketler ve Kanıtlar",
+        "seoTitle": "Yaşlılarda Denge Egzersizleri: Evde 7 Hareket ve Sıklık",
+        "description": "Yaşlılarda denge egzersizleri evde nasıl yapılır? 7 hareket, tekrar sayıları, nasıl zorlaştırılacağı ve denge kaybının nedenleri; güvenli çalışma kuralları."
+      },
+      "after": {
+        "title": "Yaşlılarda Denge Egzersizleri: Evde Güvenli Hareketler ve Kanıtlar",
+        "seoTitle": "Yaşlılarda Denge Egzersizleri: Dengeyi Geliştiren Hareketler",
+        "description": "Yaşlılarda denge egzersizleri evde nasıl yapılır? Dengeyi geliştiren 6 egzersizi kolaydan zora sırasıyla, tekrar sayıları ve güvenlik kurallarıyla görün."
+      },
+      "compareAfter": "2027-01-16"
     }
   ]
 }

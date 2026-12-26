@@ -1,12 +1,12 @@
 ---
-title: "Nöroplastisite Tedavisi Nedir? Nasıl Yapılır, Kimde Kullanılır?"
-seoTitle: "Nöroplastisite Tedavisi Nedir? Nasıl Yapılır, Kime Uygun?"
+title: "Nöroplastisite Nedir? Nöroplastisite Tedavisi Nasıl Yapılır?"
+seoTitle: "Nöroplastisite Tedavisi Nedir, Nasıl Yapılır? 5 Adımda"
 date: 2026-11-23
-updated: 2026-11-23
-description: "Nöroplastisite tedavisi nedir, nasıl yapılır? İnme sonrası rehabilitasyon, rTMS ve beyin oyunlarının kanıtı, iyileşme süresi ve sağlıklı kişideki yeri."
+updated: 2026-12-26
+description: "Nöroplastisite nedir, tedavisi nasıl yapılır? Rehabilitasyonun 5 adımını, inme sonrası çalışmaları, rTMS ve beyin oyunlarının gerçek kanıtını okuyun."
 category: "Zihin & Sosyal Yaşam"
 image: "/assets/images/generated/articles/noroplastisite-tedavisi-nedir.webp"
-readTime: "7 dk"
+readTime: "8 dk"
 takeaways:
   - "Nöroplastisite tedavisi tek bir yöntemin adı değil; beynin deneyimle kendini yeniden düzenleme yeteneğinden yararlanan rehabilitasyon yaklaşımlarının ortak adıdır."
   - "En sağlam kanıt inme ve beyin hasarı sonrasında ekip hâlinde yürütülen, yoğun ve göreve özgü fizik tedavi, ergoterapi ve konuşma terapisindedir."
@@ -31,7 +31,9 @@ relatedArticles:
 
 Türkçe aramada "nöroplastisite tedavisi" ya da kısaca "nöroplasti tedavisi" yazıldığında hastane rehberleri, fizik tedavi merkezleri ve "beyni yeniden programlama" vaat eden sayfalar yan yana çıkar. Aynı adın altında kanıtı çok farklı uygulamalar bulunduğu için bu yazı, her yöntemi hangi hastalıkta ve ne kadar güçlü bir kanıtla kullanıldığına göre ayırıyor.
 
-## Nöroplastisite nedir kısaca?
+## Nöroplastisite nedir?
+
+**Nöroplastisite (beyin plastisitesi)**, beynin öğrenme, deneyim ya da hasar karşısında sinir hücreleri arasındaki bağlantıları değiştirebilme yeteneğidir. Yeni bir şarkıyı ezberlerken de inmeden sonra yeniden yürümeyi öğrenirken de aynı yetenek çalışır.
 
 NIH'nin tıp kitaplığındaki [StatPearls derlemesi](https://www.ncbi.nlm.nih.gov/books/NBK557811/) nöroplastisiteyi, sinir sisteminin iç ve dış uyaranlara yanıt olarak yapısını, işlevini ya da bağlantılarını yeniden düzenleyerek etkinliğini değiştirebilmesi diye tanımlar. Bu değişim iki yoldan olur:
 
@@ -51,7 +53,17 @@ Derlemenin altını çizdiği önemli bir nokta var: Plastisite her zaman yararl
 | Beyin egzersizi uygulamaları | Sağlıklı yetişkinler | Çalışılan görevde gelişme; günlük yaşama aktarımı zayıf |
 | "Beyni yenileyen" takviye ya da tek seanslık işlemler | Reklam sayfaları | İnsanda güvenilir kanıt bulunmuyor |
 
-## Nöroplastisite tedavisi nasıl yapılır?
+## Nöroplastisite nasıl yapılır? Tedavinin adımları
+
+Nöroplastisite "yapılan" bir işlem değil, beynin kendi özelliğidir; yapılan şey onu harekete geçiren çalışmadır. Rehabilitasyonda bu çalışma çoğunlukla şu sırayı izler:
+
+1. **Değerlendirme:** Hangi işlevin ne kadar etkilendiği ölçülür.
+2. **Somut hedef:** "Kolum güçlensin" yerine "bardağı dökmeden tutayım" gibi bir iş seçilir.
+3. **Yoğun tekrar:** Hareketin kendisi, gerçek nesnelerle defalarca çalışılır.
+4. **Zorluğu artırma:** Kolaylaşan görev ağırlaştırılır, destek azaltılır.
+5. **Yeniden ölçme:** İlerleme düzenli aralıklarla gözden geçirilir, plan değiştirilir.
+
+Tekrarın karşılığı ölçülmüş durumda. İnme geçirmiş 1.853 kişiyi kapsayan 33 çalışmalık [Cochrane derlemesinde](https://pubmed.ncbi.nlm.nih.gov/27841442/) göreve yönelik tekrarlı çalışma, yürüme mesafesini ortalama 35 metre kadar artırdı; kol ve bacak işlevinde de küçük kazançlar görüldü. Kazanç altı aya kadar sürdü, sonrasında fark gösterilemedi. Kanıtın kalitesi düşük ile orta arasındaydı.
 
 Merkezin adı ne olursa olsun, kanıtı olan uygulamalar birkaç ortak ilkeye dayanır: hedef, kişinin geri kazanmak istediği gerçek bir iştir (bardak tutmak, merdiven çıkmak, kelime bulmak); hareket çok sayıda tekrarlanır; zorluk kişinin kapasitesine göre adım adım artırılır. StatPearls derlemesi, rehabilitasyonun zamanlamasını, göreve özgü terapiyi ve beyin uyarımını bu süreci etkileyen başlıca etkenler olarak sayar.
 
@@ -137,6 +149,7 @@ Hasarın türüne ve kişinin durumuna göre değişir; kararı tedaviyi yürüt
 - Margetis K, Vadakekut ES. [Neuroplasticity](https://www.ncbi.nlm.nih.gov/books/NBK557811/). StatPearls, NCBI Bookshelf (son güncelleme 2026).
 - Winstein CJ ve ark. [Guidelines for Adult Stroke Rehabilitation and Recovery](https://pubmed.ncbi.nlm.nih.gov/27145936/). Stroke, 2016 (AHA/ASA).
 - NHS. [Recovering from a stroke](https://www.nhs.uk/conditions/stroke/recovery/) ve [Symptoms of a stroke](https://www.nhs.uk/conditions/stroke/symptoms/).
+- French B ve ark. [Repetitive task training for improving functional ability after stroke](https://pubmed.ncbi.nlm.nih.gov/27841442/). Cochrane Database Syst Rev, 2016.
 - Corbetta D ve ark. [Constraint-induced movement therapy for upper extremities in people with stroke](https://pubmed.ncbi.nlm.nih.gov/26446577/). Cochrane Database Syst Rev, 2015.
 - NICE. [Repetitive transcranial magnetic stimulation for depression (HTG396)](https://www.nice.org.uk/guidance/htg396/chapter/1-Recommendations).
 - Simons DJ ve ark. [Do "Brain-Training" Programs Work?](https://pubmed.ncbi.nlm.nih.gov/27697851/) Psychol Sci Public Interest, 2016.

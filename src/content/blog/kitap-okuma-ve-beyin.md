@@ -46,7 +46,7 @@ Bellek deneyinin ilginç yanı karşılaştırma grubudur. Diğer grup boş durm
 
 Bir roman okurken önceki bölümdeki olayı hatırlar, bir karakterin neden böyle davrandığını yorumlar ve sonraki cümleyi bağlama yerleştirirsiniz. Bu günlük örnek, okumanın yalnızca harflere bakmaktan oluşmadığını gösterir. Araştırmalarda ise bu deneyimin hangi beyin ağlarıyla ilişkili olduğu ölçülür; ölçülen değişimin ne anlama geldiği ayrıca değerlendirilir.
 
-[Berns ve arkadaşlarının 2013 çalışmasında](https://pubmed.ncbi.nlm.nih.gov/23988110/) katılımcılar 19 gün boyunca dinlenme hâlinde beyin görüntülemesine alındı. İlk beş günün ardından dokuz akşam bir romanın bölümlerini okudular; son beş gün okuma sonrası dönem izlendi. Okuma günleriyle bazı ağlardaki bağlantı değişimleri arasında ilişki görüldü. Bir bölümü kısa sürede azalırken bazı değişimler okuma sonrasında birkaç gün sürdü.
+[Berns ve arkadaşlarının 2013 çalışmasında](https://pubmed.ncbi.nlm.nih.gov/23988110/) katılımcılar 19 gün boyunca dinlenme hâlinde beyin görüntülemesine alındı. İlk beş günün ardından dokuz akşam bir romanın bölümlerini okudular; son beş gün okuma sonrası dönem izlendi. Okuma günleriyle bazı ağlardaki bağlantı değişimleri arasında ilişki görüldü. Bir bölümü kısa sürede azalırken bazı değişimler okuma sonrasında birkaç gün sürdü. Beynin deneyimle bağlantı değiştirme yeteneğine [nöroplastisite](/blog/noroplastisite-tedavisi-nedir) denir.
 
 Bu küçük ve kısa süreli insan çalışması, bir kitabın zekâyı kalıcı olarak artırdığını veya Alzheimer hastalığını engellediğini göstermiyor. “Bağlantı arttı” ifadesi de yeni beyin hücrelerinin üretildiği anlamına gelmez. Bir haber başlığını okurken görüntülenen değişimin, gündelik yaşamda kanıtlanmış bir yararla aynı şey olmadığını hatırlayın.
 

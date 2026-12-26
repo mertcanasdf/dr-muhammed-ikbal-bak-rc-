@@ -2,7 +2,7 @@
 title: "Güneş Lekesi Nasıl Geçer? Nedenleri, Süresi ve Tedavi Seçenekleri"
 seoTitle: "Güneş Lekesi Nasıl Geçer? Nedenleri ve Tedavi Seçenekleri"
 date: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-26
 description: "Güneş lekesi nasıl geçer, kendiliğinden kaybolur mu? Nedenlerini, krem, lazer ve kriyoterapi kanıtlarını, tekrarlama riskini ve uyarı işaretlerini öğrenin."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/gunes-lekesi-nasil-gecer.webp"
@@ -144,6 +144,12 @@ Benleri ve lekeleri düzenli izlemenin yolunu [ben takibi ve ABCDE kuralı](/blo
 ### Güneş lekesi kremi lekeyi tamamen siler mi?
 
 Bazen silebilir, çoğu zaman açar. Mukovozov derlemesinde topikal retinoidlerle tam yanıt oranı %21'dir; kombinasyonlar ve lazerler daha yüksek oranlar göstermiştir. Kremin sonucu, güneş korunmasının sürmesine sıkı sıkıya bağlıdır.
+
+### Güneş lekesi hangi vitamin eksikliğinden olur?
+
+Hiçbirinden; güneş lekesinin nedeni vitamin eksikliği değil, yıllar içinde biriken UV ışınıdır. [DermNet'in güneş lekesi sayfasında](https://dermnetnz.org/topics/solar-lentigo) nedenler ve risk etkenleri arasında ileri yaş, açık ten, güneş yanığı ve solaryum yer alır, vitamin ya da mineral eksikliği geçmez. Bu yüzden vitamin hapı almanın bu lekeyi açması beklenmez. Listelerde adı geçen C vitamini, hap olarak değil cilde sürülen leke açıcı bir içerik olarak anılır.
+
+Ciltte koyulaşmayla bağı bilinen eksiklik B12'dir, fakat o renk değişimi daha çok parmak eklemlerinde, avuç içinde ve ayak tabanında, iki tarafta birden görülür.
 
 ### Güneş lekesi kaç günde geçer?
 

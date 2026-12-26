@@ -2,7 +2,7 @@
 title: "Kolajen Ne Zaman Kullanılır? Saat, Yaş ve Süre Rehberi"
 seoTitle: "Kolajen Ne Zaman Kullanılır? Sabah mı, Akşam mı?"
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-26
 description: "Kolajen sabah mı akşam mı, aç mı tok mu alınır? Hangi yaşta başlanır, kaç ayda etki eder? Araştırmaların gösterdiğini ve göstermediğini açıkça okuyun."
 category: "Beslenme"
 image: "/assets/images/generated/articles/kolajen-ne-zaman-kullanilir.webp"
@@ -122,6 +122,10 @@ Kemik yoğunluğu kaybının belirtilerini ve nasıl ölçüldüğünü [osteopo
 ### Kolajen kilo aldırır mı?
 
 Kolajen bir proteindir ve gramı yaklaşık 4 kalori verir. Takviyelerde kullanılan miktarın kalorisi düşüktür; kilo değişimi, ürüne eklenen şeker ya da aromalı içeceklerden kaynaklanabilir.
+
+### Kolajen hap ne işe yarar?
+
+Kolajen hap, sindirimde amino asitlere ve küçük peptitlere ayrılan bir protein takviyesidir; cildi sıkılaştırmak, kırışıklığı azaltmak ve eklem ağrısını hafifletmek için satılır. Ciltte yarar bildiren çalışmalar var, ancak ilaç şirketlerinden destek almayan ve kaliteli çalışmalarda bu etki görülmedi. Diz kireçlenmesinde bazı belirti skorlarında düşüş bildirildi. Hapın toz ya da sıvıdan üstün olduğunu gösteren bir çalışma bulamadık.
 
 ### Toz, tablet ya da sıvı kolajen arasında fark var mı?
 

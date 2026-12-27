@@ -1,12 +1,12 @@
 ---
 title: "Demans Testi Nedir, Nasıl Yapılır? Hangi Testler Kullanılır?"
-seoTitle: "Demans Testi Nasıl Yapılır? Bilişsel Testler, Kan ve MR"
+seoTitle: "Demans Testi Nasıl Yapılır? Sorular, Saat Çizme, Puan"
 date: 2026-11-25
-updated: 2026-11-25
-description: "Demans testi tek bir test değildir. Bilişsel testler, kan tahlili ve beyin MR'ı neyi ölçer, online testlerin sınırı ne, demans kanda çıkar mı? Okuyun."
+updated: 2026-12-27
+description: "Demans testi nasıl yapılır? Üç kelime ve saat çizme testinin adımlarını, puanın anlamını, evde yapılan testin sınırını, kan tahlili ve MR'ın yerini okuyun."
 category: "Zihin & Sosyal Yaşam"
 image: "/assets/images/generated/articles/demans-testi.webp"
-readTime: "7 dk"
+readTime: "8 dk"
 takeaways:
   - "Demansı gösteren tek bir test yoktur; tanı öykü, bilişsel testler, kan tahlilleri ve gerekirse beyin görüntülemesinin birlikte değerlendirilmesiyle konur."
   - "MoCA, Mini-Cog ve Mini Mental Test gibi kâğıt kalem testleri hafıza, dikkat, dil ve yönelimi puanlar; puan eğitim düzeyinden etkilenir ve bir tanı değil, daha ayrıntılı inceleme gerekip gerekmediğine dair bir işarettir."
@@ -66,9 +66,23 @@ Sık kullanılanlar:
 - **GPCOG:** NHS'de aile hekimlerinin sık kullandığı kısa test.
 - **IQCODE:** Kişiye değil, onu iyi tanıyan bir yakına doldurtulan anket; son yıllardaki değişimi sorar.
 
+### Demans testi soruları nelerdir? Üç kelime ve saat çizme örneği
+
+En kısa örnek Mini-Cog'dur; [uygulama yönergesine](https://mini-cog.com/step-by-step-mini-cog-instructions/) göre yaklaşık üç dakika sürer ve şöyle ilerler:
+
+1. Kişiye birbiriyle ilgisiz üç kelime söylenir ve hemen tekrar etmesi istenir.
+2. Boş bir daire verilir. Önce bütün rakamları yerleştirmesi, ardından akrep ve yelkovanı on biri on geçeyi gösterecek biçimde çizmesi istenir.
+3. Baştaki üç kelime yeniden sorulur.
+
+[Puanlama](https://mini-cog.com/scoring-the-mini-cog/) da yalındır: ipucu almadan hatırlanan her kelime 1 puan, doğru saat 2 puan, hatalı saat 0 puan. Saatin doğru sayılması için 1'den 12'ye bütün rakamların sırayla yer alması ve iki kolun 11 ile 2'yi göstermesi yeterlidir; kolların uzunluğuna bakılmaz. Beş üzerinden 0–2 puan, bilişsel bozukluk olasılığının daha yüksek olduğunu düşündürür; 3–5 puan bu olasılığı azaltır ama dışlamaz.
+
+Saat çizmek basit görünür, oysa planlama, sayıları mekâna yerleştirme ve yönergeyi akılda tutma aynı anda gerekir. Yine de testin gücü abartılmamalı: 1.517 kişilik dört çalışmayı inceleyen [Cochrane derlemesi](https://pubmed.ncbi.nlm.nih.gov/34261197/), Mini-Cog'un birinci basamakta demans taraması için önerilmesine yetecek kanıt bulamadı.
+
+Daha uzun testlerde bunlara tarih ve yer soruları, geriye doğru sayma, nesne adlandırma ve şekil kopyalama eklenir.
+
 ### Demans testi kaç puan olursa tehlikeli?
 
-Bu en çok merak edilen soru ama net bir eşik yok. Testlerin doğruluğunu inceleyen dört Cochrane derlemesinin [American Family Physician'daki özetine](https://www.aafp.org/pubs/afp/issues/2022/0600/p590.html) göre MoCA'da hafif bilişsel bozukluk için yaygın kullanılan eşik 26'nın altıdır; ancak test geliştiricileri bile demans için standart bir kesme puanı belirlenmediğini belirtir. Aynı derlemelerde 26 altı eşiği demansı olanların büyük çoğunluğunu yakalamış, fakat demansı olmayan pek çok kişiyi de "şüpheli" olarak işaretlemiştir.
+Bu en çok merak edilen soru ama bütün testler için geçerli tek bir eşik yok. Testlerin doğruluğunu inceleyen dört Cochrane derlemesinin [American Family Physician'daki özetine](https://www.aafp.org/pubs/afp/issues/2022/0600/p590.html) göre MoCA'da hafif bilişsel bozukluk için yaygın kullanılan eşik 26'nın altıdır; ancak test geliştiricileri bile demans için standart bir kesme puanı belirlenmediğini belirtir. Aynı derlemelerde 26 altı eşiği demansı olanların büyük çoğunluğunu yakalamış, fakat demansı olmayan pek çok kişiyi de "şüpheli" olarak işaretlemiştir.
 
 Mini Mental Test'in hafif bilişsel bozukluktan demansa geçişi öngörmedeki duyarlılığı çalışmalara göre %23 ile %76 arasında değişmiştir. Yani düşük puan kesin demans, normal puan da kesin sağlıklı demek değildir. NHS bunun bir nedenini açıkça yazar: Okuma yazması zayıf biri demansı olmadan düşük puan alabilir; yüksek eğitimli biri ise demansı varken yüksek puan alabilir.
 
@@ -94,6 +108,8 @@ NHS'ye göre beyin görüntülemesi genellikle daha basit testler başka nedenle
 Önemli bir ayrıntı: NHS, MR'da belirgin bir değişiklik görülmemesinin demansı dışlamadığını belirtir. PET ve SPECT gibi beynin işleyişine bakan çekimler, MR ya da BT sonucu belirsiz kaldığında gündeme gelir; çoğu kişiye gerekmez.
 
 ## Evde ya da online demans testi güvenilir mi?
+
+Evde yapılan test tanı koymaz ve tek sonuçla karar verilmez. Üç kelime ve saat çizme testi de eğitimli sağlık çalışanlarının uygulaması için hazırlanmıştır; bir aile üyesinin sınav gibi yaptırması kişiyi gerer ve sonucu bozar.
 
 İnternette "5 dakikada Alzheimer riskinizi öğrenin" türünde pek çok test var. Bunların çoğu, yukarıdaki klinik testlerin sorularına benzeyen ya da yakınlara sorulan anketlerden uyarlanmış soru listeleridir. Faydası, dağınık gözlemleri toparlamak ve konuyu ailede konuşmaya başlamaktır.
 

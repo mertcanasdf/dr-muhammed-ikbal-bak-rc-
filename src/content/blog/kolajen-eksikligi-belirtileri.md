@@ -86,7 +86,7 @@ Yaş tek etken değildir. Cleveland Clinic ile [Harvard Halk Sağlığı Okulu'n
 - **Fazla şeker ve rafine karbonhidrat:** Şeker proteinlere bağlanarak kolajeni zayıf, kuru ve kırılgan hale getiren ürünler oluşturur.
 - **Aşırı alkol, az uyku ve hareketsizlik:** Harvard bu üçünü de kolajeni azaltan etkenler arasında sayar.
 - **Süregelen stres:** Uzun süre yüksek seyreden kortizol üretimi düşürebilir.
-- **Menopoz:** Hormon düzeylerinin düşmesiyle kayıp belirgin biçimde hızlanır.
+- **Menopoz:** Hormon düzeylerinin düşmesiyle kayıp belirgin biçimde hızlanır; 45 yaşından önce gelen menopozun öteki etkileri [erken menopozun zararları](/blog/erken-menopoz-zararlari) yazısında.
 
 ## Kolajen eksikliği hastalıkları nelerdir?
 

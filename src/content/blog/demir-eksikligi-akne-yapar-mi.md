@@ -2,8 +2,8 @@
 title: "Demir Eksikliği Akne Yapar mı? Çinko, B12 ve D Vitamini ile İlişkisi"
 seoTitle: "Demir Eksikliği Akne Yapar mı? Çinko, B12 ve D Vitamini"
 date: 2026-11-23
-updated: 2026-11-23
-description: "Demir eksikliği sivilce yapar mı? Araştırmaların gösterdiği, çinko, B12 ve D vitamini düzeyinin aknedeki yeri ve kan tahlilinin hangi durumda anlamlı olduğu."
+updated: 2026-12-27
+description: "Demir ya da D vitamini eksikliği sivilce yapar mı? Çinko ve B12 dahil her biri için kanıtın gücünü ve kan tahlilinin ne zaman işe yaradığını okuyun."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/demir-eksikligi-akne-yapar-mi.webp"
 readTime: "7 dk"
@@ -59,7 +59,21 @@ Bu nedenle "B12 iğnesinden sonra sivilce çıktı" yakınması ciddiye alınır
 
 ## D vitamini eksikliği sivilce yapar mı?
 
-D vitamininde veri demirden daha geniş. Hasamoh ve arkadaşlarının [2022 meta-analizi](https://pubmed.ncbi.nlm.nih.gov/34348293/) 1.362 akne hastası ve 1.081 sağlıklı kişiyi içeren 13 çalışmayı birleştirdi. Aknesi olanların kan 25(OH)D düzeyi ortalama 9 ng/mL daha düşüktü, D vitamini eksikliği olasılığı aknede yaklaşık üç kat yüksekti (olasılık oranı 2,97) ve D vitamini düştükçe akne ağırlaşıyordu. Çalışmalar arasındaki farklılık yüksekti ve bu tasarım neden-sonuç ilişkisini kanıtlamaz. D vitamini eksikliğinin diğer belirtileri ve kan düzeylerinin nasıl yorumlandığı [D3 vitamini eksikliği](/blog/d3-vitamini-eksikligi) yazısında.
+D vitamini eksikliğinin sivilceye yol açtığı kanıtlanmadı; ancak aknesi olanlarda eksiklik daha sık görülüyor. İkisi arasındaki bağ gerçek olabilir, yönü ise belirsiz: eksiklik akneyi ağırlaştırıyor da olabilir, sivilcesi olan kişi güneşten kaçındığı için düzeyi düşüyor da olabilir.
+
+Burada veri demirden daha geniş. Hasamoh ve arkadaşlarının [2022 meta-analizi](https://pubmed.ncbi.nlm.nih.gov/34348293/) 1.362 akne hastası ve 1.081 sağlıklı kişiyi içeren 13 çalışmayı birleştirdi. Aknesi olanların kan 25(OH)D düzeyi ortalama 9 ng/mL daha düşüktü, D vitamini eksikliği olasılığı aknede yaklaşık üç kat yüksekti (olasılık oranı 2,97) ve D vitamini düştükçe akne ağırlaşıyordu. Çalışmalar arasındaki farklılık yüksekti ve bu tasarım neden-sonuç ilişkisini kanıtlamaz. D vitamini eksikliğinin diğer belirtileri ve kan düzeylerinin nasıl yorumlandığı [D3 vitamini eksikliği](/blog/d3-vitamini-eksikligi) yazısında.
+
+### D vitamini takviyesi sivilceye iyi gelir mi?
+
+Umut veren ama küçük çalışmalar var. Kore'de yapılan [2016 araştırmasında](https://pubmed.ncbi.nlm.nih.gov/27560161/) 80 akne hastasının %48,8'inde, 80 sağlıklı kişinin ise %22,5'inde D vitamini eksikti; eksikliği olan 39 hastada takviyeden sonra iltihaplı sivilceler azaldı. Yazarlar aknenin kendiliğinden dalgalandığını ve grubun küçük olduğunu sınırlılık olarak belirtiyor.
+
+Tayland'daki [2024 tarihli çift kör çalışma](https://pubmed.ncbi.nlm.nih.gov/38957412/) daha dengeli bir tablo çiziyor. D vitamini düzeyi yetersiz 44 kişinin tamamı aynı sürme tedaviyi kullandı; yarısına ek olarak D vitamini, yarısına plasebo verildi. On iki haftada iki grup da düzeldi. Fark, tedavi bittikten sonraki dört haftada ortaya çıktı: D vitamini alanlarda iltihaplı sivilce daha az geri geldi, ancak sonuç anlamlılık sınırındaydı (p = 0,048).
+
+Bu veriler yalnızca düzeyi düşük kişilerden geliyor. Değeri normal birinin sivilce için D vitamini almasını destekleyen bir bulgu yok; fazlası ise [kanda kalsiyumu yükselterek kemiğe, böbreğe ve kalbe zarar verebilir](https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/).
+
+### D vitamini sivilce yapar mı?
+
+Takviyenin sivilce çıkardığını gösteren bir çalışmaya rastlamadık; yukarıdaki çift kör araştırmada da D vitamini grubunda yan etki bildirilmedi. Takviyeye başladıktan sonra ani döküntü olursa ürünün içindeki öteki maddelere, özellikle B12'ye bakmak gerekir.
 
 ## Akne hangi vitamin eksikliğiyle ilişkili? Kanıt tablosu
 
@@ -110,6 +124,8 @@ Yapabilir. B12 takviyesiyle başlayan, sivilceye benzeyen döküntüler vaka bil
 
 - [Yee BE ve ark. Serum zinc levels and efficacy of zinc treatment in acne vulgaris: A systematic review and meta-analysis. Dermatol Ther, 2020](https://pubmed.ncbi.nlm.nih.gov/32860489/)
 - [Hasamoh Y ve ark. Association between Vitamin D Level and Acne, and Correlation with Disease Severity: A Meta-Analysis. Dermatology, 2022](https://pubmed.ncbi.nlm.nih.gov/34348293/)
+- [Lim SK ve ark. Comparison of Vitamin D Levels in Patients with and without Acne. PLoS One, 2016](https://pubmed.ncbi.nlm.nih.gov/27560161/)
+- [Ruikchuchit T, Juntongjin P. Role of vitamin D supplement adjunct to topical benzoyl peroxide in acne. Int J Womens Dermatol, 2024](https://pubmed.ncbi.nlm.nih.gov/38957412/)
 - [The Relationship Between Nutritional Anemia and Acne: A Case-Control Study. Cureus](https://pmc.ncbi.nlm.nih.gov/articles/PMC10272486/)
 - [Leyden JJ. Low serum iron levels and moderate anemia in severe nodulocystic acne. Reversal with isotretinoin therapy. Arch Dermatol, 1985](https://pubmed.ncbi.nlm.nih.gov/3156559/)
 - [Bahbouhi I ve ark. Vitamin B12 induced acneiform eruption. Heliyon, 2023](https://pubmed.ncbi.nlm.nih.gov/37305488/)

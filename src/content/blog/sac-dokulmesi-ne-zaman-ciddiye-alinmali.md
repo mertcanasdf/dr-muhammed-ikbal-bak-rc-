@@ -110,7 +110,7 @@ Görüşmeye giderken şunları not etmek zaman kazandırır:
 
 Saçı sıkı toplamayı bırakın, yüksek ısıyı ve kimyasal işlemleri azaltın. Yıkamayı kesmek dökülmeyi durdurmaz; düşecek teller zaten kökten ayrılmıştır.
 
-Asıl hata, tahlil yaptırmadan takviye kutusu almaktır. AAD, [biyotin, demir ya da çinkonun yalnızca eksiklik kanda gösterildiğinde alınmasını](https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat) söyler; değerler normalken takviye zararlı olabilir. Fazla A vitamini ve selenyum ise doğrudan saç döker. Selenyumun iki yönlü etkisini [selenyum eksikliği belirtileri](/blog/selenyum-eksikligi-belirtileri) yazısında bulabilirsiniz.
+Asıl hata, tahlil yaptırmadan takviye kutusu almaktır. AAD, [biyotin, demir ya da çinkonun yalnızca eksiklik kanda gösterildiğinde alınmasını](https://www.aad.org/public/diseases/hair-loss/treatment/diagnosis-treat) söyler; değerler normalken takviye zararlı olabilir. Fazla A vitamini ve selenyum ise [saç dökülmesinin bilinen nedenleri arasındadır](https://www.aad.org/public/diseases/hair-loss/causes/18-causes). Selenyumun iki yönlü etkisini [selenyum eksikliği belirtileri](/blog/selenyum-eksikligi-belirtileri) yazısında bulabilirsiniz.
 
 PRP gibi uygulamalar da nedenin bilinmesinden sonra konuşulacak konulardır. Çalışmalar kalıtsal dökülmede yapıldı; [PRP'nin ne zaman etki ettiğini](/blog/prp-ne-zaman-etki-eder) ayrı yazıda ele aldık.
 

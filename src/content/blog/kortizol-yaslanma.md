@@ -63,7 +63,7 @@ Kortizol iltihabı azaltan bir hormondur; kortizol benzeri ilaçların astım, r
 
 ### Telomer Kısalması
 
-Bakıcılar, yüksek stresli çalışanlar ve travma deneyimleyenler üzerinde yapılan çalışmalarda kronik stres ile daha hızlı telomer kısalması arasında ilişki bulunmuştur. Stres hormonları ve oksidatif stresin bu süreçte rol oynayabileceği düşünülmektedir.
+Bakıcılar, yüksek stresli çalışanlar ve travma deneyimleyenler üzerinde yapılan çalışmalarda kronik stres ile daha hızlı telomer kısalması arasında ilişki bulunmuştur. Stres hormonları ve oksidatif stresin bu süreçte rol oynayabileceği düşünülmektedir. Telomerin ne işe yaradığını ve ölçümünün sınırlarını [telomer nedir](/blog/telomerleri-korumak) yazısında açıkladık.
 
 ## Stres kaynaklı kortizol ile Cushing sendromu aynı şey mi?
 

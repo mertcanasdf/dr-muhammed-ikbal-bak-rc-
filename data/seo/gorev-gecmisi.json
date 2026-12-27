@@ -2817,5 +2817,53 @@
     "topic": "kolajen hap ne işe yarar",
     "by": "codex",
     "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-27",
+    "type": "sorgu-optimizasyonu",
+    "slug": "demir-eksikligi-akne-yapar-mi",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-27",
+    "type": "sorgu-optimizasyonu",
+    "slug": "telomerleri-korumak",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-27",
+    "type": "sorgu-optimizasyonu",
+    "slug": "demans-testi",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-27",
+    "type": "sorgu-optimizasyonu",
+    "slug": "erken-menopoz-zararlari",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-27",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "gıdık nasıl gider",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-27",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "zone 2 akıllı saat telefona nasıl bağlanır",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-27",
+    "type": "yeni-yazi",
+    "slug": "sac-dokulmesi-ne-zaman-ciddiye-alinmali",
+    "topic": "saç dökülmesi ne zaman ciddiye alınmalı",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

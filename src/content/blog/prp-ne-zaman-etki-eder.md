@@ -64,7 +64,7 @@ Saçta neden bu kadar beklendiğini kıyas daha iyi anlatır. AAD'ye göre kanı
 
 Çalışmalardaki genel sıra, dökülmenin azalmasının yeni saç çıkışından önce geldiğini gösterir. 2017 derlemesinde dökülmeyi ölçen dört çalışmada, saç çekme testi tedaviden sonra hastaların %95'inden fazlasında negatifti. Bununla birlikte "durdurmak" kalıcı bir sonuç anlamına gelmez: AAD, PRP'nin kalıcı bir çözüm olmadığını, sonucu korumak için idame seanslarının gerektiğini vurgular.
 
-Saç dökülmesinin nedeni ayrıca önem taşır. Bu çalışmalar androgenetik alopesi (erkek ve kadın tipi saç dökülmesi) üzerinde yapıldı. Demir eksikliğine, tiroit sorununa ya da doğum sonrası döneme bağlı dökülmede PRP'nin süresi için bir veri yoktur; demir depolarıyla ilişkisini [ferritin nasıl yükseltilir](/blog/ferritin-nasil-yukseltilir) yazımızda ele aldık.
+Saç dökülmesinin nedeni ayrıca önem taşır. Bu çalışmalar androgenetik alopesi (erkek ve kadın tipi saç dökülmesi) üzerinde yapıldı. Demir eksikliğine, tiroit sorununa ya da doğum sonrası döneme bağlı dökülmede PRP'nin süresi için bir veri yoktur; demir depolarıyla ilişkisini [ferritin nasıl yükseltilir](/blog/ferritin-nasil-yukseltilir) yazımızda ele aldık. Ani başlayan, yama biçiminde ya da saçlı deride yanmayla giden dökülmede ise önce neden aranır; işaretler [saç dökülmesi ne zaman ciddiye alınmalı](/blog/sac-dokulmesi-ne-zaman-ciddiye-alinmali) yazısında.
 
 ## Yüzde PRP ne zaman fayda eder?
 

@@ -115,7 +115,7 @@ Kırmızı kan hücresi üretimini bozarak kansızlığa, ağız ve sindirim yol
 
 ### Folik asit eksikliği tek başına saç dökülmesi yapar mı?
 
-Okuduğum kurum kaynaklarında folat eksikliğinin belirtileri arasında saç dökülmesi yer almıyor. Saç dökülmesinin birçok nedeni olduğu için bu yakınmayı tek başına folik asite bağlamak doğru olmaz.
+Okuduğum kurum kaynaklarında folat eksikliğinin belirtileri arasında saç dökülmesi yer almıyor. Saç dökülmesinin birçok nedeni olduğu için bu yakınmayı tek başına folik asite bağlamak doğru olmaz. Hangi dökülmenin beklenebileceğini, hangisinin muayene gerektirdiğini [saç dökülmesi ne zaman ciddiye alınmalı](/blog/sac-dokulmesi-ne-zaman-ciddiye-alinmali) yazısında ayırdık.
 
 ### Folik asit ve folat aynı şey mi?
 

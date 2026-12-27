@@ -3916,6 +3916,27 @@
       "preparedAt": "2026-12-26T11:15:09.505Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-26T11:15:12.536Z"
+    },
+    {
+      "day": "2026-12-27",
+      "slug": "sac-dokulmesi-ne-zaman-ciddiye-alinmali",
+      "sourceArticleSha256": "e28764014bcc57e65504e2c339b50da94eb1ee59a4e4d24b4f5454f9ffa23c31",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/sac-dokulmesi-ne-zaman-ciddiye-alinmali",
+        "htmlTitle": "Saç Dökülmesi Ne Zaman Ciddiye Alınmalı?",
+        "metaDescription": "Saç dökülmesi ne zaman ciddiye alınmalı? Günde kaç telin normal olduğunu, iz bırakan dökülmenin işaretlerini ve hangi tahlillerin istendiğini okuyun.",
+        "headline": "Saç Dökülmesi Ne Zaman Ciddiye Alınmalı? Uyarı İşaretleri",
+        "datePublished": "2026-12-27",
+        "dateModified": "2026-12-27",
+        "wordCount": 1182,
+        "bodyTextSha256": "4c6c7ad0b802d43c762b0b97bc78d33b8fe1f2a2af8b9757016b0438a4252e8a",
+        "htmlSha256": "6b28a2aaaadcbe6ee8726f473ec3d8ee446efa728cc57b59e8797cce2d556bd7"
+      },
+      "commit": "a7abcd24105a3901b16a400b0e3944e15e95b7cb",
+      "parent": "ab0c1034472e4f7d870e5dddd4524bb909a65cd4",
+      "preparedAt": "2026-12-27T19:33:44.819Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-27T19:33:47.832Z"
     }
   ],
   "ctrChanges": [

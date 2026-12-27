@@ -33,7 +33,7 @@ Türkçe aramalarda "3 haftada eritir", "10 saniyede çene hattı" gibi vaatler 
 
 ## Gıdı nedir, neden olur?
 
-Gıdı, çenenin altında ikinci bir kıvrım gibi görünen dolgunluktur; tıp dilinde "submental dolgunluk" denir. Bölgedeki yağ, [boyundaki ince platisma kasının üstünde ve altında olmak üzere iki katmanda](https://pmc.ncbi.nlm.nih.gov/articles/PMC10831194/) bulunur ve ikisi de görünüme katkı verir. Üstteki katmana ulaşmak daha kolaydır; derindeki yağ çoğu zaman yalnız cerrahiyle değiştirilebilir.
+Halk arasında gıdık da denen gıdı, çenenin altında ikinci bir kıvrım gibi görünen dolgunluktur; tıp dilinde "submental dolgunluk" denir. Bölgedeki yağ, [boyundaki ince platisma kasının üstünde ve altında olmak üzere iki katmanda](https://pmc.ncbi.nlm.nih.gov/articles/PMC10831194/) bulunur ve ikisi de görünüme katkı verir. Üstteki katmana ulaşmak daha kolaydır; derindeki yağ çoğu zaman yalnız cerrahiyle değiştirilebilir.
 
 | Olası neden | Ne zaman akla gelir? | Ev yöntemleri ne kadar işe yarar? |
 |---|---|---|

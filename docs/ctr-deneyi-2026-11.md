@@ -21,3 +21,12 @@ Taban: Search Console son 28 gün, 24 Ekim–20 Kasım 2026. **Kıyas: 7 Aralık
 | hyaluronik-asit-faydalari | 131 | 0 | %0 | 43.8 | Hyaluronik Asit Faydaları: Cilde Ne Sağlar, Zararı Var mı? | Hyaluronik Asit Cilde Faydaları ve Zararları: Yüze Ne Yapar? |
 | koenzim-q10-nedir | 68 | 0 | %0 | 68.9 | Koenzim Q10 Nedir, Ne İşe Yarar? Faydaları, Besinler | Koenzim Q10 Nedir, Ne Demek? Ne İşe Yarar, Nelerde Var |
 | retinoid-nedir | 86 | 0 | %0 | 17.8 | Retinoid Nedir? Türevleri, Farkları ve Güvenli Kullanım | Retinoid Nedir? Retinolden Farkı ve Nasıl Kullanılır |
+
+## Ara sonuç — 28 Aralık 2026
+
+Search Console 28 Kasım–25 Aralık 2026 (28 gün). Yeni başlıklar iki sayfada da tık getirmedi; 28 Aralık'ta gövdeyle birlikte yeniden yazıldılar, bu yüzden deneyden çıktılar.
+
+| Sayfa | Gösterim | Tık | Sıra | 28 Aralık başlığı |
+|---|---|---|---|---|
+| omega-3-ne-ise-yarar | 397 | 0 | 25.1 | Omega 3 Nedir, Ne İşe Yarar? EPA-DHA Etiketi, Kanıtlar |
+| kafein-uyku-kahve-ne-zaman-birakilmali | 336 | 0 | 6.4 | Uyumadan Kaç Saat Önce Kahve İçilmeli? Miktara Göre |

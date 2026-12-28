@@ -63,7 +63,7 @@ Dolgu jelindeki hyaluronik asit zincirleri birbirine çapraz bağlarla tutturulm
 
 Isı iddiası en yaygın olanı, bu yüzden verisine bakmakta yarar var. 36 kişilik [küçük bir randomize çalışmada](https://pubmed.ncbi.nlm.nih.gov/17451575/) burun kenarı çizgisine dolgu yapılan yüzün bir yarısına hemen ardından lazer, radyofrekans ya da yoğun ışık uygulandı. İki yarı arasında sonuç bakımından anlamlı fark çıkmadı. Klinik cihazların kontrollü ısısı bile dolgunun etkisini azaltmadıysa, sıcak havludan bunu beklemek gerçekçi değil.
 
-Tek istisna iğneli cihazlarda görülüyor: ameliyatla alınmış deri üzerinde yapılan [bir laboratuvar çalışmasında](https://pubmed.ncbi.nlm.nih.gov/30570514/) iğneli radyofrekans, iğnenin geçtiği hat boyunca jele ısı hasarı verdi. Bu bir eritme yöntemi değil, yeni dolgu üzerine yapılacak işlemlerde dikkat gerektiğinin işaretidir.
+Tek istisna iğneli cihazlarda görülüyor: ameliyatla alınmış deri üzerinde yapılan [bir laboratuvar çalışmasında](https://pubmed.ncbi.nlm.nih.gov/30570514/) [iğneli radyofrekans (altın iğne)](/blog/altin-igne), iğnenin geçtiği hat boyunca jele ısı hasarı verdi. Bu bir eritme yöntemi değil, yeni dolgu üzerine yapılacak işlemlerde dikkat gerektiğinin işaretidir.
 
 ### İnternetten eritme iğnesi alıp evde yapılır mı?
 

@@ -1,15 +1,15 @@
 ---
 title: "Omega-3 Nedir, Ne İşe Yarar? Faydaları ve Kaynakları"
-seoTitle: "Omega 3 Nedir? Faydaları, Kaynakları ve Kullanımı"
+seoTitle: "Omega 3 Nedir, Ne İşe Yarar? EPA-DHA Etiketi, Kanıtlar"
 date: 2026-09-15
-updated: 2026-11-22
-description: "Omega 3 nedir, ne işe yarar? EPA ve DHA farkı, en zengin balıklar, kapsülün aç mı tok mu alınacağı ve yan etkileri; kanıta dayalı kısa bir rehber."
+updated: 2026-12-28
+description: "Omega 3 ne işe yarar, hangi faydası kanıtlı? Kalp, trigliserid, göz ve hafıza için kanıt tablosu, EPA-DHA etiketini okuma adımları ve balık listesi."
 category: "Beslenme"
 image: "/assets/images/generated/articles/omega-3-ne-ise-yarar.webp"
-readTime: "8 dk"
+readTime: "9 dk"
 takeaways:
   - "ALA bitkisel kaynaklarda, EPA ve DHA özellikle yağlı balıklarda bulunur; birbirlerine eşitlenmemelidir."
-  - "Trigliserid düşüşü, her takviyenin herkeste kalp krizini önleyeceği anlamına gelmez."
+  - "En güçlü kanıt trigliserid içindir (yaklaşık %15 düşüş); toplam ölüm ve genel kalp-damar olaylarında etki azdır ya da yoktur."
   - "Etikette toplam balık yağından ayrı olarak EPA, DHA ve porsiyon büyüklüğü okunmalıdır."
   - "İlaçlar, kişisel sağlık durumu ve kullanım amacı değerlendirilmeden tek bir kapsül hedefi verilemez."
 relatedArticles:
@@ -64,11 +64,24 @@ Türk mutfağında kolay bulunan hamsi ve uskumru bu listenin üst sıralarında
 
 ## Omega-3 faydaları nelerdir? Kanıt ne diyor?
 
+| Konu | İnsan araştırmaları ne gösteriyor? | Kanıt |
+| --- | --- | --- |
+| Trigliserid | Yaklaşık %15 düşüş, miktara bağlı | Güçlü |
+| Toplam ölüm ve genel kalp-damar olayları | Az etki ya da etkisiz | Güçlü |
+| Koroner olaylar (kalp krizi gibi) | Küçük azalma; yaklaşık 167 kişinin takviye almasıyla 1 olay önleniyor | Zayıf |
+| İnme | Az etki ya da etkisiz | Orta |
+| Göz kuruluğu | 535 kişilik deneyde 12 ay sonunda plasebodan farksız; bazı küçük çalışmalar olumlu | Çelişkili |
+| Romatoid artrit ağrısı | Ağrı ve eklem hassasiyetinde azalma olabilir | Zayıf |
+| Hafıza | Sağlıklı kişilerde koruyucu olabileceğine dair bulgular var, Alzheimer tanısı almış kişilerde etki yok | Belirsiz |
+| Depresyon | Etki varsa bile anlamlı olamayacak kadar küçük olabilir | Belirsiz |
+
+İlk dört satır 86 çalışma ve 162.796 kişiyi kapsayan [2020 Cochrane derlemesinden](https://pubmed.ncbi.nlm.nih.gov/32114706/), göz kuruluğu [DREAM deneyinden](https://pubmed.ncbi.nlm.nih.gov/29652551/), kalan satırlar NCCIH'nin aktardığı derlemelerden özetlendi.
+
 **Trigliserid:** EPA ve DHA'nın kandaki bu yağ türünü düşürmesi desteklenen bir etkidir. Bununla birlikte, çok yüksek trigliserid için kullanılan reçeteli omega-3 ürünleriyle markette satılan takviyeler eşdeğer değildir. İçerikleri, inceleme süreçleri ve kullanım amaçları farklı olabilir. [NCCIH'nin kanıt özeti](https://www.nccih.nih.gov/health/omega3-supplements-what-you-need-to-know) bu farkı özellikle vurgular. Değeri yüksek çıkan kişide ilk adımlar çoğu zaman kapsül değil, [trigliseridi düşüren](/blog/trigliserid-nasil-dusurulur) kilo, şeker ve alkol değişiklikleridir.
 
 **Kalp ve damar olayları:** Bir kan değerinin değişmesi ile kalp krizi veya ölüm riskinin azalması ayrı sonuçlardır. Araştırma yorumunda katılımcıların başlangıç riski, kullanılan ürün ve takip süresi önemlidir. Takviyeyi herkese aynı korumayı sağlayan bir ürün gibi sunmak doğru değildir. NIH ODS, yüksek kalp-damar riski bulunmayan kişilerde rutin omega-3 takviyesinin genel bir öneri olmadığını aktarır.
 
-**Hafıza ve göz sağlığı:** DHA'nın bu dokulardaki görevi, bir kapsülün unutkanlığı veya göz kuruluğunu tedavi edeceği anlamına gelmez. NCCIH, bilişsel sonuçlar için belirsizlikleri ve kuru göz çalışmalarındaki farklı sonuçları bildirir. Devam eden bir yakınmanın nedeni, takviye seçilerek belirlenemez.
+**Hafıza ve göz sağlığı:** DHA'nın bu dokulardaki görevi, bir kapsülün unutkanlığı veya göz kuruluğunu tedavi edeceği anlamına gelmez. Devam eden bir yakınmanın nedeni, takviye seçilerek belirlenemez.
 
 Bu yazıdaki değerlendirme insan araştırmalarını özetleyen kurum kaynaklarına dayanır. Hücredeki bir mekanizma, hayvan deneyindeki bulgu ve insanlarda ölçülmüş klinik sonuç birbirinin yerine kullanılmamalıdır; hayvan deneyinden insanlarda yaşam uzaması sonucu çıkarılmıyor. Çalışmalarda verilen "riski yüzde şu kadar azalttı" ifadelerini okurken [mutlak risk ile göreceli risk farkını](/blog/mutlak-risk-goreceli-risk-farki) bilmek işe yarar.
 
@@ -86,7 +99,7 @@ Belirgin omega-3 eksikliği, düzenli beslenen insanlarda nadirdir. [Linus Pauli
 
 **Omega-3 İndeksi:** Kırmızı kan hücresi zarındaki EPA ve DHA'nın toplam yağ asitlerine oranıdır. Kalp-damar riski için %4'ün altı yüksek, %4–8 orta, %8'in üstü düşük riskli olarak önerilmiş kesme değerleri vardır. Linus Pauling Enstitüsü, testin rutin klinik kullanımından önce toplumda referans değerlerin belirlenmesi gerektiğini not eder; yani bu ölçüm bugün eksiklik tanısında standart bir test değildir.
 
-## Balık yağı etiketini nasıl okuyabilirsiniz?
+## EPA ve DHA etiketi nasıl okunur?
 
 Ön yüzdeki “balık yağı” miktarı EPA ve DHA toplamıyla aynı değildir. [NIH ODS profesyonel bilgi formu](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/) ürün içeriklerinin önemli ölçüde değişebildiğini belirtir. Önce miktarların **bir kapsül için mi, bir porsiyon için mi** verildiğini kontrol edin.
 
@@ -98,6 +111,14 @@ Aşağıdaki sayılar yalnız etiket okuma alıştırması için oluşturulmuş 
 | EPA | 180 mg |
 | DHA | 120 mg |
 | EPA ve DHA toplamı | 300 mg |
+
+Etiketi şu sırayla okuyun:
+
+1. **Porsiyon:** Tablodaki miktar kaç kapsüle ait?
+2. **EPA ve DHA:** İki satırı toplayın. "Toplam omega-3" satırı başka yağ asitlerini de içerebilir.
+3. **Oran:** Toplamı balık yağı miktarına bölün. Örnekte 300 ÷ 1.000 = %30'dur.
+4. **Form:** "Trigliserid" ya da "etil ester" yazıyor mu? Emilim farkı aşağıdaki bölümde.
+5. **Kaynak ve ekler:** Balık mı, alg mi? A ya da D vitamini eklenmiş mi?
 
 Bu örnekte 1.000 mg yağın tamamı EPA ve DHA değildir. İkinci bir ürünü karşılaştırırken birinin iki kapsüllük porsiyonunu diğerinin tek kapsülüyle karşılaştırmak da yanıltır. Önce aynı ölçü birimine getirin; ardından içerik toplamını okuyun. Bu aritmetik, size kaç kapsül gerektiğini söylemez.
 
@@ -117,7 +138,9 @@ Reçeteli bir ürün kullanılıyorsa daha ucuz veya daha yüksek toplam yağ i�
 
 ## Omega-3'ün zararları ve yan etkileri nelerdir?
 
-Geğirme, balık tadı, mide yanması veya ishal görülebilir. Warfarin gibi kan sulandırıcı kullananlarda etkileşim olasılığı sağlık ekibiyle değerlendirilmelidir; bu, her kullanıcının mutlaka kanama yaşayacağı anlamına gelmez. NIH ODS ayrıca kalp-damar hastalığı olan veya yüksek risk taşıyan yetişkinlerde yapılan bazı yüksek doz, uzun süreli çalışmalarda atriyal fibrilasyon riskinde artış bildirir. Bu bulgu tüm besin tüketimlerine veya her kullanıcıya aynı risk olarak genellenemez.
+Geğirme, balık tadı, mide yanması veya ishal görülebilir. Warfarin gibi kan sulandırıcı kullananlarda etkileşim olasılığı sağlık ekibiyle değerlendirilmelidir; bu, her kullanıcının mutlaka kanama yaşayacağı anlamına gelmez.
+
+**Ritim bozukluğu (atriyal fibrilasyon):** Yedi büyük çalışmayı ve 81.210 kişiyi birleştiren [2021 meta-analizinde](https://pubmed.ncbi.nlm.nih.gov/34612056/) omega-3 takviyesi alanlarda bu ritim bozukluğu daha sık görüldü. Göreceli artış günde 1 gram ve altında %12, 1 gramın üzerinde %49'du. Bulgu takviyelere aittir, balık yemeye genellenemez. Daha önce ritim bozukluğu yaşadıysanız takviyeden önce hekiminize söyleyin.
 
 Gebelikte ve çocuklarda balığın türü ile cıva içeriği ayrıca önemlidir. [FDA/EPA balık seçimi rehberi](https://www.fda.gov/food/consumers/advice-about-eating-fish), bu gruplarda düşük cıvalı türlerin seçilmesini ele alır. Bir balığın omega-3 kaynağı olması her koşulda uygun olduğu anlamına gelmez. Morina karaciğeri yağı gibi ürünler ayrıca A vitamini içerebilir; NHS gebelikte retinol içeren ürünler konusunda uyarır.
 
@@ -143,4 +166,7 @@ Bu yazıyla bağlantılı olarak [polifenoller](/blog/polifenoller-ve-saglik) ve
 - [FDA/EPA: Balık seçimi rehberi](https://www.fda.gov/food/consumers/advice-about-eating-fish)
 - [Cleveland Clinic: Omega-3 Fatty Acids](https://my.clevelandclinic.org/health/articles/17290-omega-3-fatty-acids)
 - [Linus Pauling Institute: Essential Fatty Acids](https://lpi.oregonstate.edu/mic/other-nutrients/essential-fatty-acids)
+- [Abdelhamid AS ve ark. Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease. Cochrane Database Syst Rev. 2020](https://pubmed.ncbi.nlm.nih.gov/32114706/)
+- [DREAM Study Research Group. n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease. N Engl J Med. 2018](https://pubmed.ncbi.nlm.nih.gov/29652551/)
+- [Gencer B ve ark. Effect of Long-Term Marine Omega-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation. Circulation. 2021](https://pubmed.ncbi.nlm.nih.gov/34612056/)
 - [Lawson LD, Hughes BG. Absorption of EPA and DHA from fish oil triacylglycerols or fish oil ethyl esters co-ingested with a high-fat meal. Biochem Biophys Res Commun. 1988](https://pubmed.ncbi.nlm.nih.gov/2847723/)

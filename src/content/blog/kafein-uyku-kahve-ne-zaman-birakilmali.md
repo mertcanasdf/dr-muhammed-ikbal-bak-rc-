@@ -1,14 +1,15 @@
 ---
 title: "Kafein ve Uyku: Kahve Ne Zaman Bırakılmalı?"
-seoTitle: "Uyumadan Kaç Saat Önce Kahve İçilmeli? 6 Saat Kuralı"
+seoTitle: "Uyumadan Kaç Saat Önce Kahve İçilmeli? Miktara Göre"
 date: 2026-10-06
-updated: 2026-10-27
-description: "Yatmadan en az 6 saat önce kahveyi bırakmak önerilir. Gece kahve içmek uykuyu nasıl bozar, kafein kaç saat etkili kalır, çay ve kolada ne kadar var?"
+updated: 2026-12-28
+description: "Uyumadan kaç saat önce kahve içilmeli? Bir fincan ile büyük boy kahvenin farkı, gece içilen kahvenin etkisi ve içeceklere göre kafein miktarı tablosu."
 category: "Uyku"
 image: "/assets/images/generated/articles/kafein-uyku-kahve-ne-zaman-birakilmali.webp"
 readTime: "8 dk"
 takeaways:
-  - "Kahveyi bırakma saati, planlanan uyku saatine ve kişisel hassasiyete göre değerlendirilir."
+  - "Son kahve için genel sınır uyumadan 6 saat öncesidir; uykusu hassas olanlarda 8 saat ve üzeri daha güvenlidir."
+  - "Miktar arttıkça süre uzar: 400 mg kafein 12 saat önce alındığında bile uykuyu etkileyebilir."
   - "Çay, kola ve bazı spor ürünleri de günlük kafein kaydına eklenmelidir."
   - "Kalıcı uykusuzluk veya belirgin gündüz uyku hali yalnızca kafeine bağlanmamalıdır."
 relatedArticles:
@@ -26,13 +27,25 @@ relatedArticles:
     image: "/assets/images/generated/articles/ekran-kullanimi-ve-uyku.webp"
 ---
 
-Uyumadan en az 6 saat önce kahve içmeyi bırakmak genel kabul gören sınırdır: NHS uykusuzluk yaşayanlara bunu önerir ve yatmadan 6 saat önce alınan kafeinin bile uykuyu bozduğu kontrollü bir çalışmada gösterilmiştir. Kafeinin etkisi 8 saate kadar sürebildiği için uykusu hassas olanlarda 8 saat daha güvenli bir aralıktır; 23.00'te yatan biri için bu, son kahvenin 15.00–17.00 arasında olması demektir. Kafeinin vücuttan atılma hızı kişiden kişiye birkaç kat değiştiği için bu süre herkeste aynı sonucu vermez.
+Son kahve, uyumadan en az 6 saat önce içilmelidir; 23.00'te yatan biri için bu en geç 17.00 demektir. Büyük boy ya da birkaç fincanlık kahvede süre uzar: yaklaşık 400 mg kafein, yatmadan 12 saat önce alındığında bile uykuyu bozabilir. Uykusu hassas olanlar için 8 saat ve üzeri daha güvenli bir aralıktır, çünkü kafeinin vücuttan atılma hızı kişiden kişiye birkaç kat değişir.
 
 ## Uyumadan kaç saat önce kahve içilmemeli?
 
 [NHS uykusuzluk rehberi](https://www.nhs.uk/conditions/insomnia/), yatmadan en az altı saat önce çay ve kahveden kaçınmayı önerir. [NHLBI sağlıklı uyku alışkanlıkları](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits) sayfası ise kafeinin etkilerinin sekiz saate kadar sürebileceğini belirtir. Bunlar herkes için garanti veren sınırlar değildir; akşam içilen kahveyi değerlendirirken kullanılabilecek genel çerçevelerdir.
 
 Örneğin 23.00'te uyumayı planlayan bir kişi için altı saat öncesi 17.00, sekiz saat öncesi 15.00'tir. Bu hesap bir kişisel reçete değildir. Saat 17.00'de içilen içeceğin herkese uygun olduğunu veya 15.00'ten sonra kahvenin mutlaka uykuyu bozacağını söylemez. Planlanan uyku saatine göre aralığı görünür kılar.
+
+### Kahvenin miktarı süreyi nasıl değiştirir?
+
+Çalışmaların farklı saatler vermesinin başlıca nedeni, farklı miktarları denemiş olmalarıdır:
+
+| Alınan kafein | Yaklaşık karşılığı | Çalışmada ne bulundu? |
+|---|---|---|
+| 100 mg | Bir fincan filtre kahve | Yatmadan 4 saat önce alındığında uykuda anlamlı değişiklik saptanmadı ([2025 deneyi](https://pubmed.ncbi.nlm.nih.gov/39377163/)) |
+| 107 mg | 250 ml kahve | Uyku süresinin kısalmaması için hesaplanan aralık 8,8 saat ([2023 meta-analizi](https://pubmed.ncbi.nlm.nih.gov/36870101/)) |
+| 400 mg | Yaklaşık 4 fincan, tek seferde | 12 saat önce alındığında bile uykuya dalma gecikti; 8 saat içinde alındığında uyku daha çok bölündü ([2025 deneyi](https://pubmed.ncbi.nlm.nih.gov/39377163/)) |
+
+İlk iki satır birbiriyle tam uyuşmaz. 2025 deneyi yalnızca 23 genç ve sağlıklı erkekle yapıldı; kadınlar, ileri yaştakiler ya da uykusuzluk çekenler için aynı rahatlığı varsaymak doğru olmaz. İki çalışmanın birleştiği nokta şudur: miktar arttıkça son kahvenin saati öne çekilmelidir. Bu rakamlar araştırma koşullarıdır, tüketim önerisi değildir.
 
 ### Kafein vücutta ne kadar kalır?
 
@@ -60,6 +73,20 @@ Araştırmadan günlük yaşama geçerken içeceğin içeriği, tüketim alışk
 ## Yalnızca kahveyi saymak neden eksik kalır?
 
 Kafein kaydına kahve dışında çay (örneğin [yeşil çay](/blog/yesil-cay-nasil-yapilir)), kafeinli kola, enerji içeceği ve kullandığınız ürünlerin etiketindeki kafein bilgisi de eklenmelidir. Kupa büyüklüğü ile içeceğin adı aynı şeyi anlatmaz. “Bir kahve” yerine “orta boy filtre kahve, saat 14.30” yazmak sonraki değerlendirmeyi daha anlaşılır yapar.
+
+[Harvard'ın verdiği ortalama değerler](https://nutritionsource.hsph.harvard.edu/caffeine/) farkı görmeyi kolaylaştırır:
+
+| İçecek | Kafein (yaklaşık) |
+|---|---|
+| Demleme kahve, 1 fincan (240 ml) | 95 mg |
+| Espresso, 1 shot (45 ml) | 65 mg |
+| Hazır kahve, 1 fincan | 60 mg |
+| Siyah çay, 1 fincan | 47 mg |
+| Kola, 1 kutu (355 ml) | 40 mg |
+| Yeşil çay, 1 fincan | 28 mg |
+| Kafeinsiz kahve, 1 fincan | 4 mg |
+
+Akşam içilen iki fincan siyah çay, bu değerlere göre bir fincan kahve kadar kafein verir.
 
 Etikette bilgi varsa bunu kaydedebilirsiniz; yoksa tahmini bir miligram değeri uydurmanız gerekmez. Hazırlama biçimini, fincan boyutunu ve tekrar sayısını yazmak yeterli bir başlangıçtır. Akşam iş toplantısında içilen çayı unutmak, son kahve saatini olduğundan erken gösterebilir. Kafeinsiz bir ürün için de içerik bilgisini kontrol edin; isimden sıfır kafein sonucu çıkarmayın.
 
@@ -96,6 +123,14 @@ Alışkanlık değişikliklerine rağmen sorun sürüyorsa veya gündüz işlevi
 
 ## Sık sorulan sorular
 
+### Gece kahve içilir mi?
+
+Gece uyuyacaksanız uygun değildir; kafein uykuya dalmayı geciktirebilir ve uykuyu bölebilir. Canınız kahve çekiyorsa kafeinsiz kahve fincan başına yaklaşık 4 mg kafeinle daha makul bir seçenektir. Gece çalışanlarda hesap, yatma saatine göre yapılır.
+
+### Yatmadan önce kahve içince uyuyabiliyorum, yine de zararı var mı?
+
+Olabilir. 2025 deneyinde 400 mg kafein yatmadan 8 ya da 12 saat önce alındığında uyku ölçümleri bozulmuş, katılımcılar ise uyku kalitelerinde bir düşüş fark etmemişti. Yani "beni etkilemiyor" hissi her zaman ölçümle örtüşmez.
+
 ### Akşam 6'dan sonra kahve içilir mi?
 
 23.00 civarında yatan biri için 18.00'de içilen kahve, NHS'nin önerdiği 6 saatlik sınırın içinde kalır. Uykusu kafeinden etkilenmeyen bazı kişiler fark görmeyebilir; uykuya dalmakta zorlanıyorsanız ilk değiştirilecek alışkanlıklardan biri budur.
@@ -106,7 +141,7 @@ Evet, çay da kafein içerir ve NHS'nin 6 saat önerisi çay ile kahveyi birlikt
 
 ### Kahve alışkanlığı olanlarda kafein uykuyu daha az mı etkiler?
 
-Kafeine verilen tepki kişiden kişiye değişir ve bu fark kısmen genetiktir. Kahveden sonra rahat uykuya dalabilmek, uykunun süresinin ve sürekliliğinin etkilenmediğini göstermez; meta-analizdeki kayıplar bu ölçümlerde görülmüştür. Emin değilseniz birkaç gün son kahveyi öne çekip yukarıdaki kayıt tablosunun alanlarını karşılaştırabilirsiniz.
+Kafeine verilen tepki kişiden kişiye değişir ve bu fark kısmen genetiktir. Emin değilseniz birkaç gün son kahveyi öne çekip yukarıdaki kayıt tablosunun alanlarını karşılaştırabilirsiniz.
 
 ## Kaynaklar
 
@@ -115,4 +150,5 @@ Kafeine verilen tepki kişiden kişiye değişir ve bu fark kısmen genetiktir. 
 - [NHLBI: Healthy Sleep Habits — kafein etkisi ve vardiya](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits)
 - [Drake ve arkadaşları, 2013: Kafeinin farklı saatlerde uykuya etkisi](https://pubmed.ncbi.nlm.nih.gov/24235903/)
 - [Gardiner ve arkadaşları, 2023: Kafein ve uyku sistematik derlemesi](https://pubmed.ncbi.nlm.nih.gov/36870101/)
+- [Gardiner ve arkadaşları, 2025: Kafein miktarı ve saatinin uykuya etkisi, randomize çapraz deney](https://pubmed.ncbi.nlm.nih.gov/39377163/)
 - [Guy's and St Thomas' NHS: Kafeini kademeli azaltma bilgisi](https://www.guysandstthomas.nhs.uk/health-information/how-drinks-affect-your-bladder-and-bowel)

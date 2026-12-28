@@ -1,9 +1,9 @@
 ---
 title: "Altın İğne (Altın Frekans) Nedir? Fraksiyonel Radyofrekansın Etkisi ve Riskleri"
-seoTitle: "Altın İğne (Altın Frekans) Nedir? Etkisi ve Riskleri"
+seoTitle: "Altın Frekans (Altın İğne) Nedir, Kaç Hz? Etkisi, Riski"
 date: 2026-06-19
-updated: 2026-11-14
-description: "Altın iğne, diğer adıyla altın frekans nedir? İğneli radyofrekansın nasıl çalıştığı, kaç seansta ve ne zaman sonuç verdiği, yan etkileri ve riskleri."
+updated: 2026-12-28
+description: "Altın frekans nedir, kaç Hz ile çalışır? Altın iğneyle aynı uygulama mı? Cihazların MHz değerleri, kaç seans yapıldığı, yan etkileri ve FDA uyarısı."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/altin-igne.webp"
 readTime: "6 dk"
@@ -31,9 +31,23 @@ Altın iğne, "altın frekans" ya da iğneli radyofrekans adıyla da bilinen fra
 
 ## Altın frekans nedir, altın iğne ile aynı şey mi?
 
-Evet, ikisi aynı uygulamanın farklı adlarıdır. "Altın", cihaz başlığındaki altın kaplama iğnelerden; "frekans", bu iğnelerin ilettiği radyofrekans enerjisinden gelir. Tıp yayınlarındaki adı fraksiyonel mikroiğneli radyofrekanstır (fractional radiofrequency microneedling). Kişisel gelişim içeriklerinde geçen "altın frekansı" ya da 432 Hz gibi kavramların bu uygulamayla bir ilgisi yoktur.
+Evet, ikisi aynı uygulamanın farklı adlarıdır. "Altın", cihaz başlığındaki altın kaplama iğnelerden; "frekans", bu iğnelerin ilettiği radyofrekans enerjisinden gelir. Tıp yayınlarındaki adı fraksiyonel mikroiğneli radyofrekanstır (fractional radiofrequency microneedling).
 
 Düz mikroiğnelemeden farkı ısıdır. [Amerikan Dermatoloji Akademisi (AAD)](https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars), radyofrekanslı mikroiğnelemede iğneler aracılığıyla ısı eklendiğini ve bunun kolajen yapımını artırabileceğini yazar.
+
+## Altın frekansı kaç Hz?
+
+Ciltte kullanılan altın frekans için tek bir değer yoktur. Yayımlanmış çalışmalardaki iğneli radyofrekans cihazları **0,5, 1 ya da 2 MHz** ile çalışır; bu, saniyede 500 bin ile 2 milyon titreşim, yani 500.000–2.000.000 Hz demektir.
+
+| Frekans | Hz karşılığı | Çalışmada ne görülmüş? |
+|---|---|---|
+| 0,5 MHz | 500.000 Hz | [Koltuk altı terlemesinde](https://pubmed.ncbi.nlm.nih.gov/29790612/) insanlarda denenmiş |
+| 1 MHz | 1.000.000 Hz | [Domuz derisinde](https://pubmed.ncbi.nlm.nih.gov/32846042/) daha geniş, oval ısı bölgesi |
+| 2 MHz | 2.000.000 Hz | Aynı çalışmada daha dar ve yoğun, sütun biçimli ısı bölgesi |
+
+1 ve 2 MHz satırları hayvan derisinde, yalıtımlı iğnelerle ve cihaz üreticisinin çalışanlarının da yazar olduğu bir araştırmadan gelir. Hastada hangi frekansın daha iyi sonuç verdiğini göstermez. Yüksek sayı "daha güçlü" anlamına da gelmez: dokudaki ısıyı [güç, enerjinin verilme süresi, iğnenin derinliği ve cildin elektriksel direnci](https://pubmed.ncbi.nlm.nih.gov/39213160/) birlikte belirler.
+
+**432 Hz ya da 528 Hz arıyorsanız** baktığınız şey başka bir konudur. Müzik ve meditasyon içeriklerinde "altın frekans" diye anılan bu değerler kulağın duyduğu ses titreşimleridir; ciltte ısı oluşturan radyofrekans akımıyla ilgileri yoktur.
 
 ## Altın iğne nasıl çalışır?
 
@@ -121,4 +135,7 @@ Bu yazıyla bağlantılı olarak [altın iğne ve eksozom kombinasyonu](/blog/ci
 - [Kumar N ve ark. The Efficacy and Safety of Radiofrequency Microneedling for Melasma: A Systematic Review. Aesthet Surg J Open Forum. 2026](https://pubmed.ncbi.nlm.nih.gov/42253423/)
 - [Hassan Awaji HH ve ark. Combined Non-ablative Fractional Laser and Radiofrequency Microneedling Versus Laser Alone for Acne Scar Treatment: A Meta-Analysis. Cureus. 2025](https://pubmed.ncbi.nlm.nih.gov/41583246/)
 - [FDA: Potential Risks with Certain Uses of Radiofrequency (RF) Microneedling. Safety Communication, 15 Ekim 2025](https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication)
+- [Wootten S ve ark. An evaluation of electrocoagulation and thermal diffusion following radiofrequency microneedling using an in vivo porcine skin model. J Cosmet Dermatol. 2021](https://pubmed.ncbi.nlm.nih.gov/32846042/)
+- [Cho SB ve ark. Effect of sequential delivery of 1- and 2-MHz bipolar microneedling radiofrequency energy on thermal tissue reactions in a minipig model. Skin Res Technol. 2024](https://pubmed.ncbi.nlm.nih.gov/39213160/)
+- [Cho SB ve ark. Split-axilla comparison study of 0.5-MHz, invasive, bipolar radiofrequency treatment for primary axillary hyperhidrosis. Skin Res Technol. 2019](https://pubmed.ncbi.nlm.nih.gov/29790612/)
 - [American Academy of Dermatology: Acne scars, consultation and treatment](https://www.aad.org/public/diseases/acne/derm-treat/scars/treatment)

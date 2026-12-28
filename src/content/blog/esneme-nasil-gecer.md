@@ -1,12 +1,12 @@
 ---
 title: "Esneme Nasıl Geçer? Sık Esnemek Ne Belirtisi, Neden Olur?"
-seoTitle: "Esneme Nasıl Geçer? Sık Esnemek Ne Belirtisi?"
+seoTitle: "Sürekli Esnemek Nasıl Geçer? Esnemeyi Ne Keser?"
 date: 2026-11-02
-updated: 2026-11-02
-description: "Esneme nasıl geçer, sık esnemek neyin belirtisi olabilir? Esnemenin nedeni, faydası, bulaşıcılığı ve hangi durumda araştırılması gerektiği."
+updated: 2026-12-28
+description: "Sürekli esnemek nasıl geçer, esnemeyi ne keser? Hemen deneyebileceğiniz 5 adım, esnemeye çalışıp esneyememenin nedeni ve araştırılması gereken durumlar."
 category: "Uyku"
 image: "/assets/images/generated/articles/esneme-nasil-gecer.webp"
-readTime: "7 dk"
+readTime: "9 dk"
 takeaways:
   - "Esneme bir hastalık değil, bir reflekstir; insan günde 28 kereye kadar esneyebilir ve en sık uyanınca, yatmadan önce ve sıkıcı, durgun ortamlarda esner."
   - "Esnemeyi en çok azaltan şey nedenini gidermektir: yeterli ve düzenli uyku, kısa hareket molaları, serin ortam ve burundan nefes almak işe yarayabilir."
@@ -27,11 +27,11 @@ relatedArticles:
     image: "/assets/images/generated/articles/uyku-kalitesi-nasil-artirilir.webp"
 ---
 
-Esneme çoğu zaman tetikleyeni ortadan kalkınca kendiliğinden geçer: uykusuzsanız uyumak, uzun süre hareketsiz kaldıysanız kalkıp yürümek, sıcak ve havasız bir odadaysanız serinlemek esnemeyi belirgin biçimde azaltır. Anlık olarak burundan yavaş nefes almak, alna ya da yüze soğuk bir şey değdirmek ve dikkat isteyen bir işe geçmek de yardımcı olabilir. Uykulu olmadığınız halde sık sık, nöbetler halinde esniyorsanız ise esnemeyi bastırmaya çalışmak yerine nedenini bulmak gerekir.
+Sürekli esnemek, onu tetikleyen neden giderilince geçer; en sık neden uykusuzluktur, ardından uzun süre hareketsiz kalmak ve sıcak, havasız ortam gelir. Esnemeyi o anda kesmek için burundan yavaş nefes alın, alnınıza ya da yüzünüze soğuk bir şey değdirin ve kalkıp birkaç dakika yürüyün. Yeterince uyuduğunuz halde sık sık, nöbetler halinde esniyorsanız bastırmaya çalışmak yerine nedenini araştırmak gerekir.
 
 Kısa bir not: Türkçede "esneme" kelimesi kasları germe hareketleri için de kullanılır. Bu yazı ağzı açarak yapılan esneme refleksini, yani esnemeyi anlatıyor; aşağıdaki "faydalar" bölümü de esneme hareketlerinin değil, esnemenin faydalarıyla ilgilidir.
 
-## Esneme nedir, nasıl gelir?
+## Esneme nedir, nasıl esneriz?
 
 Esneme, ağzın genişçe açıldığı, gözlerin kısıldığı, derin ve uzun bir nefes alınıp daha kısa bir nefesle bittiği istemsiz bir reflekstir. Brezilyalı nörologların [esneme üzerine derlemesine](https://www.scielo.br/j/anp/a/QbpPTHrsjfns4HTSVxhzHJt/?lang=en) göre tek bir esneme 5 ila 10 saniye sürer, genellikle başın geriye atılmasıyla, bazen de kolların kaldırılıp gerilmesiyle birlikte olur. Bu refleks anne karnından yaşlılığa kadar görülür ve insanlar günde 28 kereye kadar esneyebilir.
 
@@ -97,11 +97,11 @@ Olabilir. Gece yeterince yatmanıza rağmen gün boyu esniyor ve uyukluyorsanız
 
 Stresli ve kaygılı anlarda esnemenin artması sık görülür. Sınavdan, konuşmadan ya da yarıştan hemen önce esneyen kişi uykulu değildir; vücut uyarılmışlık düzeyini ayarlamaya çalışıyor olabilir. Gündelik stresin bedendeki etkileri için [zihin ve stres konu merkezine](/longevity/zihin) göz atabilirsiniz.
 
-## Esneme nasıl geçer?
+## Sürekli esnemek nasıl geçer?
 
 Esnemeyi geçirmenin en etkili yolu, onu tetikleyen durumu değiştirmektir. Anlık ve uzun vadeli olarak ikiye ayırmak işe yarar.
 
-### Anlık olarak esnemeyi durdurmak için
+### Esnemeyi ne keser? O anda deneyebilecekleriniz
 
 - **Burundan nefes alın:** Ağzı kapalı tutup burundan yavaş ve derin nefes almak, yukarıda anlatılan çalışmalarda bulaşıcı esnemeyi azaltan yöntemlerden biridir. Ayrıntılı teknikler için [nefes egzersizi rehberine](/blog/nefes-egzersizi-nasil-yapilir) bakabilirsiniz.
 - **Serinleyin:** Yüzünüze soğuk su çarpmak, alnınıza soğuk bir şişe değdirmek, pencereyi açmak ya da ortamı serinletmek işe yarayabilir.
@@ -118,6 +118,16 @@ Esnemeyi tamamen bastırmaya çalışmak genellikle zararsızdır ama çoğu zam
 - **Kafeini zamanlayın:** Öğleden sonra içilen kahve geceki uykuyu bozup ertesi günkü esnemeyi artırabilir. Kahveyi bırakırken birkaç gün esneme ve baş ağrısı da olabilir. Saatleri [kafein ve uyku](/blog/kafein-uyku-kahve-ne-zaman-birakilmali) yazısında bulabilirsiniz.
 - **Uzun oturmayı bölün:** Saatte bir kalkıp birkaç dakika hareket etmek gün içi durgunluğu azaltır.
 - **İlaçlarınızı gözden geçirin:** Yeni başlanan bir ilaçtan sonra esneme belirgin arttıysa bunu ilacı yazan hekimle konuşun; ilacı kendi kendinize bırakmayın.
+
+## Esnemeye çalışıp esneyememek neden olur?
+
+Esneme bir refleks olduğu için isteyerek tamamlanması zordur; ağzınızı açıp zorladığınızda çoğu zaman yarım kalır. Bu his arada bir oluyorsa bir anlam taşımaz.
+
+Sık yaşanıyorsa aranan şey çoğu zaman esnemenin kendisi değil, "tam dolan" bir nefestir. Nefes darlığının belirgin bir nedeni bulunamayan 46 kişiyi inceleyen [2014 tarihli bir çalışmada](https://pubmed.ncbi.nlm.nih.gov/24791552/) katılımcıların %93'ü ciğerini dolduramama hissi, %83'ü nefesini doldurmak için ara ara esneme ihtiyacı tarif etti. Yakınmalar eforla ilişkili değildi ve %70'inde kaygı ölçeği yüksek çıktı. Solunum hastalıkları alanındaki [bir derleme](https://pubmed.ncbi.nlm.nih.gov/27581828/) de sık iç çekmeyle giden düzensiz solunumu, işlevsel solunum bozukluklarının bir türü olarak tanımlar.
+
+Böyle anlarda üst üste derin nefes almak rahatlatmak yerine baş dönmesi ve karıncalanma yapabilir. Zorlamayı bırakıp omuzları gevşetmek, burundan sakin nefes almak ve verişi alıştan biraz uzun tutmak daha uygundur.
+
+Bu tabloyu kendi kendinize "stres" diye adlandırmayın. Çalışmadaki kişilere bu ad, başka bir neden bulunamadıktan sonra verilmişti. Nefes darlığı yeni başladıysa, merdiven çıkarken artıyorsa ya da hırıltı, öksürük, çarpıntı veya bacakta şişlik eşlik ediyorsa önce akciğer, kalp ve kansızlık gibi nedenlere bakılmalıdır.
 
 ## Sık esnemek hangi durumda araştırılmalı?
 
@@ -143,6 +153,10 @@ Esneme ağzın istemsizce genişçe açılması, derin ve uzun bir nefes, gözle
 
 Çoğu zaman uykusuzluk, yorgunluk, sıkıntı ya da sıcak ortamın belirtisidir. Daha seyrek olarak uyku apnesi gibi uyku bozukluklarına, bazı ilaçların yan etkisine, migrene ya da sinir sistemi hastalıklarına eşlik edebilir. Ciddi nedenlerde genellikle başka belirtiler de vardır.
 
+### Sürekli esnemek ve baş ağrısı birlikte ne anlama gelir?
+
+En bilinen bağlantı migrendir: ağrıdan önceki saatlerde art arda esneme görülebilir. Sabahları baş ağrısıyla uyanıp gün boyu esniyorsanız uyku apnesi, kahveyi yeni bıraktıysanız kafein yoksunluğu da akla gelir. Ani ve çok şiddetli baş ağrısı ya da ağrıya eşlik eden güçsüzlük, konuşma veya görme bozukluğu acil durumdur; 112 aranmalıdır.
+
 ### Günde kaç kez esnemek normal?
 
 Kesin bir sayı yoktur. İnsanlar günde 28 kereye kadar esneyebilir ve bu sayı uykuya, güne ve ortama göre değişir. Belirgin bir neden yokken 15 dakikada 3 ya da daha fazla esneme, nörologların aşırı esneme için önerdiği eşiklerden biridir.
@@ -165,4 +179,6 @@ Sıkıntı, stres, sıcak ortam ya da başka birinin esnediğini görmek, uyku o
 - Teive HAG, Munhoz RP, Camargo CHF, Walusinski O. [Yawning in neurology: a review](https://www.scielo.br/j/anp/a/QbpPTHrsjfns4HTSVxhzHJt/?lang=en). Arquivos de Neuro-Psiquiatria. 2018;76(7):473-480.
 - Gallup AC, Eldakar OT. [The thermoregulatory theory of yawning: what we know from over 5 years of research](https://pmc.ncbi.nlm.nih.gov/articles/PMC3534187/). Frontiers in Neuroscience. 2013;6:188.
 - Provine RR, Tate BC, Geldmacher LL. [Yawning: no effect of 3-5% CO2, 100% O2, and exercise](https://pubmed.ncbi.nlm.nih.gov/3120687/). Behavioral and Neural Biology. 1987;48(3):382-393.
+- Weiner D, Weiner P, Beckerman M. [Anxiety dyspnea](https://pubmed.ncbi.nlm.nih.gov/24791552/). Harefuah. 2014;153(3-4):147-150.
+- Boulding R, Stacey R, Niven R, Fowler SJ. [Dysfunctional breathing: a review of the literature and proposal for classification](https://pubmed.ncbi.nlm.nih.gov/27581828/). European Respiratory Review. 2016;25(141):287-294.
 - NHS. [Obstructive sleep apnoea](https://www.nhs.uk/conditions/obstructive-sleep-apnoea/).

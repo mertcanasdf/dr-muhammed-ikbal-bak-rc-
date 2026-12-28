@@ -75,7 +75,7 @@ Gözden kaçan bir risk, başlığın yeniden kullanılmasıdır. FDA, iğne kar
 
 ## Dermapene serum ya da PRP sürmek güvenli mi?
 
-Uygulamalarda iğnelemeyle birlikte çoğu zaman bir serum, vitamin karışımı ya da PRP sürülür. FDA'nın bu konudaki uyarısı nettir: mikroiğneleme cihazları kozmetiklerin, kremlerin, vitamin solüsyonlarının, ilaçların ya da PRP gibi kan ürünlerinin deriye verilmesi için onaylanmamıştır ve bu birlikte kullanımların riskleri bilinmemektedir.
+Uygulamalarda iğnelemeyle birlikte çoğu zaman bir serum, vitamin karışımı ya da PRP sürülür. FDA'nın bu konudaki uyarısı nettir: mikroiğneleme cihazları kozmetiklerin, kremlerin, vitamin solüsyonlarının, ilaçların ya da PRP gibi kan ürünlerinin deriye verilmesi için onaylanmamıştır ve bu birlikte kullanımların riskleri bilinmemektedir. PRP eklenecekse kanın kimin adına etiketlendiği ve nasıl işlendiği de önem kazanır; ayrıntısı [PRP'nin nasıl hazırlandığını](/blog/prp-nasil-hazirlanir) anlatan yazıda.
 
 Bu, kombinasyonların hiç işe yaramadığı anlamına gelmez. Orta ve ağır akne izlerinde 56 randomize çalışmayı birleştiren [ağ meta-analizi](https://europepmc.org/article/MED/42429955), kombinasyonların genel olarak tek yöntemlerden daha iyi sonuç verdiğini, mikroiğneleme ile PRP birlikteliğinin de görece az ağrılı seçenekler arasında olduğunu bulmuştur; yazarlar kanıtın sınırlı olduğunu ve daha uzun çalışmalara ihtiyaç olduğunu eklemiştir. PRP'nin ne zaman ve ne kadar etki ettiğini [PRP ne zaman etki eder](/blog/prp-ne-zaman-etki-eder) yazısında ayrıca ele aldık.
 

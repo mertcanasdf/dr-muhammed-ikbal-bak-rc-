@@ -3965,6 +3965,27 @@
       "preparedAt": "2026-12-28T06:12:54.287Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-28T06:12:57.207Z"
+    },
+    {
+      "day": "2026-12-28",
+      "slug": "prp-nasil-hazirlanir",
+      "sourceArticleSha256": "665b7d9f07b39818db2992e4718a0135c2f0dd464ada0edf219cba48e3f4349c",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/prp-nasil-hazirlanir",
+        "htmlTitle": "PRP Nasıl Hazırlanır? Santrifüj, Tüp ve 6 Aşama",
+        "metaDescription": "PRP nasıl hazırlanır, kaç dakika santrifüj edilir? Kan miktarını, tek ve çift çevirmenin farkını, tüpleri ve kan güvenliği için sorulacakları görün.",
+        "headline": "PRP Nasıl Hazırlanır? Kan Tüpünden Enjektöre 6 Aşama",
+        "datePublished": "2026-12-28",
+        "dateModified": "2026-12-28",
+        "wordCount": 1230,
+        "bodyTextSha256": "ad630126931c2daadab4990bd62f7bab23a339bb2f1f12e494d425d410cc08e8",
+        "htmlSha256": "0e033555756e217d2ee86f71c2be1e3331ab7e7211affb11e4e5735f2c086845"
+      },
+      "commit": "7fe853a8729550a8daaf3d03860a9f54541eb07e",
+      "parent": "50a5b963fc7904f4812c283150c388fce52d60b5",
+      "preparedAt": "2026-12-28T11:15:05.203Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-28T11:15:08.321Z"
     }
   ],
   "ctrChanges": [

@@ -83,7 +83,7 @@ Ancak estetik amaçlı eksozom ürünleri için durum farklıdır:
 
 PRP kişinin kendi kanından hazırlandığı için yabancı bir biyolojik materyal içermez; sonucu ise kişinin kan özellikleri ve hazırlama yöntemi etkiler. Eksozom ürünleri ise dışarıdan elde edilir ve kalitesi üreticiye göre değişir. Bu nedenle "eksozom daha güçlü ve daha hızlı sonuç verir" gibi genellemeler bugünkü kanıtlarla desteklenmez.
 
-PRP'nin hazırlanışında kullanılan tüp, trombosit yoğunluğu, aktivasyon ve uygulama protokolü merkezden merkeze değişir. Araştırma sonuçlarının birbirinden farklı çıkmasının nedenlerinden biri budur. Ayrıca saç, cilt, tendon ya da eklem gibi bir alanda elde edilen sonuç başka bir alana otomatik olarak taşınamaz.
+PRP'nin hazırlanışında kullanılan tüp, trombosit yoğunluğu, aktivasyon ve uygulama protokolü merkezden merkeze değişir; bu aşamaları [PRP nasıl hazırlanır](/blog/prp-nasil-hazirlanir) yazısında tek tek açıkladık. Araştırma sonuçlarının birbirinden farklı çıkmasının nedenlerinden biri budur. Ayrıca saç, cilt, tendon ya da eklem gibi bir alanda elde edilen sonuç başka bir alana otomatik olarak taşınamaz.
 
 ## Uygulamadan Önce Hangi Sorular Sorulmalı?
 

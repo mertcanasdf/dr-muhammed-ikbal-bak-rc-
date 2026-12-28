@@ -3914,8 +3914,15 @@
       "commit": "3813a3893256e2cfaf7c0c553fcd978ff59b421c",
       "parent": "23148d95b3e0dcb65b88768781188a851b785d6c",
       "preparedAt": "2026-12-26T11:15:09.505Z",
-      "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-26T11:15:12.536Z"
+      "status": "live_verified",
+      "pushedAt": "2026-12-26T11:15:12.536Z",
+      "liveVerifiedAt": "2026-12-28T06:13:25.366Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
     },
     {
       "day": "2026-12-27",
@@ -3937,6 +3944,27 @@
       "preparedAt": "2026-12-27T19:33:44.819Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-27T19:33:47.832Z"
+    },
+    {
+      "day": "2026-12-28",
+      "slug": "rozasea-krem-ne-ise-yarar",
+      "sourceArticleSha256": "3e3b14cb645f54ce850e0644ca39be5fd7ab6c89f6d3055ff4836af5fb2262fb",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/rozasea-krem-ne-ise-yarar",
+        "htmlTitle": "Rozasea Krem Ne İşe Yarar? Etken Maddeler ve Süre",
+        "metaDescription": "Rozasea krem ne işe yarar, kaç haftada etki eder? Azelaik asit, ivermektin ve metronidazolün farkını, kızarıklık jellerini ve yan etkileri karşılaştırın.",
+        "headline": "Rozasea Krem Ne İşe Yarar? Etken Maddeler ve Etki Süresi",
+        "datePublished": "2026-12-28",
+        "dateModified": "2026-12-28",
+        "wordCount": 1151,
+        "bodyTextSha256": "63bd6960aeaebe106d633467f5c5256d74c2a33394c85e171972950b11c8671e",
+        "htmlSha256": "261067bc8df0897e9961a7ed742598d93f6baf390b43b8e804ff8e68e1f5128f"
+      },
+      "commit": "50a5b963fc7904f4812c283150c388fce52d60b5",
+      "parent": "7159e84ea3fdffa726deccebb131c06a50c8f698",
+      "preparedAt": "2026-12-28T06:12:54.287Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-28T06:12:57.207Z"
     }
   ],
   "ctrChanges": [

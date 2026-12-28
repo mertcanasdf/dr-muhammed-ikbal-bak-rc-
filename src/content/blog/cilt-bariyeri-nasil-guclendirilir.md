@@ -87,7 +87,7 @@ Lazer, iğneleme, peeling ya da enjeksiyon sonrası ciltte bakım, uygulamayı y
 
 Hassas cilt tanısı, başka cilt hastalıkları dışlandıktan sonra konur. DermNet'in ayırıcı tanı listesinde rozasea, akne, atopik, alerjik ve irritan dermatit, ürtiker ve güneş ışığına bağlı döküntüler bulunur. Şu durumlar bu yüzden dermatoloji değerlendirmesi gerektirir:
 
-- **Yanaklarda ve burunda kalıcı kızarıklık, sıcakla gelen yüz basması.** Tablo [rozasea](/blog/rozasea-nasil-gecer) ile örtüşebilir.
+- **Yanaklarda ve burunda kalıcı kızarıklık, sıcakla gelen yüz basması.** Tablo [rozasea](/blog/rozasea-nasil-gecer) ile örtüşebilir; nemlendirici bu durumda destek olur, iltihabı ise [rozasea kremlerindeki etken maddeler](/blog/rozasea-krem-ne-ise-yarar) hedefler.
 - **Belirli bir üründen sonra her seferinde ortaya çıkan kaşıntılı döküntü.** Alerjik ya da irritan temas dermatiti açısından değerlendirilir.
 - **Sızıntı, kabuklanma ve artan ağrı.** Bariyeri bozulmuş ve kaşınan ciltte bakteri enfeksiyonu gelişebilir.
 - **Sade rutine rağmen süren kuruluk ve pullanma.** AAD, önerilere rağmen geçmeyen kuruluğun atopik dermatit, sedef ya da böbrek hastalığı gibi bir nedene bağlı olabileceğini belirtir.

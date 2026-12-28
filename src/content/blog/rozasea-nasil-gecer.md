@@ -113,7 +113,7 @@ Kızarmanın ne zaman olduğundan emin değilseniz yanınızdakilere sormak ya d
 
 ## Rozasea tedavisi nedir?
 
-Tedavi tek bir krem değildir; hangi belirtinin baskın olduğuna göre seçilir. ROSCO paneli, birden fazla belirtisi olanlarda yöntemlerin birlikte kullanılmasını önerir. Aşağıdaki tablo, DermNet ve ROSCO önerilerinde hangi belirtiye hangi seçeneklerin kullanıldığını özetler. Hangisinin, ne süreyle ve hangi dozda kullanılacağı muayeneye göre hekim tarafından belirlenir.
+Tedavi tek bir krem değildir; hangi belirtinin baskın olduğuna göre seçilir. ROSCO paneli, birden fazla belirtisi olanlarda yöntemlerin birlikte kullanılmasını önerir. Aşağıdaki tablo, DermNet ve ROSCO önerilerinde hangi belirtiye hangi seçeneklerin kullanıldığını özetler. Hangisinin, ne süreyle ve hangi dozda kullanılacağı muayeneye göre hekim tarafından belirlenir. Kremlerin etken maddelerini, etki sürelerini ve yan etkilerini [rozasea krem ne işe yarar](/blog/rozasea-krem-ne-ise-yarar) yazısında ayrıca karşılaştırdık.
 
 | Baskın belirti | Kullanılan seçenekler |
 |---|---|

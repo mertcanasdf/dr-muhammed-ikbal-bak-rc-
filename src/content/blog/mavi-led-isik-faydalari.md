@@ -65,6 +65,7 @@ Mavi ışığın hedefi, kırmızı ve kabarık, bazen irinli **papül ve püst�
 - **Siyah nokta ve beyaz nokta (komedon):** Gözenek tıkanıklığıdır; ışık bunu açmaz. Burada [retinoidler](/blog/retinoid-nedir) gibi gözenek tıkanmasını azaltan tedaviler öne çıkar.
 - **Derin, ağrılı kist ve nodüller:** İz bırakma riski yüksek olan bu tip, ışığın ulaşamadığı derinliktedir ve ayrıca değerlendirilmelidir.
 - **Hormonal dalgalanmayla artan sivilce:** Işık, altta yatan nedeni etkilemez.
+- **Ara sıra çıkan tek sivilce:** Işık haftalar süren düzenli kullanım ister. Ucu açılmış tek bir sivilcenin üzerini örtmek için kullanılan [hidrokolloid akne bandı](/blog/akne-bandi-ne-ise-yarar) ise farklı bir iş görür: sıvıyı emer, yeni sivilceyi önlemez.
 
 Sivilcenin vitamin ya da mineral eksikliğiyle ilgisi merak ediliyorsa [demir eksikliği akne yapar mı](/blog/demir-eksikligi-akne-yapar-mi) yazısında araştırmaları ayrıca ele aldık.
 

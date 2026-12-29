@@ -3986,6 +3986,27 @@
       "preparedAt": "2026-12-28T11:15:05.203Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-28T11:15:08.321Z"
+    },
+    {
+      "day": "2026-12-29",
+      "slug": "akne-bandi-ne-ise-yarar",
+      "sourceArticleSha256": "80faa46af6a08208a7012d04a1c51e7abf672bb6b100f9751d47f527e0452084",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/akne-bandi-ne-ise-yarar",
+        "htmlTitle": "Akne Bandı Ne İşe Yarar? Hangi Sivilcede Etkili?",
+        "metaDescription": "Akne bandı ne işe yarar, hangi sivilcede boşuna? Hidrokolloid yara bandının farkı, kaç saat takıldığı, beyazlamanın anlamı ve çalışmaların bulduğu sonuç.",
+        "headline": "Akne Bandı Ne İşe Yarar? Hangi Sivilcede Kullanılır, Nasıl Takılır?",
+        "datePublished": "2026-12-29",
+        "dateModified": "2026-12-29",
+        "wordCount": 1156,
+        "bodyTextSha256": "cfc499bcc3af99380df8dff3bcca4001ec5c30fbf5d2559e47ef96d94306e634",
+        "htmlSha256": "cd4e04bb17efaf9927372ef7d474a25c79ccd7addfed97166774470159bbc7fa"
+      },
+      "commit": "d056d52b8e381df5e2a659bd234791738e5680e0",
+      "parent": "cb42d9bcba427cb190f58474fb32d4b4a430bd5b",
+      "preparedAt": "2026-12-29T06:15:43.985Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-29T06:15:46.875Z"
     }
   ],
   "ctrChanges": [

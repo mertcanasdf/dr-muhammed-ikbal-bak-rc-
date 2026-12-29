@@ -158,7 +158,7 @@ Hayır. Aknede rol oynayan bakteri herkesin derisinde doğal olarak yaşar; akne
 
 ### Sivilceyi sıkmak neden zararlı?
 
-Sıkmak, tıkalı gözeneğin içeriğini daha derine iterek iltihabı büyütebilir ve iz ya da leke riskini artırır. NHS de sivilceleri sıkmamayı açıkça önerir.
+Sıkmak, tıkalı gözeneğin içeriğini daha derine iterek iltihabı büyütebilir ve iz ya da leke riskini artırır. NHS de sivilceleri sıkmamayı açıkça önerir. Eliniz sürekli aynı noktaya gidiyorsa üzerini kapatmak yardımcı olabilir; hangi sivilcede anlamlı olduğunu [akne bandı ne işe yarar](/blog/akne-bandi-ne-ise-yarar) yazısında anlattık.
 
 ### Diş macunu ya da limon sivilceyi kurutur mu?
 

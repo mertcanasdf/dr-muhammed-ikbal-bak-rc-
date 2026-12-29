@@ -2937,5 +2937,37 @@
     "topic": "kolajen ne zaman içilir osman müftüoğlu",
     "by": "codex",
     "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-29",
+    "type": "sorgu-optimizasyonu",
+    "slug": "cilt-yaslanmasini-onlemek-icin-ne-yapilmali",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-29",
+    "type": "sorgu-optimizasyonu",
+    "slug": "beyinde-leke-nedir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-29",
+    "type": "sorgu-optimizasyonu",
+    "slug": "vardiyali-calisanlarda-uyku-duzeni",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-29",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kavrama-gucu-ve-saglik",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-29",
+    "type": "yeni-yazi",
+    "slug": "akne-bandi-ne-ise-yarar",
+    "topic": "akne bandı ne işe yarar",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

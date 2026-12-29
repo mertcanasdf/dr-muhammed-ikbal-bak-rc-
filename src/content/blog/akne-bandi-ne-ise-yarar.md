@@ -126,7 +126,7 @@ Retinoidlerin neden sabır istediğini [retinoid rehberinde](/blog/retinoid-nedi
 
 ### Akne bandı sivilce izini geçirir mi?
 
-Hayır. Oynamayı engelleyerek iz riskini azaltmaya yardım edebilir, fakat oluşmuş çukur ya da lekeyi silmez. [DermNet](https://dermnetnz.org/topics/acne-scarring) sivilce sonrası renk değişikliğinin çoğunlukla aylar içinde açıldığını, çukur izlerin ise genellikle kalıcı olduğunu belirtir.
+Hayır. Oynamayı engelleyerek iz riskini azaltmaya yardım edebilir, fakat oluşmuş çukur ya da lekeyi silmez. [DermNet](https://dermnetnz.org/topics/acne-scarring) sivilce sonrası renk değişikliğinin zamanla açılabildiğini ama bunun aylar, bazen daha uzun sürdüğünü, çukur izlerin ise genellikle kalıcı olduğunu belirtir.
 
 ### Akne bandı gündüz takılır mı?
 

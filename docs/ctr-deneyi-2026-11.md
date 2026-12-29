@@ -30,3 +30,14 @@ Search Console 28 Kasım–25 Aralık 2026 (28 gün). Yeni başlıklar iki sayfa
 |---|---|---|---|---|
 | omega-3-ne-ise-yarar | 397 | 0 | 25.1 | Omega 3 Nedir, Ne İşe Yarar? EPA-DHA Etiketi, Kanıtlar |
 | kafein-uyku-kahve-ne-zaman-birakilmali | 336 | 0 | 6.4 | Uyumadan Kaç Saat Önce Kahve İçilmeli? Miktara Göre |
+
+## 29 Aralık 2026 — gövde ve başlık birlikte yenilendi
+
+Search Console 2026-11-29 – 2026-12-26. Kıyas: 26 Ocak 2027'den sonra.
+
+| Sayfa | Gösterim | Tık | Sıra | Eski başlık | Yeni başlık |
+|---|---|---|---|---|---|
+| beyinde-leke-nedir | 1361 | 7 | 6.9 | Beyinde Leke Nedir? MR'da Beyaz Leke Zararları ve Nedenleri | Beyinde Leke Nedir, Tehlikeli mi? MR'da Beyaz Lekeler |
+| vardiyali-calisanlarda-uyku-duzeni | 649 | 5 | 5.5 | Gece Çalışanlar İçin Uyku Düzeni: Gündüz Nasıl Uyunur? | Gece Çalışan Biri Gündüz Kaç Saat, Nasıl Uyumalı? |
+| kavrama-gucu-ve-saglik | 134 | 0 | 6 | Kavrama Gücü Nedir? Kaç Olmalı, Nasıl Artırılır? | Kavrama Gücü Nedir? Çeşitleri, Normali ve Artırma Yolları |
+| cilt-yaslanmasini-onlemek-icin-ne-yapilmali | 24 | 0 | 7.6 | Cilt Yaşlanmasını Önlemek İçin Ne Yapılmalı? Kanıt Sırası | Cilt Yaşlanmasını Önlemek İçin Ne Yapılmalı? Günlük Plan |

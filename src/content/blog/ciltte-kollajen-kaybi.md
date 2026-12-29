@@ -64,7 +64,7 @@ Güneş korumasını günlük yaşamın içine yerleştirmek temel adımdır. [A
 
 Gölge, şapka ve koruyucu kıyafetler bu yaklaşımı tamamlar. Güneş kremi kullanmak, güneşte kalış süresini sınırsızlaştırmaz. Ayrıntılı ürün seçimi ve kullanım sorularını aşağıdaki güneş kremi rehberinde ayrıca ele alıyoruz; burada öncelik, tek bir kremden bütün yaşlanma değişimlerini düzeltmesini beklememektir.
 
-Nazik temizlik ve uygun nemlendirme de rutinin parçası olabilir. [AAD'nin erken yaşlanma önerileri](https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/reduce-premature-aging-skin), sert ovalamanın tahrişe yol açabileceğini ve nemlendiricinin ciltte suyun tutulmasına yardım ettiğini belirtir. Daha fazla ürün kullanmak her zaman daha iyi sonuç anlamına gelmez.
+Nazik temizlik ve uygun nemlendirme de rutinin parçası olabilir. [AAD'nin erken yaşlanma önerileri](https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/reduce-premature-aging-skin), sert ovalamanın tahrişe yol açabileceğini ve nemlendiricinin ciltte suyun tutulmasına yardım ettiğini belirtir. Daha fazla ürün kullanmak her zaman daha iyi sonuç anlamına gelmez; hangi adımın kanıtının daha güçlü olduğunu [cilt yaşlanmasını önlemek için yapılacaklar](/blog/cilt-yaslanmasini-onlemek-icin-ne-yapilmali) yazısında sıraladık.
 
 ## Kollajen takviyelerinin kanıtı ne söylüyor?
 

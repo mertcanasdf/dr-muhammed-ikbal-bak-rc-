@@ -1,15 +1,15 @@
 ---
 title: "Vardiyalı Çalışanlarda Uyku Düzeni: Planlama ve Eve Dönüş"
-seoTitle: "Gece Çalışanlar İçin Uyku Düzeni: Gündüz Nasıl Uyunur?"
+seoTitle: "Gece Çalışan Biri Gündüz Kaç Saat, Nasıl Uyumalı?"
 date: 2026-10-06
-updated: 2026-10-21
-description: "Gece çalışanlar gündüz nasıl uyumalı? Uyku saati, karanlık oda, vardiya öncesi kısa uyku, izin günü planı ve güvenli eve dönüş adımlarını görün."
+updated: 2026-12-29
+description: "Gece çalışan biri gündüz kaç saat uyumalı? Önerilen süre, tek ya da iki parça uyku düzeni, karanlık oda planı ve gece vardiyasında uykuyu açmanın yolları."
 category: "Uyku"
 image: "/assets/images/generated/articles/vardiyali-calisanlarda-uyku-duzeni.webp"
-readTime: "7 dk"
+readTime: "9 dk"
 takeaways:
+  - "Gece çalışan yetişkinin de 24 saatte en az 7 saat uykuya ihtiyacı vardır; tek parça olmuyorsa iki parçaya bölünebilir."
   - "Gece vardiyası sonrası ana uyku aralığını karanlık, sessiz ve rahat serinlikte bir ortamla koruyun."
-  - "Vardiya öncesi kısa uyku bir seçenek olabilir; ana uykunun veya güvenli görev dönüşünün garantisi değildir."
   - "İzin günlerine geçişte bütün günü uyanık kalarak düzeni çevirmeye çalışmak güvenliği zorlayabilir."
   - "Uykulu eve dönüşü önceden planlayın; güvenliği etkileyen uyuklamayı işyeri ve sağlık ekibiyle değerlendirin."
 relatedArticles:
@@ -27,7 +27,20 @@ relatedArticles:
     image: "/assets/images/generated/articles/ekran-kullanimi-ve-uyku.webp"
 ---
 
-**Gece çalışanlar gündüz**, mesai biter bitmez başlayan, karanlık, sessiz ve serin bir odada kesintisiz bir ana uykuyla uyumalıdır; bu saatleri her gün mümkün olduğunca aynı tutmak ve ev halkıyla korumak gerekir. Ana uyku kısa kalırsa vardiya öncesi kısa bir uyku plana eklenebilir, fakat yeterli uykunun yerine geçmez. Sabit gece vardiyasıyla dönüşümlü çalışma aynı değildir: izin günlerine geçiş ve uykulu eve dönüş de birlikte planlanmalıdır.
+**Gece çalışan biri gündüz** en az 7 saat uyumayı hedeflemelidir; yetişkin için önerilen süre gece çalışınca azalmaz. Bunun yolu, eve varır varmaz karanlık, sessiz ve serin bir odada başlayan ana uykudur. Ana uyku kısa kalırsa eksik, vardiya öncesi ikinci bir uykuyla tamamlanabilir. Sabit gece vardiyasıyla dönüşümlü çalışma aynı değildir: izin günlerine geçiş ve uykulu eve dönüş de birlikte planlanmalıdır.
+
+## Gece çalışan biri gündüz kaç saat uyumalı?
+
+[CDC](https://www.cdc.gov/sleep/about/index.html) 24 saat için şu süreleri önerir: 18–60 yaşta 7 saat ve üzeri, 61–64 yaşta 7–9 saat, 65 yaş ve üzerinde 7–8 saat. Gece çalışanlar için ayrı, daha kısa bir süre yoktur. Zorluk hedefte değil, ona ulaşmaktadır: NIOSH, gece çalışanların genellikle daha az ve daha kalitesiz uyuduğunu, bu yüzden yatakta olabildiğince uzun zaman ayırmaları gerektiğini yazar.
+
+Yedi saati tek parça uyuyamıyorsanız iki düzen denenebilir:
+
+| Düzen | Nasıl işler? | Kime uyabilir? |
+|---|---|---|
+| Tek parça | Eve gelince yatılır, öğleden sonraya kadar uyunur | Sabahı boş, evi sessiz olanlar |
+| İki parça | Sabah birkaç saat, vardiyadan önce ikinci bir uyku | Öğleye doğru uyanıp yeniden dalamayanlar, gündüz bakım sorumluluğu olanlar |
+
+Hangisini seçerseniz seçin sabah saatlerini boşa harcamayın. [NIOSH](https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod9/05.html), saat 14.00'ten önce ne kadar çok uyunursa o kadar dinlenmiş olunacağını belirtir ve sabah erken saatlere alışveriş ya da ev işi koymamayı önerir. Açsanız yatmadan önce protein ve karbonhidrat içeren küçük bir öğün yeterlidir.
 
 ## Vardiya çalışması uykuyu neden zorlaştırır?
 
@@ -78,6 +91,18 @@ Sabah ışığına maruziyet ile gündüz uyku planı ilişkilidir; ancak ışı
 
 Işık kutusu, özel gözlük veya belirli ışık saatleri herkese aynı biçimde önerilemez. [NHLBI](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment), ışık tedavisinin uygunluğunu ve zamanlamasını kişisel değerlendirmeyle ele alır. Burada bir ışık tedavisi programı verilmemektedir.
 
+## Gece vardiyasında uyku gelmemesi için ne yapmalı?
+
+En etkili hazırlık vardiyadan önce başlar: uykusuz gelinen bir geceyi kahve kurtarmaz. Sırayla şunlar işe yarayabilir:
+
+1. **Vardiyadan önce kısa uyku.** Gece çalışanlarda yapılan ilaç ve kafein çalışmalarını toplayan [Cochrane derlemesindeki](https://pubmed.ncbi.nlm.nih.gov/25113164/) bir deneyde, vardiya öncesi uyku ile kafeinin birlikte kullanılması gece uykululuğunu azalttı. Kanıt tek çalışmaya dayanıyor ve kalitesi düşük.
+2. **Kafeini başa koyun.** Vardiyanın ilk saatlerinde içilen kahve ya da çay, sabaha karşı içilenden daha az sorun çıkarır. Sabah 08.00'de yatacak biri için altı saatlik sınır 02.00'ye denk gelir.
+3. **İlk yarıda parlak ışık, ikinci yarıda daha az.** [NIOSH](https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod9/03.html) vardiyanın ilk yarısında aydınlık bir alanda bulunmayı, ikinci yarısında ise eve dönünce uyuyabilmek için ışığı azaltmayı önerir.
+4. **Molada 15–30 dakikalık uyku.** İşyeri izin veriyorsa uyanıklığı artırır. Bir saat civarında uyanmak sersemlik yapabilir; yaklaşık 20 ya da 90 dakikada uyanmak daha rahattır.
+5. **Molada hareket.** [Sleep Foundation](https://www.sleepfoundation.org/shift-work-disorder/tips) molaları hareket ederek geçirmeyi uyanık kalma önerileri arasında sayar.
+
+Göz kapaklarınız düşüyor, aynı satırı tekrar okuyor ya da hata yapıyorsanız bunlar yetmiyor demektir. Araç, makine ya da hasta güvenliği söz konusuysa durumu sorumlu kişiye bildirin. Uyanık kalmak için reçeteli ilaç kullanmak ise kendi başınıza verilecek bir karar değildir.
+
 ## Kafein, ekran ve şekerleme planda nerede yer alır?
 
 Kafeini yalnızca mesai başlangıcına göre değil, sonraki uyku fırsatına göre düşünün. Eve dönmeden hemen önce içilen bir içeceğin hedeflenen gündüz uykusuyla çakışması mümkündür. HSE kafeini uyanık kalmanın sürekli güvencesi olarak kullanmamayı ve alkolü uyumak amacıyla tercih etmemeyi vurgular. Kafeinin uykuya etkisi ve son fincanın zamanlaması için [kafein ve uyku](/blog/kafein-uyku-kahve-ne-zaman-birakilmali) yazısına bakabilirsiniz.
@@ -117,5 +142,8 @@ Uyku için alan ayırmanıza rağmen sorunun sürmesi, işte istemsiz uyuklama v
 - [NIOSH: Uykululuğa bağlı kazaları önleme](https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod11/04.html)
 - [NIOSH: Gece vardiyasında ışık ve sürüş güvenliği](https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod9/03.html)
 - [NIOSH: İzin günleri ve gece vardiyasından çıkış](https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod9/06.html)
+- [CDC: Yaşa göre önerilen uyku süreleri, 2024](https://www.cdc.gov/sleep/about/index.html)
+- [Liira J ve ark. Pharmacological interventions for sleepiness and sleep disturbances caused by shift work. Cochrane, 2014](https://pubmed.ncbi.nlm.nih.gov/25113164/)
+- [Sleep Foundation: Tips for Shift Workers, 2026](https://www.sleepfoundation.org/shift-work-disorder/tips)
 - [NIOSH: Kısa uyku ve uyku sonrası sersemlik](https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod7/05.html)
 - [NHLBI: Sirkadiyen ritim bozukluklarında yaklaşım](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)

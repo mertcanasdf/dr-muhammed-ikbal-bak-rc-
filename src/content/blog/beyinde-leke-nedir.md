@@ -1,12 +1,12 @@
 ---
 title: "Beyinde Leke Nedir? MR'daki Beyaz Lekeler Ne Anlama Gelir?"
-seoTitle: "Beyinde Leke Nedir? MR'da Beyaz Leke Zararları ve Nedenleri"
+seoTitle: "Beyinde Leke Nedir, Tehlikeli mi? MR'da Beyaz Lekeler"
 date: 2026-11-29
-updated: 2026-11-29
-description: "Beyinde leke nedir? MR raporundaki beyaz cevher odaklarının nedenleri, MS ve tümörden farkı, olası zararları ve acil belirtiler kaynaklarıyla burada."
+updated: 2026-12-29
+description: "Beyinde leke tehlikeli mi, hangi hastalığın belirtisi? MR'daki beyaz lekelerin nedenleri, Fazekas dereceleri, tedavisi ve acil belirtileri açıkladık."
 category: "Zihin & Sosyal Yaşam"
 image: "/assets/images/generated/articles/beyinde-leke-nedir.webp"
-readTime: "7 dk"
+readTime: "9 dk"
 takeaways:
   - "Beyinde leke, MR'da beyaz cevherin çevresinden daha parlak görünen alanlarına verilen halk dilindeki addır; bir hastalık adı değil, bir görüntüleme bulgusudur."
   - "En sık nedenler yaşlanma ve beynin küçük damarlarındaki değişikliklerdir; migren, MS, iltihap ve enfeksiyon da benzer görüntü verebilir."
@@ -27,9 +27,9 @@ relatedArticles:
     image: "/assets/images/generated/articles/beyin-sisi-nedir.webp"
 ---
 
-**Beyinde leke**, beyin MR'ında beyaz cevherin (sinir liflerinin geçtiği bölge) çevresindeki dokudan daha parlak görünen küçük alanlara verilen addır. Tıpta çoğunlukla *beyaz cevher hiperintensitesi* denir; bir hastalığın adı değil, bir görüntü bulgusudur. Orta yaştan sonra sık görülür; en sık nedeni yaşla ve damar risk etkenleriyle ilişkili küçük damar değişiklikleridir. Ne anlama geldiğini lekelerin sayısı, yeri ve kişinin yaşı ile belirtileri birlikte belirler.
+**Beyinde leke**, beyin MR'ında beyaz cevherin (sinir liflerinin geçtiği bölge) çevresindeki dokudan daha parlak görünen küçük alanlara verilen addır. Tıpta çoğunlukla *beyaz cevher hiperintensitesi* denir; bir hastalığın adı değil, bir görüntü bulgusudur. Orta yaştan sonra sık görülür; en sık nedeni yaşla ve damar risk etkenleriyle ilişkili küçük damar değişiklikleridir. **Tehlikeli olup olmadığı** lekenin varlığından çok miktarına, nedenine ve kişinin damar sağlığına bağlıdır: birkaç küçük nokta çoğu kişide acil bir durum değildir, yaygın ve birleşik lekeler ise inme ve demans riskinin arttığını gösterir.
 
-Raporu okuyup panikleyen kişilerin büyük kısmı aynı üç soruyu sorar: Bu MS mi, tümör mü, yoksa bunama mı başlıyor? Aşağıda bu soruları sırayla, kaynaklarıyla ele alıyoruz.
+Raporu okuyup panikleyen kişilerin çoğu aynı soruları sorar: Ölümcül mü, MS mi, tümör mü, yoksa bunama mı başlıyor? Aşağıda bunları sırayla, kaynaklarıyla ele alıyoruz.
 
 ## MR raporunda "beyinde leke" hangi adlarla yazılır?
 
@@ -44,11 +44,22 @@ Radyoloji raporlarında "leke" kelimesi nadiren geçer. [Mayo Clinic'in MR'daki 
 | Noktasal (punktat) / birleşik (konfluent) | Lekelerin küçük noktalar hâlinde mi, birleşip geniş alanlar oluşturmuş mu olduğu |
 | Nonspesifik | Bulgunun tek başına belirli bir nedeni göstermediği |
 
-Raporda "hafif, orta, belirgin" ya da Fazekas gibi bir derecelendirme ölçeği de yazılabilir. Mayo Clinic'e göre bu ifadeler değişikliğin miktarını anlatır; kişinin kendini nasıl hissettiğini ya da günlük işlevini birebir göstermez.
+### Fazekas ne demek? 1, 2 ve 3. derece neyi anlatır?
 
-## Beyinde beyaz leke neden olur?
+Fazekas, lekelerin yaygınlığını 0 ile 3 arasında derecelendiren ölçektir. Beyin karıncıklarının çevresi (periventriküler) ile derin beyaz cevher ayrı ayrı puanlanır. Dereceler, [ölçeğin kullanıldığı 2026 tarihli bir MR çalışmasında](https://pmc.ncbi.nlm.nih.gov/articles/PMC13677367/) şöyle tanımlanıyor:
 
-Aynı görüntüyü birden çok durum verebilir. Mayo Clinic'in sıraladığı başlıca nedenler:
+| Derece | Derin beyaz cevherde | Karıncıkların çevresinde |
+|---|---|---|
+| Fazekas 0 | Leke yok | Leke yok |
+| Fazekas 1 | Nokta biçiminde odaklar | Uçlarda başlık ya da kalem inceliğinde çizgi |
+| Fazekas 2 | Birleşmeye başlayan odaklar | Düzgün bir hale |
+| Fazekas 3 | Geniş, birleşmiş alanlar | Derin beyaz cevhere uzanan düzensiz sinyal |
+
+Derece bir tanı ya da "hastalık evresi" değildir. Mayo Clinic de "hafif, orta, belirgin" gibi ifadelerin değişikliğin miktarını anlattığını, kişinin kendini nasıl hissettiğini ya da günlük işlevini birebir göstermediğini belirtir.
+
+## Beyinde leke hangi hastalığın belirtisidir?
+
+Tek bir hastalığın belirtisi değildir; aynı görüntüyü birden çok durum verebilir. Mayo Clinic'in sıraladığı başlıca nedenler:
 
 - **Küçük damar hastalığı:** Beyni besleyen kılcal damarlardaki değişiklikler en yaygın nedendir. Yüksek tansiyon, diyabet, yüksek kolesterol ve sigara öyküsü olanlarda daha sık görülür.
 - **Yaşlanma:** Orta yaşta yaygınlaşır, yaşlılarda çok sık görülür. Yaşa bağlı değişiklikler acil tedavi gerektirmez.
@@ -65,6 +76,16 @@ Damar kökenli lekelerde en güçlü iki belirleyici yaş ve tansiyondur. Debett
 
 Bu sıklık, bulgunun önemsiz olduğu anlamına gelmez. Yaşa göre beklenenden fazla, birleşik ya da hızla artan lekeler ayrıca değerlendirilir. Mayo Clinic, eski MR'larla karşılaştırmanın yararlı olduğunu vurgular: Yıllardır aynı kalan bulgular, yeni ortaya çıkan ya da büyüyenlerden farklı yorumlanır.
 
+## Beyinde leke tehlikeli mi, beyaz cevher hastalığı ölümcül mü?
+
+Beyaz cevher hastalığı, bu lekelerin küçük damar kökenli olanlarına verilen addır ve tek başına ani ölüme yol açan bir hastalık olarak tanımlanmaz. Tehlikesi dolaylıdır: aynı damar sorunu inmeye de zemin hazırlar. [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/23018-white-matter-disease), damar risk etkenlerini kontrol altına almanın ilerlemeyi yavaşlatabileceğini ve inme gibi yaşamı tehdit eden durumları önlemeye yardım ettiğini yazar. Aynı kaynak gidişatın kişiden kişiye değiştiğini de belirtir; bu yüzden "kaç yıl yaşanır?" sorusunun MR'a bakarak verilecek bir cevabı yoktur.
+
+Kabaca şöyle ayırabilirsiniz:
+
+- **Daha az kaygı verici:** Az sayıda, noktasal, yıllardır değişmeyen ve yaşa uygun lekeler.
+- **Daha yakından ele alınması gereken:** Birleşik ve yaygın, yaşa göre beklenenden fazla ya da önceki MR'a göre artmış lekeler.
+- **Ayrı değerlendirilen:** MS, iltihap, enfeksiyon ya da kalıtsal hastalık düşündürenler. Burada gidişatı lekenin kendisi değil, altta yatan hastalık belirler.
+
 ## Beyinde leke zararları nelerdir?
 
 Lekelerin kendisi ağrı ya da belirti yapmayabilir; önemleri, beyindeki küçük damarların durumunu yansıtmalarından gelir. [Amerikan Kalp Derneği ve Amerikan İnme Derneği'nin 2017 bilimsel bildirisi](https://pubmed.ncbi.nlm.nih.gov/27980126/), sessiz beyin damar hastalığının beyin taramalarında en sık rastlanan tesadüfi bulgu olduğunu ve beyaz cevher lekelerinin diğer damar risk etkenlerinden bağımsız olarak ileride belirti veren inme riskiyle ilişkili olduğunu bildirir.
@@ -79,7 +100,13 @@ Lekeler ayrıca genel bilişsel performans, yürütücü işlevler ve işlem hı
 
 ## Beyinde beyaz leke belirtileri var mı?
 
-Çoğu zaman yoktur; lekeler başka bir nedenle, örneğin baş ağrısı ya da baş dönmesi için çekilen MR'da tesadüfen bulunur. Mayo Clinic'e göre lekeler fazlaysa ve kişide damar risk etkenleri varsa düşünme hızında değişiklik, yürüme güçlüğü ve ruh hâli belirtileriyle ilişkili olabilir.
+Çoğu zaman yoktur; lekeler başka bir nedenle, örneğin baş ağrısı ya da baş dönmesi için çekilen MR'da tesadüfen bulunur. Mayo Clinic'e göre lekeler fazlaysa ve kişide damar risk etkenleri varsa düşünme hızında değişiklik, yürüme güçlüğü ve ruh hâli belirtileriyle ilişkili olabilir. Cleveland Clinic'in yaygın beyaz cevher hastalığında saydığı belirtiler daha ayrıntılıdır:
+
+- Hafıza sorunları
+- Yavaş yürüme, denge bozukluğu ve sık düşme
+- İki işi aynı anda yapmakta zorlanma (örneğin yürürken konuşmak)
+- Depresyon gibi ruh hâli değişiklikleri
+- İdrar kaçırma
 
 Burada ters yönde bir dikkat de gerekir: Unutkanlık, dalgınlık ya da yorgunluk yaşayan herkesin bunu MR'daki birkaç noktaya bağlaması doğru değildir. Uykusuzluk, stres, tiroid sorunları ve vitamin eksiklikleri çok daha sık nedenlerdir; bu ayrım [beyin sisi yazısında](/blog/beyin-sisi-nedir) ayrıntılı anlatılıyor. Hafıza değerlendirmesinin hangi adımlardan oluştuğunu [demans testi rehberi](/blog/demans-testi) açıklıyor; Alzheimer'ın kendine özgü erken işaretleri ise [Alzheimer belirtileri](/blog/alzheimer-belirtileri-nelerdir) yazısında.
 
@@ -98,9 +125,9 @@ Yerleşim ipucu verir, ama son sözü söylemez:
 
 Genellikle hayır. Mayo Clinic'e göre beyaz cevher lekeleri tümörle aynı şey değildir. Tümör çoğunlukla yer kaplayan bir kitle olarak görünür; çevresinde ödem, komşu dokuya bası (kitle etkisi), zamanla büyüme ya da ilaçlı (kontrastlı) çekimde boyanma gibi ek özellikler taşır. Raporunuzda "kitle", "tümör" ya da "neoplazi" kelimeleri geçiyorsa durum farklıdır ve hangi bulgunun düşünüldüğü ayrıca netleştirilmelidir.
 
-## Leke saptandıktan sonra ne yapılır?
+## Beyinde leke tedavisi var mı?
 
-Yaşa bağlı ve damar kökenli lekeler için özel bir "leke ilacı" yoktur. Amerikan Kalp ve İnme Derneklerinin bildirisi, bu kişilerde birincil inme korunmasının uygulanması gerektiğini söyler. Aynı bildiri, doğrudan bu gruba yönelik randomize çalışma olmadığını da not eder.
+Yaşa bağlı ve damar kökenli lekeler için özel bir "leke ilacı" yoktur; hasarlı beyaz cevheri onaran bir tedavi de henüz bulunmuyor. Yapılabilen, yeni leke oluşumunu ve ilerlemeyi yavaşlatmaya çalışmak, varsa yürüme ve denge gibi yakınmaları ele almaktır. MS ya da enfeksiyon gibi başka bir neden bulunursa tedavi o hastalığa göre planlanır. Amerikan Kalp ve İnme Derneklerinin bildirisi, bu kişilerde birincil inme korunmasının uygulanması gerektiğini söyler. Aynı bildiri, doğrudan bu gruba yönelik randomize çalışma olmadığını da not eder.
 
 Mayo Clinic'in sıraladığı olası adımlar, raporun nasıl ele alınacağına dair iyi bir çerçeve sunar:
 
@@ -129,7 +156,15 @@ Raporda leke yazıyor olsun ya da olmasın, aşağıdaki belirtiler beklenmeden 
 
 ### Beyindeki lekeler geçer mi?
 
-Damar kökenli lekelerin zamanla kaybolması beklenen seyir değildir; çalışmalarda takipte çoğunlukla arttıkları görülür. SPRINT MIND'da her iki tansiyon grubunda da lezyon hacmi arttı, sıkı kontrol grubunda artış biraz daha azdı. İltihap ya da MS gibi başka nedenlere bağlı lekelerde seyir farklıdır.
+Tamamen silinmeleri beklenmez, ama sanıldığı kadar tek yönlü de değildir. 12.284 kişiyi kapsayan [2022 tarihli bir meta-analizde](https://pubmed.ncbi.nlm.nih.gov/36123130/) damar kökenli lekelerin hacmi yaklaşık 2,7 yılda ortalama 1,74 ml arttı; buna karşılık bazı çalışmalarda katılımcıların üçte birine varan kısmında küçülme de belgelendi. Küçülmeyi neyin sağladığı henüz bilinmiyor. İltihap ya da MS gibi başka nedenlere bağlı lekelerde seyir farklıdır.
+
+### Lökoaraiozis nedir?
+
+Beyaz cevherde seyrelmiş ya da parlak görünen alanlar için kullanılan eski bir radyoloji terimidir. Bugün raporlarda çoğunlukla "beyaz cevher hiperintensitesi" ya da "kronik küçük damar iskemik değişiklikleri" diye yazılır; ayrı bir hastalık adı değildir.
+
+### Başta leke olması ne anlama gelir?
+
+MR raporundan söz ediliyorsa bu yazıda anlatılan beyaz cevher odakları kastedilir. Saçlı deride ya da alında gözle görülen leke ise bir cilt konusudur ve beyinle ilgisi yoktur.
 
 ### Beyinde leke migrenden olur mu?
 
@@ -152,4 +187,7 @@ Sıklıkla aynı bulgunun farklı adlandırılmasıdır. Gliotik odak, beyin dok
 - [Mayo Clinic — White spots on a brain MRI: What they mean and what to do next (2026)](https://www.mayoclinic.org/tests-procedures/brain-mri/in-depth/white-spots-on-a-brain-mri/art-80011840)
 - [Debette S, Markus HS. The clinical importance of white matter hyperintensities on brain magnetic resonance imaging: systematic review and meta-analysis. BMJ 2010;341:c3666](https://pmc.ncbi.nlm.nih.gov/articles/PMC2910261/)
 - [Smith EE ve ark. Prevention of Stroke in Patients With Silent Cerebrovascular Disease: AHA/ASA Scientific Statement. Stroke 2017](https://pubmed.ncbi.nlm.nih.gov/27980126/)
+- [Jochems ACC ve ark. Longitudinal Changes of White Matter Hyperintensities in Sporadic Small Vessel Disease: A Systematic Review and Meta-analysis. Neurology 2022](https://pubmed.ncbi.nlm.nih.gov/36123130/)
+- [Cleveland Clinic — White Matter Disease (2022)](https://my.clevelandclinic.org/health/diseases/23018-white-matter-disease)
+- [A simplified Fazekas scale for efficient assessment of white matter hyperintensities. Front Neurol 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13677367/)
 - [SPRINT MIND Investigators. Association of Intensive vs Standard Blood Pressure Control With Cerebral White Matter Lesions. JAMA 2019](https://pubmed.ncbi.nlm.nih.gov/31408137/)

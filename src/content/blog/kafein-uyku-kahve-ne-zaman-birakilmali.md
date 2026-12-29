@@ -125,7 +125,7 @@ Alışkanlık değişikliklerine rağmen sorun sürüyorsa veya gündüz işlevi
 
 ### Gece kahve içilir mi?
 
-Gece uyuyacaksanız uygun değildir; kafein uykuya dalmayı geciktirebilir ve uykuyu bölebilir. Canınız kahve çekiyorsa kafeinsiz kahve fincan başına yaklaşık 4 mg kafeinle daha makul bir seçenektir. Gece çalışanlarda hesap, yatma saatine göre yapılır.
+Gece uyuyacaksanız uygun değildir; kafein uykuya dalmayı geciktirebilir ve uykuyu bölebilir. Canınız kahve çekiyorsa kafeinsiz kahve fincan başına yaklaşık 4 mg kafeinle daha makul bir seçenektir. Gece çalışanlarda hesap, yatma saatine göre yapılır; vardiyada uyanık kalmanın diğer yollarını [gece çalışanların uyku düzeni](/blog/vardiyali-calisanlarda-uyku-duzeni) yazısında bulabilirsiniz.
 
 ### Yatmadan önce kahve içince uyuyabiliyorum, yine de zararı var mı?
 

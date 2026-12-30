@@ -77,7 +77,7 @@ Henüz değil. Önce geçirgenlik sorunu var. PDRN'nin molekül ağırlığı [g
 
 İnsanda sürülerek yapılan araştırmalar da çok küçük. Bitkisel kaynaklı bir PDRN'nin denendiği [2025 çalışmasına](https://pubmed.ncbi.nlm.nih.gov/41516097/) 10 kişi katıldı. Tahriş edilmiş kol derisinde su kaybı azaldı, göz çevresinde esneklik dört haftada hafifçe arttı. Yazarların hepsi üretici şirkette çalışıyordu ve ürün somondan değil şakayıktan geliyordu.
 
-İğneli uygulamada tablo biraz daha dolu: [2026 tarihli derleme](https://pubmed.ncbi.nlm.nih.gov/42572627/) 183 kişilik yedi randomize çalışmada olumlu sonuçlar buldu, ama örneklerin küçüklüğüne dikkat çekti. Bu bulgular deriyi iğneyle geçen madde için geçerlidir. Serum kutusundaki "kolajeni artırır" cümlesini desteklemez.
+İğneli uygulamada tablo biraz daha dolu: [2026 tarihli derleme](https://pubmed.ncbi.nlm.nih.gov/42572627/) toplam 183 kişilik yedi randomize çalışmada olumlu sonuçlar buldu. Ancak bunların yalnızca dördü cilt gençleştirmeyle ilgiliydi, en tutarlı yarar yara iyileşmesinde görüldü; yazarlar örneklerin küçüklüğüne de dikkat çekti. Bu bulgular deriyi iğneyle geçen madde için geçerlidir. Serum kutusundaki "kolajeni artırır" cümlesini desteklemez.
 
 Peki sürünce cildin daha dolgun görünmesi? Büyük olasılıkla nemden. Serumların çoğunda hyaluronik asit ya da gliserin de bulunur ve nemlenen yüzey ışığı daha düzgün yansıtır. Bu gerçek bir etkidir, fakat DNA'nın onarıldığı anlamına gelmez.
 

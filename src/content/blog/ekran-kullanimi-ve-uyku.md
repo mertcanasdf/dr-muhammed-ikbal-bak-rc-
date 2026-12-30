@@ -50,7 +50,7 @@ ABD Ulusal Uyku Vakfı'nın 2024'te yayımlanan [uzlaşı bildirisinde](https://
 
 ## Mavi ışık mı, içerik mi daha etkili?
 
-Mavi ışık kaygısının kaynağı gerçek bir deneydir. [Chang ve arkadaşlarının 2015'te PNAS'ta yayımladığı çalışmada](https://doi.org/10.1073/pnas.1418490112) katılımcılar birkaç gece boyunca yatmadan önceki saatlerde ya ışıklı bir e-kitap okuyucudan ya da basılı kitaptan okudu. Işıklı ekrandan okuyanlar daha geç uykuya daldı, akşam daha az uykulu hissetti, melatonin salgıları azaldı, biyolojik saatleri gecikti ve ertesi sabah daha az uyanık hissettiler.
+Mavi ışık kaygısının kaynağı gerçek bir deneydir. [Chang ve arkadaşlarının 2015'te PNAS'ta yayımladığı çalışmada](https://doi.org/10.1073/pnas.1418490112) katılımcılar birkaç gece boyunca yatmadan önceki saatlerde ya ışıklı bir e-kitap okuyucudan ya da basılı kitaptan okudu. Işıklı ekrandan okuyanlar daha geç uykuya daldı, akşam daha az uykulu hissetti, melatonin salgıları azaldı, biyolojik saatleri gecikti ve ertesi sabah daha az uyanık hissettiler. Bu, dışarıdan melatonin almak gerektiği anlamına gelmez; takviyelerin yan etkilerini [melatoninin zararları](/blog/melatonin-zararlari) yazısında ele aldık.
 
 Bu çalışma az sayıda katılımcıyla, kontrollü ve uzun süreli (saatlerce) maruziyetle yapıldı. Gündelik hayatta telefonun ışığı odanın genel aydınlatmasıyla birlikte etki eder ve çoğu kişi ekrana bu kadar uzun ve kesintisiz bakmaz. Bu yüzden ışık bir etken olarak kalır, ama tek başına açıklama değildir. Aynı telefonla sakin bir sesli kitap dinlemek ile gece yarısı tartışmalı bir haber akışında gezinmek uyku açısından aynı şey değildir.
 

@@ -1,12 +1,12 @@
 ---
 title: "Yoga Nasıl Yapılır Evde? Yeni Başlayanlar İçin 20 Dakikalık Düzen"
-seoTitle: "Yoga Nasıl Yapılır Evde? Yeni Başlayanlara 20 Dakika"
+seoTitle: "Evde Yoga Nasıl Yapılır? Temel Hareketler ve Program"
 date: 2026-11-30
-updated: 2026-11-30
-description: "Evde yoga nasıl yapılır? Mat ve alan hazırlığı, 8 adımlık kısa bir başlangıç akışı, yeni başlayanların sık hataları ve hangi ağrıda durulacağı."
+updated: 2026-12-30
+description: "Evde yoga nasıl yapılır? 8 temel yoga hareketiyle 20 dakikalık akış, 4 haftalık başlangıç programı, sık yapılan hatalar ve hangi ağrıda durulacağı."
 category: "Hareket"
 image: "/assets/images/generated/articles/yoga-nasil-yapilir-evde.webp"
-readTime: "7 dk"
+readTime: "9 dk"
 takeaways:
   - "Evde yoga için kaymaz bir zemin, iki kol açıklığında boş alan ve 15–20 dakika yeterli; ilk haftalarda pozun derinliği değil nefesle uyum hedeflenir."
   - "Baş ve omuz duruşu, lotus oturuşu ve zorlu nefes teknikleri yeni başlayanların ilk aylarda kaçınması önerilen uygulamalardır."
@@ -29,7 +29,7 @@ relatedArticles:
 
 Evde yoga yapmak için kaymaz bir mat ya da halı, iki kolunuzu açabileceğiniz boş bir alan ve 15–20 dakika yeter. Kısa bir nefes çalışmasıyla başlayıp birkaç temel pozu yavaşça, nefesle eşleştirerek yaparsınız; pratiği sırtüstü dinlenmeyle kapatırsınız. İlk haftalarda amaç pozu "tam" yapmak değil, ağrısız sınırınızı tanımaktır.
 
-ABD Ulusal Tamamlayıcı ve Bütünleyici Sağlık Merkezi ([NCCIH](https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety)), yogayı doğru biçimde ve nitelikli bir eğitmen eşliğinde yapıldığında sağlıklı kişiler için genellikle güvenli bir hareket biçimi sayar. Evde çalışacaklar için aynı sayfadaki ayrıntı önemli: gözetimsiz, kendi kendine öğrenilen yoga daha yüksek sakatlanma riskiyle ilişkilendirilmiş. Evde başlamanın püf noktası bu yüzden sırayı ve sınırları baştan doğru kurmak.
+ABD Ulusal Tamamlayıcı ve Bütünleyici Sağlık Merkezi ([NCCIH](https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety)), yogayı doğru biçimde ve nitelikli bir eğitmen eşliğinde yapıldığında sağlıklı kişiler için genellikle güvenli bir hareket biçimi sayar. Evde çalışacaklar için aynı sayfadaki ayrıntı önemli: gözetimsiz, kendi kendine öğrenilen yoga artmış riskle ilişkilendirilmiş. Evde başlamanın püf noktası bu yüzden sırayı ve sınırları baştan doğru kurmak.
 
 ## Evde yogaya başlamadan önce neler gerekir?
 
@@ -48,7 +48,7 @@ ABD Ulusal Tıp Kütüphanesi'nin hasta rehberi [MedlinePlus](https://medlineplu
 
 Saat seçimi kişiseldir. Sabah yapan biri bedenini daha sert hissedebilir, bu normaldir; akşam yapan biri pratiği uykuya geçişin bir parçası yapabilir. Asıl belirleyici, haftada birkaç kez aynı saati koruyabilmeniz.
 
-## Yoga nasıl yapılır? 20 dakikalık başlangıç akışı
+## Evde temel yoga hareketleri: 20 dakikalık başlangıç akışı
 
 Aşağıdaki sıra, ayakta, dört ayak üstünde ve yerde yapılan pozları dengeli dağıtır. Her pozda nefesi burnunuzdan sakince alıp verin; nefes kesiliyor ya da sıkışıyorsa poz fazla derin demektir.
 
@@ -63,11 +63,22 @@ Aşağıdaki sıra, ayakta, dört ayak üstünde ve yerde yapılan pozları deng
 
 Nefes sayınıza göre toplam 15–20 dakika sürer. Bu akışın her pozu ileride derinleştirilebilir; ilk iki haftada aynı sırayı tekrarlamak, her seferinde yeni bir video açmaktan daha çok şey öğretir.
 
+## Evde yogaya başlamak için 4 haftalık program
+
+Bu plan bir reçete değil, yukarıdaki akışı parçalara bölen bir öneridir. Bir hafta zor geldiyse onu tekrarlayın.
+
+| Hafta | Kaç gün, kaç dakika? | Ne yapılır? | Sonraki haftaya geçiş işareti |
+|---|---|---|---|
+| 1 | 3 gün, 10 dakika | Oturarak nefes, kedi-inek, çocuk pozu, sırtüstü dinlenme | Nefesi tutmadan bitirebilmek |
+| 2 | 3 gün, 15 dakika | 1. haftaya aşağı bakan köpek ve köprü eklenir | Bilek ve boyunda ağrı olmaması |
+| 3 | 3–4 gün, 15–20 dakika | Dağ duruşu ve savaşçı II eklenir | Dizin içe kaçmadan durabilmesi |
+| 4 | 3–4 gün, 20 dakika | Ağaç duruşuyla akışın tamamı | Sırayı videoya bakmadan hatırlamak |
+
+[Cleveland Clinic](https://health.clevelandclinic.org/yes-you-can-do-yoga-at-home) de evde benzer bir sıra önerir: nefes ve boyun esnetmeleri, ayakta pozlar, denge pozları, yer pozları ve soğuma.
+
 ## Yeni başlayanlar hangi pozlardan uzak durmalı?
 
-NCCIH, yogaya yeni başlayanların [baş duruşu, omuz duruşu, lotus oturuşu ve zorlu nefes tekniklerinden](https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety) kaçınmasını önerir. Sosyal medyada sık görülen bu pozlar boyun, diz ve kalçaya ciddi yük bindirir; esneklik ve kuvvet yokken bunları taklit etmek evde sakatlanmanın en kısa yoludur.
-
-Sıcak (hot) yoga da ayrı bir konudur. Yaygın bir türü, MedlinePlus'ın tarifiyle, 35–37,8 °C'ye ısıtılmış odada yapılan 26 pozluk bir seridir. NCCIH sıcak yoganın aşırı ısınma ve susuz kalma gibi kendine özgü riskleri olduğunu belirtir. Evde kaloriferi açıp terlemek "daha etkili" yoga anlamına gelmez.
+NCCIH, yogaya yeni başlayanların [baş duruşu, omuz duruşu, lotus oturuşu ve zorlu nefes tekniklerinden](https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety) kaçınmasını önerir. Sosyal medyada sık görülen bu pozlar boyun, diz ve kalçaya ciddi yük bindirir; esneklik ve kuvvet yokken bunları taklit etmek evde sakatlanmanın en kısa yoludur. Cleveland Clinic de geriye bükülme ve ters duruşların, bir eğitmenden öğrenilmeden evde yalnız denenmemesini söyler.
 
 Sık görülen birkaç hata:
 
@@ -77,13 +88,33 @@ Sık görülen birkaç hata:
 - Isınmadan doğrudan derin pozlara girmek.
 - Ağrıyı "açılma" sanıp sürdürmek.
 
+## Evde hangi yoga tekniği seçilmeli?
+
+Yeni başlayan biri için yavaş tempolu hatha dersleri çoğu zaman en kolay giriştir. [MedlinePlus](https://medlineplus.gov/ency/patientinstructions/000876.htm) yaygın türleri şöyle ayırır:
+
+- **Hatha:** Bazen yoganın genel adı olarak kullanılır. Ders açıklamasında "başlangıç" yazdığından emin olun.
+- **Iyengar:** Bedenin hizasına çok dikkat eder. Pozları doğru öğrenmek isteyenlere uyar.
+- **Ashtanga ya da power yoga:** Bir pozdan diğerine hızla geçilir ve daha yorucudur. İlk ay için uygun değildir.
+- **Bikram ya da sıcak yoga:** Isıtılmış odada yapılır.
+
+### Bikram yoga nasıl yapılır, evde yapılır mı?
+
+Bikram yogada 35–37,8 °C'ye ısıtılmış odada 26 pozluk sabit bir seri yapılır. Evde denenecek bir tür değildir: NCCIH sıcak yoganın aşırı ısınma ve susuz kalma gibi kendine özgü riskleri olduğunu belirtir, gebelikte de önerilmez. Kaloriferi açıp terlemek yogayı "daha etkili" yapmaz.
+
 ## Kendi kendine yoga öğrenilir mi?
 
 Öğrenilebilir, ama sınırları bilerek. MedlinePlus yeni başlayanlara bir başlangıç dersiyle başlamayı ve kendini zorlamadan önce temel hareketleri öğrenmeyi önerir. Evde çalışan biri için bunun pratik karşılığı şu: yavaş tempolu, pozları tek tek açıklayan başlangıç videolarını seçmek; hızlı akan "flow" derslerine temel pozlar oturduktan sonra geçmek.
 
+### Online yoga dersi seçerken nelere bakmalı?
+
+- Ders başlığında "başlangıç" ya da "temel" yazmalı, süre 15–30 dakikayı geçmemeli.
+- Eğitmen her pozun kolay halini de göstermeli.
+- Canlı derste kamera açıkken düzeltme alabiliyorsanız bu, kayıtlı videoya göre bir artıdır.
+- "Ağrıyı aş" ya da "bir haftada değişim" diyen dersleri geçin.
+
 Telefonla kendinizi kaydetmek basit ama işe yarar bir yöntemdir. Aşağı bakan köpekte sırtın yuvarlanıp yuvarlanmadığını, savaşçıda dizin içe kaçıp kaçmadığını aynadan çok kayıtta görürsünüz. Eğitmen seçerken MedlinePlus'ın bir notu akılda tutulmalı: yoga eğitmenliğini denetleyen nesnel bir sertifika kurumu yok; eğitmenin deneyimini sormak bu yüzden anlamlı.
 
-## Ne sıklıkla ve ne kadar süre yapılmalı?
+## Günde kaç dakika, haftada kaç gün yoga yapılmalı?
 
 Yoga için herkese uyan tek bir süre yok; NCCIH ve MedlinePlus da yeni başlayanlara belirli bir haftalık doz vermez. MedlinePlus çoğu yoga dersinin 45 ila 90 dakika sürdüğünü belirtir; evde başlarken 15–20 dakikalık kısa seanslar, haftada birkaç gün, sürdürülmesi daha kolay bir başlangıçtır.
 
@@ -129,7 +160,7 @@ NCCIH'ye göre yogada en sık görülen sorunlar burkulma ve zorlanmalardır; en
 
 ### Evde yoga yapılır mı?
 
-Evet. Kaymaz bir zemin ve yavaş tempolu, temel pozlarla başlamak koşuluyla evde yoga yapılabilir. Gözetimsiz pratik daha yüksek sakatlanma riskiyle ilişkilendirildiği için zorlu pozları ilk aylarda denememek önemlidir.
+Evet. Kaymaz bir zemin ve yavaş tempolu, temel pozlarla başlamak koşuluyla evde yoga yapılabilir. Gözetimsiz pratik artmış riskle ilişkilendirildiği için zorlu pozları ilk aylarda denememek önemlidir.
 
 ### Yoga yapmaya nasıl başlanır?
 
@@ -151,5 +182,6 @@ Pilates gövde kontrolüne ve tekrarlı hareketlere odaklanır; yoga pozlarda ka
 
 - [NCCIH: Yoga — Effectiveness and Safety](https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety)
 - [MedlinePlus: Yoga for health](https://medlineplus.gov/ency/patientinstructions/000876.htm)
+- [Cleveland Clinic: Yes, You Can Do Yoga at Home](https://health.clevelandclinic.org/yes-you-can-do-yoga-at-home)
 - [NHS: Physical activity guidelines for adults aged 19 to 64](https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/)
 - [WHO: Physical activity fact sheet](https://www.who.int/news-room/fact-sheets/detail/physical-activity)

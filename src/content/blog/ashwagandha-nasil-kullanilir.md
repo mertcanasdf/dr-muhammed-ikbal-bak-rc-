@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/kortizol-yaslanma.webp"
   - slug: "melatonin-zararlari"
     category: "Uyku"
-    title: "Melatonin Zararları: Yan Etkiler ve Güvenlik Sınırları"
+    title: "Melatonin Zararları: Yan Etkileri, Uyku Jelibonları ve Kimler Kullanmamalı"
     image: "/assets/images/generated/articles/melatonin-zararlari.webp"
   - slug: "tukenmislik-sendromu"
     category: "Zihin & Sosyal Yaşam"

@@ -81,7 +81,7 @@ Bazı kişiler fermente gıdalardan sonra şişkinlik ya da gaz yaşayabilir. Ba
 
 Bu bölüm bir tedavi planı ya da porsiyon reçetesi değildir; yalnızca seçim yaparken sorulabilecek soruları toplar.
 
-- **Çeşitlilik düşünün.** Tek bir ürüne yüklenmek yerine yoğurt, ayran, kefir, sebze turşusu gibi farklı seçenekler arasında dolaşmak daha sürdürülebilir olabilir.
+- **Çeşitlilik düşünün.** Tek bir ürüne yüklenmek yerine yoğurt, ayran, kefir, sebze turşusu gibi farklı seçenekler arasında dolaşmak daha sürdürülebilir olabilir. Kefirde en çok sorulan konu saattir; yemekten önce, sonra ya da gece içmenin fark yaratıp yaratmadığını [kefir ne zaman içilir](/blog/kefir-ne-zaman-icilir) yazısında anlattık.
 - **Etiketi okuyun.** Şekerli aromalı yoğurtlar ile sade yoğurt aynı besin değerine sahip değildir. "Canlı kültür" ifadesi ve içerik listesi bilgi verir.
 - **Tuzu hesaba katın.** Turşuyu garnitür miktarında düşünmek, günlük tuz bütçesini zorlamaz.
 - **Yavaş ilerleyin.** Alışık olmayan bir bağırsak için büyük miktarlarla başlamak rahatsızlık yaratabilir.

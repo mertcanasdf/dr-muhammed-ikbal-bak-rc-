@@ -4021,6 +4021,27 @@
       "preparedAt": "2026-12-29T06:15:43.985Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-29T06:15:46.875Z"
+    },
+    {
+      "day": "2026-12-30",
+      "slug": "somon-dna-serum-zararlari",
+      "sourceArticleSha256": "c07c1587dca67fd6810ffd8c26b74d3e4d1a7a8bf8af7a1ab8bf6a54751a3ca5",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/somon-dna-serum-zararlari",
+        "htmlTitle": "Somon DNA Serum Zararları, Faydaları ve Kullanımı",
+        "metaDescription": "Somon DNA serum zararları neler, balık alerjisi olan sürebilir mi? PDRN serumun cilde ne kadar geçtiği, kanıtı, kullanım sırası ve 7–10 günlük deneme.",
+        "headline": "Somon DNA Serum Zararları: Kimler Sürmemeli, Nasıl Denenmeli?",
+        "datePublished": "2026-12-30",
+        "dateModified": "2026-12-30",
+        "wordCount": 1193,
+        "bodyTextSha256": "2bf4db5f91abc145e9d87cd002e0102c8f237ee8dcf387f2c889ba842b3ab84d",
+        "htmlSha256": "f1bfcbacfc4a51dea619dce40582621cf48e608bb2c8d1bd8c215ca387266f25"
+      },
+      "commit": "5a236f039bbcf0efc84290a5cfa2427bee9f1750",
+      "parent": "d611069b2f8defbccdf20bcee0d26681a70b329d",
+      "preparedAt": "2026-12-30T06:15:02.965Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-30T06:15:05.881Z"
     }
   ],
   "ctrChanges": [

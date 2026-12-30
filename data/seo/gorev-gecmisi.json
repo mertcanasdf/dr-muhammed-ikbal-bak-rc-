@@ -2985,5 +2985,37 @@
     "topic": "altın iğne+rejuran ilk seans ne zaman etkisini gösterir",
     "by": "codex",
     "durum": "atlandi"
+  },
+  {
+    "day": "2026-12-30",
+    "type": "sorgu-optimizasyonu",
+    "slug": "dermapen-faydalari-ve-zararlari",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-30",
+    "type": "sorgu-optimizasyonu",
+    "slug": "kefir-ne-zaman-icilir",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-30",
+    "type": "sorgu-optimizasyonu",
+    "slug": "yoga-nasil-yapilir-evde",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-30",
+    "type": "sorgu-optimizasyonu",
+    "slug": "melatonin-zararlari",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-30",
+    "type": "yeni-yazi",
+    "slug": "somon-dna-serum-zararlari",
+    "topic": "somon dna serum zararları",
+    "by": "codex",
+    "durum": "tamam"
   }
 ]

@@ -54,7 +54,7 @@ Uygulamadan sonra cilt önce enjeksiyonun kendisine tepki verir. [Gençlik aşı
 Kalıcı değildir. 2022 derlemesi, elde edilen görünümün korunması için birkaç ayda bir idame seansı gerektiği sonucuna varır. Süreyle ilgili en somut rakamlar 2024 derlemesindedir ve tek tek ürünlere aittir:
 
 - Gliserol içeren bir hyaluronik asit ürününde nem artışı, çoklu doz alanlarda 16 haftaya kadar, bir çalışmada son enjeksiyondan sonra 9 aya kadar izlenmiştir.
-- Polinükleotit (somon DNA) uygulamalarında Avrupa'daki kullanım, üç hafta arayla üç seanstan sonra etkinin genellikle 6–12 ay sürdüğünü bildirir.
+- Polinükleotit (somon DNA) uygulamalarında Avrupa'daki kullanım, üç hafta arayla üç seanstan sonra etkinin genellikle 6–12 ay sürdüğünü bildirir. Bu süre iğneli uygulama içindir; evde sürülen [somon DNA serumun etkisi ve zararları](/blog/somon-dna-serum-zararlari) ayrı değerlendirilir.
 
 Bunlar belirli ürünlerle yapılmış küçük çalışmaların sonuçlarıdır ve başka bir karışıma aktarılamaz. 2023 derlemesinin yazarları, incelenen çalışmaların hiçbirinde uzun dönem sonuçların bildirilmediğini açıkça belirtir. İçeriklerin nasıl çalıştığını [cilt mezoterapisi ve gençlik aşıları yazımızda](/blog/mezoterapi) anlattık.
 

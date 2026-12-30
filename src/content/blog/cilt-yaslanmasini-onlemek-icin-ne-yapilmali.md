@@ -107,7 +107,7 @@ Rutin uzun olmak zorunda değil. AAD'nin önerileri üç ilkede toplanabilir:
 
 Bu üç temelin üstüne eklenebilecek en güçlü kanıtlı adım retinoiddir. Mukherjee ve arkadaşlarının derlemesine göre fotoyaşlanmada en çok çalışılan retinoid tretinoindir; yüzlerce kişilik kontrollü çalışmalarda ince kırışıklık ve pürüzde düzelme 6 ayda, derideki yeni kollajen ise yaklaşık 12 ayda gösterilmiştir. Bedeli tahriştir: kuruluk, soyulma ve kızarıklık, retinolde ve retinalde tretinoine göre daha hafif seyreder. Tedavinin başında cilt güneşe daha duyarlı olabildiği için güneş koruması retinoidin ayrılmaz parçasıdır. Retinoidler gebelikte kullanılmaz. Türevler arasındaki farkı ve hangisinin reçeteli olduğunu [retinoid nedir](/blog/retinoid-nedir) yazısında tablo halinde bulabilirsiniz.
 
-C vitamini serumu, peptitler ya da kök hücre içerikli kremler sık önerilir; ama bunların hiçbiri güneş korumasının ya da retinoidin yerini tutacak kanıta sahip değildir.
+C vitamini serumu, peptitler ya da kök hücre içerikli kremler sık önerilir; ama bunların hiçbiri güneş korumasının ya da retinoidin yerini tutacak kanıta sahip değildir. Son dönemde yaygınlaşan [somon DNA serumunda](/blog/somon-dna-serum-zararlari) da durum aynı: sürülen ürünle yapılmış insan çalışması çok az.
 
 ## Mimikler ve uyku pozisyonu kırışıklık yapar mı?
 

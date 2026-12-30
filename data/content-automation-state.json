@@ -4040,8 +4040,36 @@
       "commit": "5a236f039bbcf0efc84290a5cfa2427bee9f1750",
       "parent": "d611069b2f8defbccdf20bcee0d26681a70b329d",
       "preparedAt": "2026-12-30T06:15:02.965Z",
+      "status": "live_verified",
+      "pushedAt": "2026-12-30T06:15:05.881Z",
+      "liveVerifiedAt": "2026-12-30T10:11:24.106Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
+    },
+    {
+      "day": "2026-12-30",
+      "slug": "prp-mezoterapi-nedir",
+      "sourceArticleSha256": "59f4659eb45410350a8c4ed0e8f82a3f75e7c33720fad22c54ada9a7a1a10843",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/prp-mezoterapi-nedir",
+        "htmlTitle": "PRP Mezoterapi Nedir? Farkı, Saçta ve Yüzde Etkisi",
+        "metaDescription": "PRP mezoterapi nedir, PRP ile mezoterapi farkı ne? İçerik, seans ve riskleri tabloda; saçta ve yüzde ikisini karşılaştıran çalışmaların sonucunu okuyun.",
+        "headline": "PRP Mezoterapi Nedir? PRP ile Mezoterapi Arasındaki Farklar",
+        "datePublished": "2026-12-30",
+        "dateModified": "2026-12-30",
+        "wordCount": 1172,
+        "bodyTextSha256": "300c4d2923391fba614c3be08f54da24b9f09485d429a0bba43b02e29edd6a93",
+        "htmlSha256": "aed348e77693b48281f74e3bddbd3f322dc2fc864fcd516188900d5cda460bc3"
+      },
+      "commit": "bc7097a793e097079461b5dea6a6d79298532780",
+      "parent": "5a236f039bbcf0efc84290a5cfa2427bee9f1750",
+      "preparedAt": "2026-12-30T10:11:07.072Z",
       "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-30T06:15:05.881Z"
+      "pushedAt": "2026-12-30T10:11:09.917Z"
     }
   ],
   "ctrChanges": [

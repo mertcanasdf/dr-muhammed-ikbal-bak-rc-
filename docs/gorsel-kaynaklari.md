@@ -46,3 +46,4 @@ Codex görsel üretemediği günlerde kullanıldı (`scripts/stok-kapak.mjs`). C
 | `generated/articles/gidi-lipoliz-zararlari.webp` | Zulfugar Karimov | https://unsplash.com/photos/2CRJLSURBzU |
 | `generated/articles/akne-bandi-ne-ise-yarar.webp` | Barbara Krysztofiak | https://unsplash.com/photos/SfkPaoE_i34 |
 | `generated/articles/somon-dna-serum-zararlari.webp` | Enecta | https://unsplash.com/photos/80wCkpt-IKE |
+| `generated/articles/prp-mezoterapi-nedir.webp` | Mufid Majnun | https://unsplash.com/photos/DE3tr7bP6IY |

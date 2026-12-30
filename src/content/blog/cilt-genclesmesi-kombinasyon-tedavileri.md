@@ -51,7 +51,7 @@ Dermatolojide eksozom tedavilerini inceleyen güncel derlemeler, akne izleri, uy
 * Ürünler standart değildir; bir ürünle elde edilen sonuç diğerine genellenemez.
 * Uzun vadeli güvenlik verisi yetersizdir.
 
-Bu nedenle kombinasyonun "tek başına uygulamalardan şu kadar daha etkili" olduğunu söylemek bugün için mümkün değildir.
+Bu nedenle kombinasyonun "tek başına uygulamalardan şu kadar daha etkili" olduğunu söylemek bugün için mümkün değildir. Benzer bir belirsizlik, plazma ile vitamin karışımlarının birlikte önerildiği [PRP mezoterapi](/blog/prp-mezoterapi-nedir) için de geçerli.
 
 ## Güvenlik ve Düzenleyici Durum
 

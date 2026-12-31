@@ -49,3 +49,4 @@ Codex görsel üretemediği günlerde kullanıldı (`scripts/stok-kapak.mjs`). C
 | `generated/articles/prp-mezoterapi-nedir.webp` | Mufid Majnun | https://unsplash.com/photos/DE3tr7bP6IY |
 | `generated/articles/botoks-nasil-bulundu.webp` | Kevin Woblick | https://unsplash.com/photos/HZa3qSwIu0k |
 | `generated/articles/kimyasal-peeling-etkisi-ne-zaman-baslar.webp` | Erinada Valpurgieva | https://unsplash.com/photos/l-PVWRPHfmc |
+| `generated/articles/vitiligo-olmayan-beyaz-lekeler-nedir.webp` | Alicia Christin Gerald | https://unsplash.com/photos/k79BRRmqRYA |

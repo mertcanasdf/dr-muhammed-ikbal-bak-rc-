@@ -1,19 +1,5 @@
 [
   {
-    "day": "2026-10-15",
-    "type": "yeni-yazi",
-    "slug": "sirkadiyen-ritim-ve-uyku",
-    "status": "completed",
-    "action": "improve",
-    "planEntryId": "day-05",
-    "commit": "eb7ea02e94a7872985b1e4fc4c061eff8ca03f00",
-    "publicationStatus": "live_verified",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-15\\research.json",
-    "beforeWords": 279,
-    "afterWords": 1013,
-    "completedAt": "2026-10-15T07:08:53.181Z"
-  },
-  {
     "day": "2026-10-16",
     "type": "yazi-genisletme",
     "slug": "d3-k2-birlikte-kullanilir-mi",
@@ -2996,6 +2982,14 @@
     "type": "yeni-yazi",
     "slug": "kimyasal-peeling-etkisi-ne-zaman-baslar",
     "topic": "kimyasal peeling etkisi ne zaman başlar",
+    "by": "codex",
+    "durum": "tamam"
+  },
+  {
+    "day": "2026-12-31",
+    "type": "yeni-yazi",
+    "slug": "vitiligo-olmayan-beyaz-lekeler-nedir",
+    "topic": "güneş lekesi vitiligo olmayan beyaz lekeler nedir",
     "by": "codex",
     "durum": "tamam"
   }

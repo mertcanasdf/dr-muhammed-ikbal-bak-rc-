@@ -100,7 +100,7 @@ Aşağıdaki tablo tanı koymaz; hangi sorunun sorulacağını gösterir.
 
 Demir eksikliğinin deri bulguları arasında sınırlı beyaz lekeler sayılmaz. Çocukların yanaklarında çıkan ve halk arasında "vitaminsizlik lekesi" denen soluk yamalar genellikle pitriyazis albadır. [DermNet](https://dermnetnz.org/topics/pityriasis-alba) nedeninin bilinmediğini, ortalama bir yılda kendiliğinden geçtiğini belirtir.
 
-Süt beyazı, keskin sınırlı lekelerde ise vitiligo düşünülür. 22 çalışmayı ve 1.448 vitiligo hastasını birleştiren bir [meta-analizde](https://pubmed.ncbi.nlm.nih.gov/30165163/) B12 düzeyi kontrollerden düşük bulundu, ama çalışmalar birbirinden çok farklıydı. Bu sonuç vitiligonun B12 eksikliğinden doğduğunu ya da takviyeyle geçeceğini göstermez.
+Süt beyazı, keskin sınırlı lekelerde ise vitiligo düşünülür. 22 çalışmayı ve 1.448 vitiligo hastasını birleştiren bir [meta-analizde](https://pubmed.ncbi.nlm.nih.gov/30165163/) B12 düzeyi kontrollerden düşük bulundu, ama çalışmalar birbirinden çok farklıydı. Bu sonuç vitiligonun B12 eksikliğinden doğduğunu ya da takviyeyle geçeceğini göstermez. Mantar, güneş ve egzama sonrası açılma gibi öteki olasılıkları [vitiligo olmayan beyaz lekeler nedir](/blog/vitiligo-olmayan-beyaz-lekeler-nedir) yazısında karşılaştırdık.
 
 ## Demir iğnesi ve serumu leke bırakır mı?
 

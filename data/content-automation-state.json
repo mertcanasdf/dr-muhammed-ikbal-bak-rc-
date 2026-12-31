@@ -4117,8 +4117,36 @@
       "commit": "b9709399644b466c8369b11c8ac7a18301c5e09e",
       "parent": "c5ca612a81a49a12904ec5f394871a72ab684936",
       "preparedAt": "2026-12-31T10:09:41.592Z",
+      "status": "live_verified",
+      "pushedAt": "2026-12-31T10:09:44.261Z",
+      "liveVerifiedAt": "2026-12-31T14:09:49.562Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "slug": "vitiligo-olmayan-beyaz-lekeler-nedir",
+      "sourceArticleSha256": "8a56d9f1c7d9577d5cca823b0590d9a1e6cb21266c2b3eeac0d497e2e9d26b12",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/vitiligo-olmayan-beyaz-lekeler-nedir",
+        "htmlTitle": "Vitiligo Olmayan Beyaz Lekeler Nedir, Geçer mi?",
+        "metaDescription": "Vitiligo olmayan beyaz lekeler nedir, geçer mi? Güneşe bağlı noktaları, mantarı ve egzama izini yerine, kepeğine ve sınırına göre tabloda ayırt edin.",
+        "headline": "Vitiligo Olmayan Beyaz Lekeler Nedir? Güneş, Mantar ve Diğer Nedenler",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "wordCount": 1217,
+        "bodyTextSha256": "7072d67c41649e1506e89a7bc23dda8e807588be5f99ef2519e19e70c45d6338",
+        "htmlSha256": "d6ea8c219838b082cb546713c2f763958b051f6afe22f972c40ca0f84caaff8c"
+      },
+      "commit": "1bb091e914fae39b855a9787e26b9a41161ab42a",
+      "parent": "b9709399644b466c8369b11c8ac7a18301c5e09e",
+      "preparedAt": "2026-12-31T14:09:33.159Z",
       "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-31T10:09:44.261Z"
+      "pushedAt": "2026-12-31T14:09:36.118Z"
     }
   ],
   "ctrChanges": [

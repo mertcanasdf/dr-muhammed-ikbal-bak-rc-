@@ -1,69 +1,5 @@
 [
   {
-    "day": "2026-10-09",
-    "type": "yazi-genisletme",
-    "slug": "kitap-okuma-ve-beyin",
-    "status": "completed",
-    "commit": "3487dc5984a0e955d9c10713823b909012b9bb3f",
-    "publicationStatus": "live_verified",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-09\\research.json",
-    "beforeWords": 271,
-    "afterWords": 988,
-    "completedAt": "2026-10-09T07:03:15.904Z"
-  },
-  {
-    "day": "2026-10-10",
-    "type": "yeni-yazi",
-    "slug": "ben-takibi-abcde-nedir",
-    "status": "completed",
-    "commit": "4457f8ceecc72142f8fc173c2f24806148d3a582",
-    "publicationStatus": "live_verified",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-10\\research.json",
-    "wordCount": 838,
-    "completedAt": "2026-10-10T07:12:29.999Z"
-  },
-  {
-    "day": "2026-10-11",
-    "type": "yazi-genisletme",
-    "slug": "dermal-dolgu-guvenligi",
-    "status": "completed",
-    "commit": "b460d759633c3d039939d5d498e9e714e9939683",
-    "publicationStatus": "live_verified",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-11\\research.json",
-    "beforeWords": 206,
-    "afterWords": 949,
-    "completedAt": "2026-10-11T07:05:50.736Z"
-  },
-  {
-    "day": "2026-10-12",
-    "type": "ctr-iyilestirme",
-    "slug": "omega-3-ne-ise-yarar",
-    "status": "completed",
-    "alsoExpand": true,
-    "commit": "8fcb4b05439869106a25ad36c9926eefc3fba81f",
-    "publicationStatus": "live_verified",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-12\\research.json",
-    "beforeWords": 309,
-    "afterWords": 961,
-    "seoChange": {
-      "before": {
-        "title": "Omega-3 Ne İşe Yarar? Besinler, Takviyeler ve Güvenlik",
-        "seoTitle": null,
-        "description": "ALA, EPA ve DHA arasındaki farklar, omega-3 kaynakları, takviye seçerken dikkat edilecekler ve kan sulandırıcı kullananlar için uyarılar.",
-        "wordCount": 309,
-        "readTime": "2 dk"
-      },
-      "after": {
-        "title": "Omega-3 Ne İşe Yarar? Besinler, Takviyeler ve Güvenlik",
-        "seoTitle": "Omega-3 Ne İşe Yarar? Faydaları, Besinler ve Etiket Okuma",
-        "description": "Omega-3 ne işe yarar? ALA, EPA ve DHA farkını, besin kaynaklarını, balık yağı etiketindeki miktarları ve takviye güvenliğini örneklerle öğrenin.",
-        "wordCount": 961,
-        "readTime": "5 dk"
-      }
-    },
-    "completedAt": "2026-10-12T07:18:11.323Z"
-  },
-  {
     "day": "2026-10-13",
     "type": "yeni-yazi",
     "slug": "kas-kutlesi-ve-yaslanma",
@@ -3039,6 +2975,38 @@
     "type": "yeni-yazi",
     "slug": "prp-mezoterapi-nedir",
     "topic": "prp mezoterapi nedir",
+    "by": "codex",
+    "durum": "tamam"
+  },
+  {
+    "day": "2026-12-31",
+    "type": "sorgu-optimizasyonu",
+    "slug": "mavi-led-isik-faydalari",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-31",
+    "type": "sorgu-optimizasyonu",
+    "slug": "su-tuketimi-nasil-olmali",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-31",
+    "type": "sorgu-optimizasyonu",
+    "slug": "sukran-pratigi-ve-dopamin",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-31",
+    "type": "sorgu-optimizasyonu",
+    "slug": "goz-alti-morlugu-ne-eksikligi",
+    "by": "claude"
+  },
+  {
+    "day": "2026-12-31",
+    "type": "yeni-yazi",
+    "slug": "botoks-nasil-bulundu",
+    "topic": "botoks nasıl bulundu",
     "by": "codex",
     "durum": "tamam"
   }

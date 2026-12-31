@@ -4070,6 +4070,27 @@
       "preparedAt": "2026-12-30T10:11:07.072Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-30T10:11:09.917Z"
+    },
+    {
+      "day": "2026-12-31",
+      "slug": "botoks-nasil-bulundu",
+      "sourceArticleSha256": "e1c46f1d2e24361de568eb0d550f397fb8aa5869b15e21305f8da9231aa3507a",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/botoks-nasil-bulundu",
+        "htmlTitle": "Botoks Nasıl Bulundu, Ne Zaman ve Kim Buldu?",
+        "metaDescription": "Botoks nasıl bulundu, ilk ne için kullanıldı? 1817'deki sosis zehirlenmesi raporlarından 1989 ve 2002 onaylarına uzanan süreci tarih tablosuyla okuyun.",
+        "headline": "Botoks Nasıl Bulundu? Sosis Zehirlenmesinden Kırışıklığa 200 Yıl",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "wordCount": 1041,
+        "bodyTextSha256": "d0bf194811e79ffeedd4b633c6c172ffe0518d7c62660422bf36265dd006bd6d",
+        "htmlSha256": "21f532e0c792048c2fdbf3f8a01028d00d37177db9e17af24ada032c02500473"
+      },
+      "commit": "c5ca612a81a49a12904ec5f394871a72ab684936",
+      "parent": "66cf9c34dac6792142e02501e66196d1dc3c4059",
+      "preparedAt": "2026-12-31T06:14:29.293Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2026-12-31T06:14:31.932Z"
     }
   ],
   "ctrChanges": [

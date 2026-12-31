@@ -31,7 +31,7 @@ Medikal estetiğin en bilinen ve en yaygın olarak uygulanan işlemlerinden biri
 
 ## Botoksun Nöromüsküler Etki Mekanizması
 
-Botoks, *Clostridium botulinum* bakterisinden laboratuvar koşullarında elde edilen saflaştırılmış tıbbi bir proteindir. Çalışma mekanizması tamamen biyolojiktir:
+Botoks, *Clostridium botulinum* bakterisinden laboratuvar koşullarında elde edilen saflaştırılmış tıbbi bir proteindir. Bir gıda zehrinin nasıl ilaca dönüştüğünü [botoks nasıl bulundu](/blog/botoks-nasil-bulundu) yazısında anlattık. Çalışma mekanizması tamamen biyolojiktir:
 1. Sinir uçlarından kaslara kasılma emri götüren **Asetilkolin** adı verilen nörotransmitterin salınımını geçici olarak bloke eder.
 2. Bu sayede kas kasılması hafifletilir veya geçici olarak durdurulur.
 3. Kasın üzerindeki cilt daha az kırışır ve kasılmaya bağlı dinamik çizgiler yumuşar.

@@ -31,7 +31,7 @@ Botoks sonrası en önemli iki kural, uygulama bölgesini 24 saat boyunca ovmama
 
 ## Botoks sonrası ilk 24 saatte nelere dikkat edilir?
 
-Botulinum toksini, sinirden kasa giden kasılma sinyalini geçici olarak azaltır. İlk saatlerde ilacın uygulandığı kasta kalması istenir; bu yüzden ilk gün yapılan şeylerin çoğu "bölgeyi rahat bırakmak" üzerine kuruludur.
+Botulinum toksini, sinirden kasa giden kasılma sinyalini geçici olarak azaltır; [ilk kez şaşılık tedavisinde](/blog/botoks-nasil-bulundu) kullanılmasının nedeni de budur. İlk saatlerde ilacın uygulandığı kasta kalması istenir; bu yüzden ilk gün yapılan şeylerin çoğu "bölgeyi rahat bırakmak" üzerine kuruludur.
 
 | Konu | Genel yaklaşım | Neden? |
 | --- | --- | --- |

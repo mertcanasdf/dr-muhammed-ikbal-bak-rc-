@@ -106,6 +106,8 @@ B12'yi ayıran, sinir sistemi bulgularıdır:
 - Hafif çökkünlük ve kaygıdan kafa karışıklığına uzanan ruhsal değişiklikler
 - İdrar tutamama
 
+Görme sorunları da NHS'nin belirti listesinde yer alır; bunun nasıl bir tablo olduğunu ve göz altı morluğuyla karıştırılmasını [göz altı morluğu ne eksikliği](/blog/goz-alti-morlugu-ne-eksikligi) yazısında ele aldık.
+
 NHS, tedavi edilmeyen eksiklikte bazı sorunların kalıcı olabileceğini ve sürenin uzamasıyla bu riskin arttığını vurgular. Dolayısıyla uyuşma, karıncalanma ya da denge sorunu haftalardır sürüyorsa "biraz daha et yiyeyim, geçer" diye beklenecek bir tablo değildir; tanı kan testiyle konur. Harvard, yalnızca kandaki B12 düzeyinin her zaman yeterli olmadığını, metilmalonik asit ve homosistein ölçümlerinin daha iyi gösterge olduğunu belirtir.
 
 ## Fazla B12 zararlı mı?

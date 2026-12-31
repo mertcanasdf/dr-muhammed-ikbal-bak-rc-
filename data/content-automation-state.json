@@ -4551,6 +4551,91 @@
         "description": "Yaşlılarda denge egzersizleri evde nasıl yapılır? Dengeyi geliştiren 6 egzersizi kolaydan zora sırasıyla, tekrar sayıları ve güvenlik kurallarıyla görün."
       },
       "compareAfter": "2027-01-16"
+    },
+    {
+      "day": "2026-12-31",
+      "slug": "mavi-led-isik-faydalari",
+      "taskType": "sorgu-optimizasyonu",
+      "queries": [
+        "mavi led ışık faydaları",
+        "cilt bakımında mavi ışık ne işe yarar",
+        "mavi ışığın faydaları"
+      ],
+      "before": {
+        "title": "Mavi LED Işık Faydaları: Cilde Etkisi, Sınırları ve Göz Güvenliği",
+        "seoTitle": "Mavi LED Işık Faydaları: Cilde Ne Yapar, Ne Yapmaz?",
+        "description": "Mavi LED ışığın cilde faydaları neler? Sivilcedeki etkisini, işe yaramadığı durumları, ev cihazı ile klinik farkını ve gözü korumanın önemini öğrenin."
+      },
+      "after": {
+        "title": "Mavi LED Işık Faydaları: Cilde Etkisi, Sınırları ve Göz Güvenliği",
+        "seoTitle": "Mavi LED Işık Faydaları: Mavi Işık Cilde Ne İşe Yarar?",
+        "description": "Mavi LED ışık cilt bakımında ne işe yarar? Sivilce, yağlanma, leke ve kırışıklıkta kanıt tablosu; kimlerin kaçınması gerektiği ve göz güvenliği."
+      },
+      "compareAfter": "2027-01-21"
+    },
+    {
+      "day": "2026-12-31",
+      "slug": "su-tuketimi-nasil-olmali",
+      "taskType": "sorgu-optimizasyonu",
+      "queries": [
+        "günlük su tüketimi ne kadar olmalı",
+        "günlük su tüketimi nasıl olmalı",
+        "su tüketimi nasıl olmalı",
+        "doğru su tüketimi nasıl olmalı"
+      ],
+      "before": {
+        "title": "Su Tüketimi Nasıl Olmalı? Günlük Miktar ve Doğru Alışkanlıklar",
+        "seoTitle": "Su Tüketimi Nasıl Olmalı? Günlük Miktar ve Doğru İçme Düzeni",
+        "description": "Günlük su tüketimi nasıl olmalı? Yaşa göre litre tablosu, suyu güne nasıl yayacağınız, kaç saatte bir içileceği, idrar rengi takibi ve fazla suyun riski."
+      },
+      "after": {
+        "title": "Su Tüketimi Nasıl Olmalı? Günlük Miktar ve Doğru Alışkanlıklar",
+        "seoTitle": "Günlük Su Tüketimi Ne Kadar, Nasıl Olmalı? Kilo Tablosu",
+        "description": "Günlük su tüketimi ne kadar ve nasıl olmalı? Yaşa ve kiloya göre litre tabloları, bardak karşılığı, suyu güne yayma düzeni ve fazla suyun riski."
+      },
+      "compareAfter": "2027-01-21"
+    },
+    {
+      "day": "2026-12-31",
+      "slug": "sukran-pratigi-ve-dopamin",
+      "taskType": "sorgu-optimizasyonu",
+      "queries": [
+        "ruh hali ne demek",
+        "ruh halim ne demek"
+      ],
+      "before": {
+        "title": "Şükran Pratiği Beyni ve Ruh Hâlini Nasıl Etkiler?",
+        "seoTitle": "Ruh Hali Ne Demek? Anlamı, Duygudan Farkı, Neden Değişir",
+        "description": "Ruh hali ne demek? Saatler ya da günler süren genel duygu zemini. İngilizcesi, duygudan farkı, neden değiştiği ve neyin iyi geldiği tek sayfada."
+      },
+      "after": {
+        "title": "Ruh Hali Ne Demek? Şükran Pratiği Ruh Hâlini Nasıl Etkiler?",
+        "seoTitle": "Ruh Hali Ne Demek? Anlamı, Örnek Cümleler, İngilizcesi",
+        "description": "Ruh hali ne demek, \"ruh halim\" ne anlatır? Kısa tanımı, örnek cümleler, İngilizcesi, duygudan farkı ve neden değiştiği; iyi gelen alışkanlıklarla."
+      },
+      "compareAfter": "2027-01-21"
+    },
+    {
+      "day": "2026-12-31",
+      "slug": "goz-alti-morlugu-ne-eksikligi",
+      "taskType": "sorgu-optimizasyonu",
+      "queries": [
+        "göz altı torbası hangi vitamin eksikliği",
+        "b12 eksikliği göze vurur mu",
+        "demir eksikliği göz altı morluğu yapar mı",
+        "göz altı morluğu ne eksikliği"
+      ],
+      "before": {
+        "title": "Göz Altı Morluğu Ne Eksikliği? Demir, B12 ve D Vitamini Ayrımı",
+        "seoTitle": "Göz Altı Morluğu Hangi Vitamin Eksikliği? Kanıt Tablosu",
+        "description": "Göz altı morluğu demir, B12 ya da D vitamini eksikliğinden mi? Her eksikliğin kanıtını tabloda gördükten sonra morluğun rengine göre olası nedeni okuyun."
+      },
+      "after": {
+        "title": "Göz Altı Morluğu Ne Eksikliği? Demir, B12 ve D Vitamini Ayrımı",
+        "seoTitle": "Göz Altı Morluğu ve Torbası Hangi Vitamin Eksikliği?",
+        "description": "Göz altı morluğu ve torbası hangi vitamin eksikliğinden olur? Demir, ferritin, B12 ve D vitamini için kanıt tablosu; B12 eksikliği göze vurur mu?"
+      },
+      "compareAfter": "2027-01-21"
     }
   ]
 }

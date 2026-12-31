@@ -1,12 +1,12 @@
 ---
 title: "Göz Altı Morluğu Ne Eksikliği? Demir, B12 ve D Vitamini Ayrımı"
-seoTitle: "Göz Altı Morluğu Hangi Vitamin Eksikliği? Kanıt Tablosu"
+seoTitle: "Göz Altı Morluğu ve Torbası Hangi Vitamin Eksikliği?"
 date: 2026-10-27
-updated: 2026-12-01
-description: "Göz altı morluğu demir, B12 ya da D vitamini eksikliğinden mi? Her eksikliğin kanıtını tabloda gördükten sonra morluğun rengine göre olası nedeni okuyun."
+updated: 2026-12-31
+description: "Göz altı morluğu ve torbası hangi vitamin eksikliğinden olur? Demir, ferritin, B12 ve D vitamini için kanıt tablosu; B12 eksikliği göze vurur mu?"
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/goz-alti-morlugu-ne-eksikligi.webp"
-readTime: "7 dk"
+readTime: "8 dk"
 takeaways:
   - "Göz altı morluğunun en sık nedenleri kalıtım, ince deri altında görünen damarlar, alerji ve egzamaya bağlı lekelenme ile yaşla oluşan çukurluktur; vitamin eksikliği bunların arasında küçük bir paya sahiptir."
   - "Eksiklikler arasında en çok incelenenler kansızlık ve B12 eksikliğidir; çalışmalar küçüktür ve kontrol grubu olmadığı için morluğun nedeni olduklarını kanıtlamaz."
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/magnezyum-eksikligi.webp"
 ---
 
-Göz altı morluğu çoğu zaman bir vitamin ya da mineral eksikliğinden kaynaklanmaz. En sık nedenler aileden gelen yatkınlık, ince göz altı derisinden görünen damarlar, alerji ya da egzamadan sonra kalan lekelenme ve yaşla belirginleşen çukurluktur. Eksiklikler arasında bağlantısı en çok araştırılanlar **demir eksikliğine bağlı kansızlık** ve **B12 vitamini eksikliğidir**; ama bu ilişki küçük çalışmalara dayanır ve morluğun tek açıklaması olarak görülmemelidir.
+Göz altı morluğu çoğu zaman bir vitamin ya da mineral eksikliğinden kaynaklanmaz. En sık nedenler aileden gelen yatkınlık, ince göz altı derisinden görünen damarlar, alerji ya da egzamadan sonra kalan lekelenme ve yaşla belirginleşen çukurluktur. Eksiklikler arasında bağlantısı en çok araştırılanlar **demir eksikliğine bağlı kansızlık** ve **B12 vitamini eksikliğidir**; ama bu ilişki küçük çalışmalara dayanır ve morluğun tek açıklaması olarak görülmemelidir. **Göz altı torbası** için ise bilinen bir vitamin eksikliği yoktur; şişlik daha çok yaşla gevşeyen doku, yağ yastıkçığı ve sıvı birikimiyle oluşur.
 
 "Hangi vitamin eksikliği?" diye sormak doğal, çünkü bir tahlille çözülecek bir neden bulmak rahatlatıcıdır. Ama morluğun rengi çoğu zaman tahlilden daha çok ipucu verir: kahverengi, mor ve gölge tipi halkaların nedenleri farklıdır. Her eksikliğin kanıtı tek tek, renk ayrımı ise ardından geliyor.
 
@@ -60,6 +60,16 @@ Ferritin vücuttaki demir deposunu gösterir. Ferritin düşük ama hemoglobin n
 ### B12 eksikliği göz altı morluğu yapar mı?
 
 Yukarıdaki 50 kişilik çalışmanın yazarları B12 eksikliği ile göz çevresi koyulaşması arasında bir ilişki olabileceğini öne sürer, ancak bunun daha büyük çalışmalarla doğrulanması gerektiğini de söyler. Çalışmada B12'si düşük 6 kişiden yalnızca 2'si kansızdı; yani bu ilişki kansızlık yoluyla açıklanamıyor. Yine de bu bulgu, morluğu olan herkeste B12 aranması gerektiği anlamına gelmez.
+
+### B12 eksikliği göze vurur mu?
+
+Evet, vurabilir; ama göz altının renginden çok görmeyi etkileyerek. [NHS](https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/symptoms/) görme sorunlarını B12 ve folat eksikliği kansızlığının belirtileri arasında sayar. Uzun süren eksiklik, seyrek olarak görme sinirini etkileyebilir. [Amerikan Oftalmoloji Akademisi'nin EyeWiki sayfası](https://eyewiki.org/Nutritional_Optic_Neuropathy) bu tabloyu şöyle tarif eder:
+
+- İki gözde birden, ağrısız ve yavaş ilerleyen görme azalması
+- Renklerin soluk ya da farklı algılanması
+- Görme alanının ortasına yakın bulanık ya da karanlık bir bölge
+
+Obezite cerrahisi geçirenler ile hayvansal gıdayı tümüyle bırakıp takviye almayanlar daha çok risk altındadır. Görme, tedaviyle düzelebilir ama gecikme iyileşme şansını azaltır; bu nedenle böyle bir değişiklik göz muayenesi ve kan tahlili gerektirir. Ani görme kaybı ise acildir. B12'nin hangi besinlerden alındığını [B12 vitamini yazısında](/blog/b12-vitamini-nedir-hangi-besinlerde-bulunur) bulabilirsiniz.
 
 ### D vitamini eksikliği göz altı morluğu yapar mı?
 
@@ -149,7 +159,7 @@ Tahlilde gerçek bir eksiklik varsa ve morluk ona bağlıysa düzelme görülebi
 
 ### Su içmek göz altı morluğuna iyi gelir mi?
 
-Sıvı eksikliğinde göz altı daha mat ve çökük görünebilir. Yeterli sıvı almak bu etkiyi azaltır, ama kalıtsal ya da pigmentli morluğu gidermez.
+Sıvı eksikliğinde göz altı daha mat ve çökük görünebilir. Yeterli sıvı almak bu etkiyi azaltır, ama kalıtsal ya da pigmentli morluğu gidermez. Yaşa ve kiloya göre ne kadarının yeterli olduğunu [günlük su tüketimi yazısındaki](/blog/su-tuketimi-nasil-olmali) tablolarda görebilirsiniz.
 
 ## Kaynaklar
 
@@ -159,4 +169,6 @@ Sıvı eksikliğinde göz altı daha mat ve çökük görünebilir. Yeterli sıv
 - [Cleveland Clinic: Dark Circles Under Eyes](https://my.clevelandclinic.org/health/symptoms/23128-dark-circles-under-eyes)
 - [Cleveland Clinic: Allergic Shiners](https://my.clevelandclinic.org/health/diseases/allergic-shiners)
 - [NHS: Iron deficiency anaemia](https://www.nhs.uk/conditions/iron-deficiency-anaemia/)
+- [NHS: Vitamin B12 or folate deficiency anaemia, symptoms](https://www.nhs.uk/conditions/vitamin-b12-or-folate-deficiency-anaemia/symptoms/)
+- [EyeWiki (American Academy of Ophthalmology): Nutritional Optic Neuropathy](https://eyewiki.org/Nutritional_Optic_Neuropathy)
 - [Mayo Clinic: Bags under eyes, symptoms and causes](https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/symptoms-causes/syc-20369927)

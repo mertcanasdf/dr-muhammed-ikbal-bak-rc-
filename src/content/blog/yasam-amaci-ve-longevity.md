@@ -17,7 +17,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/sosyal-baglanti-ve-uzun-omur.webp"
   - slug: "sukran-pratigi-ve-dopamin"
     category: "Zihin & Sosyal Yaşam"
-    title: "Şükran Pratiği Beyni ve Ruh Hâlini Nasıl Etkiler?"
+    title: "Ruh Hali Ne Demek? Şükran Pratiği Ruh Hâlini Nasıl Etkiler?"
     image: "/assets/images/generated/articles/sukran-pratigi-ve-dopamin.webp"
   - slug: "mavi-bolge-diyeti"
     category: "Beslenme"

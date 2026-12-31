@@ -1,9 +1,9 @@
 ---
 title: "Su Tüketimi Nasıl Olmalı? Günlük Miktar ve Doğru Alışkanlıklar"
-seoTitle: "Su Tüketimi Nasıl Olmalı? Günlük Miktar ve Doğru İçme Düzeni"
+seoTitle: "Günlük Su Tüketimi Ne Kadar, Nasıl Olmalı? Kilo Tablosu"
 date: 2026-11-01
-updated: 2026-12-01
-description: "Günlük su tüketimi nasıl olmalı? Yaşa göre litre tablosu, suyu güne nasıl yayacağınız, kaç saatte bir içileceği, idrar rengi takibi ve fazla suyun riski."
+updated: 2026-12-31
+description: "Günlük su tüketimi ne kadar ve nasıl olmalı? Yaşa ve kiloya göre litre tabloları, bardak karşılığı, suyu güne yayma düzeni ve fazla suyun riski."
 category: "Beslenme"
 image: "/assets/images/generated/articles/su-tuketimi-nasil-olmali.webp"
 readTime: "8 dk"
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/egzersiz-sonrasi-toparlanma.webp"
 ---
 
-Sağlıklı bir yetişkinde su tüketimi, gün boyunca dağıtılmış ve susuzluğu beklemeden yapılan düzenli içmelerle olmalıdır. Avrupa Gıda Güvenliği Otoritesi (EFSA), ılıman havada ve orta düzey hareketle kadınlar için günde yaklaşık **2 litre**, erkekler için **2,5 litre** toplam suyu yeterli kabul eder; bu miktarın yaklaşık %20'si çorba, sebze, meyve ve yoğurt gibi yiyeceklerden gelir. Yani içecek olarak hedef kadınlarda kabaca 1,6 litre, erkeklerde 2 litre civarındadır; sıcak, egzersiz, hamilelik ve hastalık bu sayıyı değiştirir.
+Günlük su tüketimi sağlıklı yetişkin kadınlarda içeceklerden yaklaşık **1,6 litre (8 bardak)**, erkeklerde **2 litre (10 bardak)** olmalı ve gün boyuna yayılmalıdır. Bu sayılar Avrupa Gıda Güvenliği Otoritesi'nin (EFSA) ılıman hava ve orta düzey hareket için verdiği 2 ve 2,5 litrelik toplam sudan gelir; aradaki yaklaşık %20'yi çorba, sebze, meyve ve yoğurt gibi yiyecekler karşılar. Sıcak, egzersiz, hamilelik ve hastalık ihtiyacı değiştirir. (Bardak: 200 ml.)
 
 "Günde 8 bardak" ya da "2,5 litre" gibi tek bir rakam herkes için doğru değildir. Aşağıda önce yaş gruplarına göre referans değerler, sonra kendi gününüzü nasıl okuyacağınız ve dikkat edilmesi gereken durumlar var.
 
@@ -52,9 +52,20 @@ ABD değerleri daha yüksektir (yetişkin kadın 2,7, erkek 3,7 litre toplam su)
 
 İngiltere'nin sağlık hizmeti [NHS ise pratik bir dille](https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/) günde **6–8 bardak sıvıyı** hedef gösterir. Türkiye'de Sağlık Bakanlığına bağlı [Koşuyolu Eğitim ve Araştırma Hastanesinin bilgilendirmesi](https://kosuyolueah.saglik.gov.tr/TR-732592/sagliginiz-icin-su-icin.html) sağlıklı yetişkin için 2,5–3 litre (8–10 bardak) aralığını verir ve iklim, hareket, yaş ve cinsiyetin bu miktarı değiştirdiğini belirtir.
 
-## Günlük su tüketimi nasıl hesaplanır?
+## Kiloya göre günlük su tüketimi nasıl hesaplanır?
 
-Resmi rehberler kilo başına bir formül vermez. Türkçe sitelerde sık görülen "kilo başına 30–35 ml" hesabı kaba bir kontroldür: 60 kg bir kişi için yaklaşık 1,8–2,1 litre, 80 kg için 2,4–2,8 litre eder. Bu sonuçlar EFSA tablosuyla aşağı yukarı örtüşür, ama yüksek kiloda gereğinden büyük sayılar çıkarabilir. Popkin'in derlemesi de ihtiyacı kilodan çok **harcanan enerjiyle** ilişkilendirmeyi önerir: daha hareketli ve daha çok yiyen kişi daha fazla suya ihtiyaç duyar.
+Yukarıda andığımız resmi rehberler kilo başına bir formül vermez. Türkçe sitelerde sık görülen "kilo başına 30–35 ml" hesabı kaba bir kontroldür. Sonuçları şöyle:
+
+| Kilo | 30 ml/kg | 35 ml/kg |
+|---|---|---|
+| 50 kg | 1,5 litre | 1,75 litre |
+| 60 kg | 1,8 litre | 2,1 litre |
+| 70 kg | 2,1 litre | 2,45 litre |
+| 80 kg | 2,4 litre | 2,8 litre |
+| 90 kg | 2,7 litre | 3,15 litre |
+| 100 kg | 3 litre | 3,5 litre |
+
+50–70 kilo aralığında bu sonuçlar EFSA tablosuyla aşağı yukarı örtüşür. Kilo arttıkça formül gereğinden büyük sayılar çıkarabilir; bu yüzden tablonun alt satırlarını hedef değil, üst sınıra yakın bir tahmin gibi okuyun. Popkin'in derlemesi de ihtiyacı kilodan çok **harcanan enerjiyle** ilişkilendirmeyi önerir: daha hareketli ve daha çok yiyen kişi daha fazla suya ihtiyaç duyar.
 
 Kendi gününüzü kontrol etmek için rakamdan daha kullanışlı üç işaret var:
 

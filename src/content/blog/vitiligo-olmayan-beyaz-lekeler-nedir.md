@@ -48,7 +48,7 @@ Tablo bir ön eleme sağlar, tanı koymaz. Aynı kişide iki durum birlikte bulu
 
 Güneş lekesi denince akla kahverengi leke gelir, ama yıllar içinde biriken güneş beyaz noktalarla da ilişkilidir. Tıptaki adı **idiyopatik guttat hipomelanoz**: "nedeni tam bilinmeyen, damla biçiminde renk azlığı".
 
-[DermNet'e göre](https://dermnetnz.org/topics/idiopathic-guttate-hypomelanosis) noktalar genellikle 2–5 mm'dir, nadiren 1,5 cm'yi bulur. 40 yaşın üstündekilerin %50–80'inde görülür; çocuk ve gençlerde seyrektir. Kaşınmaz, ağrımaz. Yaşla birlikte sayısı artabilir, tek tek noktalar da yavaşça büyüyebilir.
+[DermNet'e göre](https://dermnetnz.org/topics/idiopathic-guttate-hypomelanosis) noktalar genellikle 2–5 mm'dir, nadiren 1,5 cm'yi bulur. Yaşla sıklaşır, 81–90 yaş arasında %90'a ulaşır; çocuk ve gençlerde seyrektir. Kaşınmaz, ağrımaz. Yaşla birlikte sayısı artabilir, tek tek noktalar da yavaşça büyüyebilir.
 
 Tek suçlu güneş değildir. [Bir derleme](https://pubmed.ncbi.nlm.nih.gov/27206417/) yaşlanma, ultraviyole ışığı, küçük travmalar ve genetik yatkınlığı birlikte sayar, kesin mekanizmanın hâlâ tartışmalı olduğunu yazar.
 

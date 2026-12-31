@@ -48,3 +48,4 @@ Codex görsel üretemediği günlerde kullanıldı (`scripts/stok-kapak.mjs`). C
 | `generated/articles/somon-dna-serum-zararlari.webp` | Enecta | https://unsplash.com/photos/80wCkpt-IKE |
 | `generated/articles/prp-mezoterapi-nedir.webp` | Mufid Majnun | https://unsplash.com/photos/DE3tr7bP6IY |
 | `generated/articles/botoks-nasil-bulundu.webp` | Kevin Woblick | https://unsplash.com/photos/HZa3qSwIu0k |
+| `generated/articles/kimyasal-peeling-etkisi-ne-zaman-baslar.webp` | Erinada Valpurgieva | https://unsplash.com/photos/l-PVWRPHfmc |

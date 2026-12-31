@@ -4089,8 +4089,36 @@
       "commit": "c5ca612a81a49a12904ec5f394871a72ab684936",
       "parent": "66cf9c34dac6792142e02501e66196d1dc3c4059",
       "preparedAt": "2026-12-31T06:14:29.293Z",
+      "status": "live_verified",
+      "pushedAt": "2026-12-31T06:14:31.932Z",
+      "liveVerifiedAt": "2026-12-31T10:09:59.300Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
+    },
+    {
+      "day": "2026-12-31",
+      "slug": "kimyasal-peeling-etkisi-ne-zaman-baslar",
+      "sourceArticleSha256": "03230a5d353b7b5a4895b9490e323e941e5be7c804f818ffdb5d95363ab6111a",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/kimyasal-peeling-etkisi-ne-zaman-baslar",
+        "htmlTitle": "Kimyasal Peeling Etkisi Ne Zaman Başlar? Kaç Seansta",
+        "metaDescription": "Kimyasal peeling etkisi ne zaman başlar, kaç seansta belli olur? Sivilce, leke, melazma ve ince çizgide çalışmaların ölçtüğü süreleri tabloda görün.",
+        "headline": "Kimyasal Peeling Etkisi Ne Zaman Başlar? Sivilce, Leke ve İnce Çizgide Süreler",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "wordCount": 1068,
+        "bodyTextSha256": "0be057a7be01758e67a413974035b25f556e74568716643049cc849f645da1c9",
+        "htmlSha256": "e9821cf03d0f1c6e35ca5c759077b476a02e749c7b40fcccaeef58e97e0f954c"
+      },
+      "commit": "b9709399644b466c8369b11c8ac7a18301c5e09e",
+      "parent": "c5ca612a81a49a12904ec5f394871a72ab684936",
+      "preparedAt": "2026-12-31T10:09:41.592Z",
       "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-31T06:14:31.932Z"
+      "pushedAt": "2026-12-31T10:09:44.261Z"
     }
   ],
   "ctrChanges": [

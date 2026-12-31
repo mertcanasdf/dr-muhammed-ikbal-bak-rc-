@@ -141,7 +141,7 @@ DermNet, sorunların erken bildirildiğinde daha kolay yönetildiğini vurgular.
 
 ### Kimyasal peeling kaç seansta etki eder?
 
-Yüzeysel peelingde ilk seans beklentinin altında kalabilir; DermNet belirgin iyileşmenin tekrarlanan seanslardan sonra görüldüğünü yazar. AAD bu peelinglerin çoğunlukla 2–5 hafta arayla 3–5 kez yapıldığını belirtir. Orta ve derin peelinglerde değişim tek seansta daha belirgindir, karşılığında iyileşme süresi uzar.
+Yüzeysel peelingde ilk seans beklentinin altında kalabilir; DermNet belirgin iyileşmenin tekrarlanan seanslardan sonra görüldüğünü yazar. AAD bu peelinglerin çoğunlukla 2–5 hafta arayla 3–5 kez yapıldığını belirtir. Orta ve derin peelinglerde değişim tek seansta daha belirgindir, karşılığında iyileşme süresi uzar. Sivilce, leke ve ince çizgide farkın kaçıncı haftada ölçüldüğünü [kimyasal peeling etkisi ne zaman başlar](/blog/kimyasal-peeling-etkisi-ne-zaman-baslar) yazısında karşılaştırdık.
 
 ### Kimyasal peeling acıtır mı?
 

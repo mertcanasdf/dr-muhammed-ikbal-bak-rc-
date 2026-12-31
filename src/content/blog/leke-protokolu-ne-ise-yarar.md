@@ -82,7 +82,7 @@ Daha geniş bir [kanıt derlemesi](https://pubmed.ncbi.nlm.nih.gov/31802394/) (1
 
 ## Leke protokolü kaç günde soyulur?
 
-Soyulma yalnızca pakette peeling varsa beklenir ve derinliğe göre değişir. Yüzeysel peelingde kızarıklık ve pullanma çoğunlukla 1–7 günde, orta derinliktekinde 7–14 günde toparlanır; derinliklerin karşılaştırması [kimyasal peeling nedir](/blog/kimyasal-peeling-nedir) yazısındadır.
+Soyulma yalnızca pakette peeling varsa beklenir ve derinliğe göre değişir. Yüzeysel peelingde kızarıklık ve pullanma çoğunlukla 1–7 günde, orta derinliktekinde 7–14 günde toparlanır; derinliklerin karşılaştırması [kimyasal peeling nedir](/blog/kimyasal-peeling-nedir) yazısındadır. Soyulmanın bitmesi lekenin açıldığı anlamına gelmez; [peelingin lekede etkisinin ne zaman başladığı](/blog/kimyasal-peeling-etkisi-ne-zaman-baslar) leke türüne göre değişir.
 
 Çok soyulmak daha çok leke gitti anlamına gelmez. Fazla tahriş, pigment hücrelerini uyararak yeni koyuluk yaratabilir. Hiç soyulmamak da başarısızlık sayılmaz, çünkü pigment üretimini yavaşlatan kremler cildi soymadan çalışır.
 

@@ -1,12 +1,12 @@
 ---
-title: "Akdeniz Diyeti Nedir? Besinler ve Günlük Sofra Rehberi"
-seoTitle: "Akdeniz Diyeti Nedir? Besinler ve Günlük Sofra Rehberi"
+title: "Akdeniz Diyeti Nedir? Besin Listesi, Porsiyonlar ve 7 Günlük Örnek"
+seoTitle: "Akdeniz Diyeti Nedir? Besin Listesi ve 7 Günlük Örnek"
 date: 2026-10-24
-updated: 2026-11-29
-description: "Akdeniz diyeti nedir, nasıl yapılır? Besin gruplarını, Türk mutfağından öğün fikirlerini ve kalp sağlığı araştırmalarının sınırlarını birlikte öğrenin."
+updated: 2027-01-01
+description: "Akdeniz diyeti nedir, nasıl yapılır? Günlük ve haftalık porsiyon tablosunu, Türk mutfağından 7 günlük örnek listeyi ve araştırmaların bulgularını görün."
 category: "Beslenme"
 image: "/assets/images/generated/articles/akdeniz-diyeti-nedir.webp"
-readTime: "6 dk"
+readTime: "9 dk"
 takeaways:
   - "Akdeniz diyeti tek bir menü değil; bitkisel besinleri öne çıkaran, bölgelere göre değişebilen bir beslenme örüntüsüdür."
   - "Türk mutfağındaki baklagiller, bulgur ve mevsim sebzeleriyle uygulanabilir öğün fikirleri oluşturulabilir."
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/mavi-bolge-diyeti.webp"
 ---
 
-**Akdeniz diyeti**, sebze, meyve, baklagil, tam tahıl ve zeytinyağını öne çıkaran; balık, süt ürünleri ve diğer besinlerin de yer alabildiği bir beslenme düzenidir. Akdeniz çevresindeki geleneksel mutfaklardan esinlenir, ancak herkesin izlemesi gereken tek bir menüsü yoktur. Uygulamanın temeli, belirli bir ürünü satın almak veya kısa sürede kilo vermek yerine günlük besin seçimlerinin bütününü düzenlemektir.
+**Akdeniz diyeti nedir?** Her gün sebze, meyve, tam tahıl ve zeytinyağı; haftada birkaç kez baklagil, balık ve kuruyemiş yenen; kırmızı etin, şekerin ve işlenmiş gıdanın azaltıldığı bir beslenme düzenidir. Akdeniz çevresindeki geleneksel mutfaklardan gelir. Kısa süreli bir zayıflama kürü ya da tek bir menü değildir; aşağıda haftalık porsiyonlar ve Türk mutfağından 7 günlük bir örnek var.
 
 ## Akdeniz tipi beslenmede sofraya neler gelir?
 
@@ -45,6 +45,25 @@ Temel grupları mutfakta karşılığını bulacak şekilde düşünmek mümkün
 
 Bu tablo bir porsiyon listesi veya herkes için yeterli günlük menü değildir. Aynı besin adı farklı tariflerde farklı miktarda yağ, tuz ve enerjiyle hazırlanabilir. Örneğin nohut yemeği ile içinde az nohut bulunan bir salatayı yalnız isimlerinden eşdeğer saymak mümkün değildir.
 
+## Günde ve haftada ne kadar? Porsiyon tablosu
+
+[Cleveland Clinic'in rehberi](https://my.clevelandclinic.org/health/articles/16037-mediterranean-diet) genel hedefleri şöyle veriyor. Bir "cup" yaklaşık bir su bardağıdır:
+
+| Besin | Genel hedef | Bir porsiyon |
+|---|---|---|
+| Sebze | Günde en az 3 | Yarım bardak pişmiş ya da 1 bardak çiğ |
+| Meyve | Günde 3 | Yarım–1 bardak |
+| Tam tahıl ve nişastalı sebze | Günde 3–6 | 1 dilim ekmek ya da yarım bardak pişmiş bulgur |
+| Zeytinyağı | Günde 1–4 | 1 yemek kaşığı |
+| Baklagil | Haftada 3 | Yarım bardak pişmiş |
+| Balık | Haftada 3 | 85–115 g |
+| Kuruyemiş | Haftada en az 3 | Çeyrek bardak |
+| Yoğurt, süt, peynir | Günde en fazla 1 | 1 bardak yoğurt ya da yaklaşık 40 g peynir |
+| Tavuk, hindi | Günde en fazla 1 | 85 g |
+| Kırmızı et | Hiç ya da haftada en fazla 1 | 85 g |
+
+Başka kurumların sayıları biraz farklı olabilir. Enerji ihtiyacınız, yaşınız ve sağlık durumunuz bu aralıkların neresinde kalacağınızı değiştirir.
+
 ## Akdeniz diyeti nasıl yapılır? Mevcut öğünü dönüştürün
 
 Başlamak için bütün mutfağı değiştirmek gerekmez. Önce sık yediğiniz bir öğünü yazın: hangi sebze, tahıl, protein kaynağı ve yağ kullanılıyor? Sonra aynı öğünde uygulanabilecek bir değişiklik seçin. Bu, aşağıdaki genel ilkeleri kendi alışveriş ve hazırlama koşullarınıza çevirmeye yarayan bir mutfak alıştırmasıdır.
@@ -55,15 +74,21 @@ Başlamak için bütün mutfağı değiştirmek gerekmez. Önce sık yediğiniz 
 
 Yağı değerlendirirken eklemek ile değiştirmek arasındaki farkı koruyun. Zeytinyağının beslenme düzeninde yeri olması, mevcut öğüne sınırsız yağ eklemek anlamına gelmez. NHS, bütün yağların enerji bakımından yoğun olduğunu vurgular. Değişiklik yaparken tarifteki toplam miktar da önemini korur. Yağın kendisini seçerken [zeytinyağının ne zaman çıktığını ve sınıflarının ne anlattığını](/blog/zeytinyagi-ne-zaman-cikar) bilmek işe yarar.
 
-## Türk mutfağından öğün fikirleri
+## Akdeniz diyeti listesi: Türk mutfağından 7 günlük örnek
 
-Aşağıdakiler **gram, kalori veya zorunlu öğün sırası vermeyen seçeneklerdir**. Üç satırın aynı güne uygulanması ya da kişinin bütün gereksinimlerini karşılaması amaçlanmamıştır. Alerji ve mevcut beslenme kısıtlamaları önceliklidir.
+Bu liste kalori hesabı ya da kişisel diyet planı değildir; haftaya üç balık, birkaç baklagil ve tek kırmızı et öğününün nasıl sığdığını gösterir. Günlerin yerini değiştirebilirsiniz. Alerjiniz ya da özel bir beslenme planınız varsa o önceliklidir.
 
-| Hazırlama fırsatı | Birleştirilebilecek besinler | Önceden düşünülecek ayrıntı |
-|---|---|---|
-| Evde kahvaltı | Tam tahıllı ekmek, domates-salatalık, yumurta veya uygun süt ürünü | Ekmeğin içeriği ve diğer bileşenlerin tuzu |
-| Önceden hazırlanacak öğün | Mercimekli sebze yemeği, bulgur ve uygun bir eşlikçi | Pişirme zamanı, saklama ve yenebilir miktar |
-| Akşam yemeği | Balık ya da baklagil yemeğiyle sebze ve tahıl | Damak zevki, erişim ve kişisel gereksinim |
+| Gün | Kahvaltı | Öğle | Akşam |
+|---|---|---|---|
+| Pazartesi | Yumurta, domates, salatalık, tam tahıllı ekmek | Mercimek çorbası, salata | Zeytinyağlı taze fasulye, bulgur pilavı |
+| Salı | Yoğurt, yulaf, meyve, ceviz | Nohutlu salata | Izgara ya da fırın balık, roka |
+| Çarşamba | Peynir, zeytin, yeşillik, tam tahıllı ekmek | Zeytinyağlı pırasa, yoğurt | Kuru fasulye, bulgur, salata |
+| Perşembe | Menemen, tam tahıllı ekmek | Tavuklu sebze sote | Fırında hamsi ya da sardalya, salata |
+| Cuma | Yoğurt, meyve, fındık | Yeşil mercimek yemeği, cacık | Sebzeli tam buğday makarna |
+| Cumartesi | Sebzeli omlet, zeytin | Kısır, ayran | Balık, haşlanmış sebze |
+| Pazar | Az tuzlu peynir, domates, tam tahıllı ekmek | Barbunya pilaki | Etli sebze yemeği, salata |
+
+Ara öğün gerekiyorsa bir meyve ya da küçük bir avuç tuzsuz kuruyemiş yeterlidir. Ayran, peynir ve zeytinin tuzu gün içinde toplanır; aynı gün üçünü birden bolca tüketmemek işe yarar.
 
 Somon, avokado veya kinoa gibi belirli ürünler zorunlu bir alışveriş şartı değildir. Elinizdeki bulgurun, mevsim sebzesinin ve baklagilin hangi öğünde kullanılacağını belirlemek, yalnız “Akdeniz” etiketi taşıyan ürün aramaktan daha somut bir hazırlıktır. Buradaki örnekler tedavi menüsü değildir.
 
@@ -77,7 +102,7 @@ Hayır. [British Heart Foundation'ın rehberi](https://www.bhf.org.uk/informatio
 
 Bir haftalık hazırlıkta şu sorular yardımcı olabilir: Evde hangi malzeme zaten var? Hangisini pişirmeye zaman var? Hangi ürün kullanılmadan bozulabilir? Aynı temel malzeme farklı öğünlerde değerlendirilebilir mi? Bu sorular bir klinik diyet puanı değildir; planın gündelik hayata sığıp sığmadığını görmeye yarar.
 
-## Faydalar hakkındaki insan araştırmaları ne gösteriyor?
+## Akdeniz diyetinin faydaları neler? Araştırmalar ne gösteriyor?
 
 [2018'de düzeltilerek yeniden yayımlanan PREDIMED çalışması](https://pubmed.ncbi.nlm.nih.gov/29897866/), kalp-damar riski yüksek, başlangıçta kalp-damar hastalığı olmayan 55–80 yaşlarında 7.447 kişiyi değerlendirdi. Zeytinyağı veya kuruyemişle desteklenen Akdeniz düzeni gruplarında yaklaşık 4,8 yıllık izlemde büyük kalp-damar olayları daha az görüldü.
 
@@ -99,7 +124,11 @@ Sabit bitiş tarihi olan bir kür değildir. Beslenme örüntüsünü anlatır; 
 
 ### Akdeniz diyetinde yumurta var mı?
 
-Evet. [Amerikan Kalp Derneği](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/mediterranean-diet), yumurtayı süt ürünleri, balık ve kümes hayvanlarıyla birlikte bu örüntüde "düşük ile orta miktarda" yer alan besinler arasında sayar. Menemen, sebzeli omlet ya da haşlanmış yumurtanın yanına domates, salatalık, zeytin ve tam tahıllı ekmek koymak Akdeniz tipi bir kahvaltıdır. Kolesterolü yüksek olanlarda ya da özel bir beslenme planı izleyenlerde miktar kişiye göre değişebilir.
+Evet. [Amerikan Kalp Derneği](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/mediterranean-diet), yumurtayı süt ürünleri, balık ve kümes hayvanlarıyla birlikte bu örüntüde "düşük ile orta miktarda" yer alan besinler arasında sayar. Menemen, sebzeli omlet ya da haşlanmış yumurtanın yanına domates, salatalık, zeytin ve tam tahıllı ekmek koymak Akdeniz tipi bir kahvaltıdır. Kolesterolü yüksek olanlarda ya da özel bir beslenme planı izleyenlerde miktar kişiye göre değişebilir. Pişirme biçiminin kaloriye etkisini [yumurta kaç kalori](/blog/yumurta-kac-kalori) tablosunda görebilirsiniz.
+
+### Akdeniz diyetinde hangi ekmek yenir?
+
+Tam buğday, çavdar ya da yulaf gibi tam tahıllı ekmekler tercih edilir; beyaz ekmek rafine tahıl sayılır ve azaltılır. Rengi koyu olan her ekmek tam tahıllı değildir, bu yüzden içindekiler listesinde ilk sırada tam tahıl unu aranır. Porsiyon tablosunda bir dilim, günlük tahıl hedefinin bir porsiyonudur.
 
 ### Akdeniz diyetinde hangi yiyecekler yenmez?
 
@@ -122,6 +151,7 @@ Besin alerjisi, özel beslenme kısıtlaması veya yeterli beslenmeyi güçleşt
 ## Kaynaklar
 
 - [American Heart Association: What is the Mediterranean Diet?](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/mediterranean-diet)
+- [Cleveland Clinic: Mediterranean Diet, Food List & Meal Plan](https://my.clevelandclinic.org/health/articles/16037-mediterranean-diet)
 - [NHS: The Eatwell Guide](https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/)
 - [British Heart Foundation: Mediterranean diet meal plan and recipes](https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/mediterranean-diet)
 - [Estruch ve arkadaşları: PREDIMED, düzeltilmiş ve yeniden yayımlanmış araştırma, NEJM, 2018](https://pubmed.ncbi.nlm.nih.gov/29897866/)

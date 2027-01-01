@@ -33,9 +33,9 @@ Bu sürelerle ilgili baştan bir not: Yalnızca gıdıyı izleyip "ödem şu gü
 
 ## Gıdı liposuction nasıl yapılır?
 
-Yağın yeri muayenede işaretlenir. Ardından bölgeye uyuşturucu ve damar büzücü içeren bol miktarda sıvı verilir; bu sıvı hem ağrıyı hem kanamayı azaltır. Çene altındaki deri kıvrımından açılan kesi [bir klinik çalışmada 5 milimetre](https://pmc.ncbi.nlm.nih.gov/articles/PMC5868067/) olarak tarif edilmiş ve hastalar aynı gün evine dönmüş. Bu çalışma estetik amaçlı değildi; baş-boyun kanseri tedavisinden sonra çene altında lenf ödemi gelişen kişilerle yapılmıştı, ama teknik benzerdir.
+Yağın yeri muayenede işaretlenir. Ardından bölgeye uyuşturucu ve damar büzücü içeren bol miktarda sıvı verilir; bu sıvı hem ağrıyı hem kanamayı azaltır. Çene altındaki deri kıvrımından açılan kesi [bir klinik çalışmada 5 milimetre](https://pmc.ncbi.nlm.nih.gov/articles/PMC5868067/) olarak tarif edilmiş ve işlem yerel uyuşturmayla, ayaktan yapılmış. Bu çalışma estetik amaçlı değildi; baş-boyun kanseri tedavisinden sonra çene altında lenf ödemi gelişen kişilerle yapılmıştı, ama teknik benzerdir.
 
-Anestezi türü değişebilir. [Boyun liposuction'ı yapılan 987 kişilik seride](https://jddonline.com/articles/dermatology/S1545961618P0030X) yalnız yerel uyuşturma kullanılmış. Boyun germe gibi başka bir ameliyat eklenirse genel anestezi gündeme gelebilir.
+Anestezi türü değişebilir. [Boyun liposuction'ı yapılan 987 kişilik seride](https://jddonline.com/articles/dermatology/S1545961618P0030X) işlem, bol sıvıyla verilen yerel uyuşturma (tümesan anestezi) altında yapılmış. Boyun germe gibi başka bir ameliyat eklenirse genel anestezi gündeme gelebilir.
 
 Halk arasında "gıdı aldırma" denince çoğu zaman bu işlem kastedilir. İğneyle yağ eritmeden farkı, yağın parçalanıp vücuda bırakılması yerine doğrudan dışarı alınmasıdır. İğneli yöntemin yan etkilerini [gıdı lipoliz zararları](/blog/gidi-lipoliz-zararlari) yazısında anlattık.
 

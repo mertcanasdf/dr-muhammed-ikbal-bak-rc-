@@ -1,12 +1,12 @@
 ---
 title: "Selülit Nasıl Geçer? Nedenleri, Belirtileri ve Kanıtlar Ne Diyor"
-seoTitle: "Selülit Nasıl Geçer? Nedenleri, Belirtileri ve Tedavisi"
+seoTitle: "Selülit Nasıl Geçer, Nasıl Gider? Kanıtlar Ne Diyor?"
 date: 2026-10-30
-updated: 2026-10-30
-description: "Selülit nedir, neden olur, nasıl geçer? Portakal kabuğu görünümünün nedenlerini, tedavilerin kanıt düzeyini ve enfeksiyon selülitinden farkını öğrenin."
+updated: 2027-01-01
+description: "Selülit nasıl gider, 1 haftada geçer mi? Evde egzersiz, krem ve masajın etkisini, klinik işlemlerin ne kadar sürdüğünü ve enfeksiyondan farkını öğrenin."
 category: "Skin Longevity"
 image: "/assets/images/generated/articles/selulit-nasil-gecer.webp"
-readTime: "7 dk"
+readTime: "8 dk"
 takeaways:
   - "Arananların çoğu 'selülit' derken uyluk ve kalçadaki portakal kabuğu görünümünü kasteder; bu estetik bir durumdur. Aynı adı taşıyan bakteriyel cilt enfeksiyonu ise ayrı ve acil olabilen bir sorundur."
   - "Ergenlik sonrası kadınların yaklaşık %80-90'ında görülür; nedeni tek bir etkene bağlanamaz, bağ dokusu yapısı, östrojen, genetik ve mikrodolaşım birlikte rol oynar."
@@ -27,7 +27,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/direnc-antrenmani-yaslanma.webp"
 ---
 
-**Selülit**, günlük dilde uyluk, kalça ve karında görülen çukurlu, portakal kabuğuna benzeyen cilt görünümüne verilen addır. Kesin ve kalıcı biçimde "geçiren" kanıtlanmış bir yöntem yoktur; incelemeler tedavilerin etkisini çoğunlukla hafif ve geçici bulur. Yaşam tarzı düzenlemeleri görünümü yumuşatabilir, ama ortadan kaldırdığı garanti edilemez. Aramalarda aynı adı taşıyan bir de bakteriyel cilt enfeksiyonu (cellulitis) çıktığı için ikisini baştan ayırmak gerekir.
+**Selülit**, günlük dilde uyluk, kalça ve karında görülen çukurlu, portakal kabuğuna benzeyen cilt görünümüne verilen addır. Tamamen ve kalıcı olarak gitmez; düzenli egzersizle kas kazanmak görünümü 2–3 ayda yumuşatabilir, cihazlı ve cerrahi yöntemlerin etkisi de çoğunlukla sınırlı ve geçicidir. Aramalarda aynı adı taşıyan bir de bakteriyel cilt enfeksiyonu (cellulitis) çıktığı için ikisini baştan ayırmak gerekir.
 
 ## Selülit nedir, belirtileri nelerdir?
 
@@ -59,6 +59,46 @@ Bu bölüm bir tedavi önerisi değil, araştırmaların ne bulduğunun özetidi
 | Subcision ve enjeksiyon temelli yöntemler | Şiddetli selülitte tarif edilir; tıbbi işlem olduğu için riskleri ayrıca değerlendirilir |
 
 Çıkarılacak ders şudur: 2015 incelemesi 67 çalışmanın yalnızca 19'unun randomize ve plasebo kontrollü olduğunu, birçoğunun ciddi yöntem kusurları taşıdığını saptamış ve hiçbir tedavi için net etkinlik kanıtı bulamamıştır. 2023 derlemesi de çoğu tedavinin etkisinin öngörülemez ve kısa süreli olduğunu söyler. "Selülit kesin geçer" ya da "şu sürede yok olur" diyen her ifade bu kanıt düzeyinin üzerine çıkar.
+
+## Selülit evde nasıl gider?
+
+Evde yapılabilenler arasında en anlamlısı kas kazanmaktır. [Amerikan Dermatoloji Akademisi (AAD)](https://www.aad.org/public/cosmetic/fat-removal/cellulite-treatments-what-really-works), kas arttıkça derinin daha düzgün ve sıkı göründüğünü yazar. [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/17694-cellulite) koşu, bisiklet ve direnç egzersizini örnek verir; farkın görülmesi en az 2–3 ay alabilir.
+
+| Evde denenen | Beklenebilecek sonuç |
+|---|---|
+| Bacak ve kalça egzersizi (çömelme, köprü, merdiven) | Görünümde yumuşama; çukurları silmez |
+| Kafeinli krem | Varsa hafif etki; sürmeye devam edildikçe korunur |
+| %0,3 retinollü ürün | Sonuç için 6 ay ya da daha uzun süre gerekir; gebelikte kullanılmaz |
+| Kuru fırçalama, masaj aleti, köpük silindir | Uzun vadeli yarar gösterilmemiş; geçici dolgunluk yapabilir |
+| Selülit hapı ve takviyeler | AAD'ye göre selüliti azalttığını gösteren kanıt yok |
+
+### 1 haftada selülit gider mi?
+
+Hayır. Çukurları derinin altındaki bağ dokusu bantları ve yağ bölmeleri oluşturur; bu yapı bir haftada değişmez. Masaj, sıkı giysi ya da spa uygulamasından sonra görülen düzelme, sıvı ve dolgunluktaki geçici değişimden gelir. AAD, ısı ve akımla yapılan bir spa uygulamasında etkinin, olursa, 12–18 saat sürdüğünü aktarır.
+
+### Zayıflayınca selülit gider mi?
+
+Her zaman değil. Fazla kilosu olanlarda kilo vermek görünümü azaltabilir. Ancak deri gevşerse çukurlar daha belirgin hale gelebilir; selülit zayıf kişilerde de görülür. Hızlı kilo verdiren diyetler bu nedenle bir selülit çözümü sayılmaz.
+
+### Bacak ve popodaki selülit için ayrı bir yöntem var mı?
+
+Hayır, iki bölgede de yapı aynıdır. Kalça için köprü ve kalça itişi, uyluk için çömelme ve öne adım hareketleri alttaki kası çalıştırır; yağı yalnız o bölgeden eritmez.
+
+## Klinik işlemlerde etki ne kadar sürüyor?
+
+AAD'nin özetindeki süreler birbirinden çok farklı. Çoğu küçük çalışmalara dayandığı için kişisel bir sonuç vaadi olarak okunmamalıdır:
+
+| İşlem | Bildirilen sonuç |
+|---|---|
+| Radyofrekans | Biraz azalma, kısa ömürlü; birden çok seans gerekir |
+| Vakumlu mekanik masaj | Çalışma sonuçları değişken; bırakınca bir ay içinde geri döner |
+| Deri üstünden lazer | Altı ay ya da daha uzun sürebilir, çukurlar çoğunlukla geri gelir |
+| Deri altından lazer | Bir yıl ya da daha uzun; daha fazla araştırma gerekiyor |
+| Bantların iğneyle kesilmesi (subsizyon) | İki yıl, belki daha uzun |
+| Soğukla yağ dondurma, mezoterapi | AAD selülit için önermiyor |
+| Yalnız liposuction | AAD önermiyor; çukurları belirginleştirebilir |
+
+Mezoterapinin bu amaçla neden zayıf bir dayanağı olduğunu [mezoterapi ne zaman etkisini gösterir](/blog/mezoterapi-ne-zaman-etkisini-gosterir) yazısında açıkladık.
 
 ## Selülit ne zaman geçer?
 
@@ -112,5 +152,7 @@ Aşağıdakiler varsa görünüm sıradan selülit olmayabilir ve tıbbi değerl
 - [Cellulite's aetiology: a review (PubMed)](https://pubmed.ncbi.nlm.nih.gov/22758934/)
 - [Menon ve ark., 2024: Clinical guide to the treatment of cellulite (Aesthetic Plast Surg)](https://pubmed.ncbi.nlm.nih.gov/38057600/)
 - [Gabriel ve ark., 2023: Cellulite: Current Understanding and Treatment](https://pubmed.ncbi.nlm.nih.gov/37424836/)
+- [American Academy of Dermatology: Cellulite treatments: What really works?](https://www.aad.org/public/cosmetic/fat-removal/cellulite-treatments-what-really-works)
+- [Cleveland Clinic: Cellulite](https://my.clevelandclinic.org/health/diseases/17694-cellulite)
 - [NHS: Cellulitis](https://www.nhs.uk/conditions/cellulitis/)
 - [NHS: Lipoedema](https://www.nhs.uk/conditions/lipoedema/)

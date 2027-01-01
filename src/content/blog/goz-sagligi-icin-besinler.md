@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/omega-3-ne-ise-yarar.webp"
   - slug: "akdeniz-diyeti-nedir"
     category: "Beslenme"
-    title: "Akdeniz Diyeti Nedir? Besinler ve Günlük Sofra Rehberi"
+    title: "Akdeniz Diyeti Nedir? Besin Listesi, Porsiyonlar ve 7 Günlük Örnek"
     image: "/assets/images/generated/articles/akdeniz-diyeti-nedir.webp"
   - slug: "kuruyemis-faydalari"
     category: "Beslenme"
@@ -63,7 +63,7 @@ Sıralama yapmak yanıltıcı olur, çünkü her biri farklı bir boşluğu dold
 - **Beta-karoten için:** Havuç, bal kabağı, tatlı patates, kayısı.
 - **C vitamini için:** Kırmızı ve yeşil biber, kivi, portakal, mandalina, çilek. Kaynakların ayrıntısı ve takviyenin zamanlaması [C vitamini yazısında](/blog/c-vitamini-ne-zaman-icilir) anlatılıyor.
 
-Yaban mersini ve zerdeçal sosyal medyada "göz vitamini" diye sıkça geçer; içerdikleri bileşiklerin göz hastalıklarını önlediğini gösteren güçlü insan çalışması incelediğimiz kaynaklarda yoktu. Sofrada yer almaları zararsızdır, ama listenin başına konmaları için bir gerekçe görmedik.
+Yaban mersini ve zerdeçal sosyal medyada "göz vitamini" diye sıkça geçer; içerdikleri bileşiklerin göz hastalıklarını önlediğini gösteren güçlü insan çalışması incelediğimiz kaynaklarda yoktu. Sofrada yer almaları zararsızdır, ama listenin başına konmaları için bir gerekçe görmedik. Zerdeçalın fazlasında nelere dikkat edileceğini [zerdeçal yazısında](/blog/zerdecal-nasil-kullanilir) anlattık.
 
 ## Gözlere en iyi gelen vitamin hangisi?
 

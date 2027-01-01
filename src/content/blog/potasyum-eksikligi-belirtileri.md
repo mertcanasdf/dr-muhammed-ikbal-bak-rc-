@@ -23,7 +23,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/tansiyon-yuksekligi-belirtileri.webp"
   - slug: "akdeniz-diyeti-nedir"
     category: "Beslenme"
-    title: "Akdeniz Diyeti Nedir? Besinler ve Günlük Sofra Rehberi"
+    title: "Akdeniz Diyeti Nedir? Besin Listesi, Porsiyonlar ve 7 Günlük Örnek"
     image: "/assets/images/generated/articles/akdeniz-diyeti-nedir.webp"
 ---
 

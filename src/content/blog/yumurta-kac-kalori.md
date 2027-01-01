@@ -2,11 +2,11 @@
 title: "Yumurta Kaç Kalori? Haşlanmış, Sahanda ve Omlet Tablosu"
 seoTitle: "Yumurta Kaç Kalori? Haşlanmış, Sahanda, Omlet Tablosu"
 date: 2026-12-01
-updated: 2026-12-01
-description: "Yumurta kaç kalori? Boyuna göre 1 yumurta, haşlanmış, sahanda ve omlet değerleri; ak ve sarının kalorisi, protein miktarı ve yağın hesaba etkisi."
+updated: 2027-01-01
+description: "1 yumurta kaç kalori, 2 ya da 7 yumurta kaç kalori eder? Haşlanmış, sahanda ve omletin kalori ile protein farkını boy ve adet tablolarında karşılaştırın."
 category: "Beslenme"
 image: "/assets/images/generated/articles/yumurta-kac-kalori.webp"
-readTime: "6 dk"
+readTime: "7 dk"
 takeaways:
   - "Kabuğu çıkmış 50 gramlık bir yumurta yaklaşık 72 kalori ve 6 gram protein içerir; USDA'nın haşlanmış yumurta kaydında 50 gram yaklaşık 78 kaloridir; fark pişerken kaybedilen sudan gelir."
   - "Kalorinin yaklaşık dörtte üçü sarıdadır: bir sarı 55, bir ak 17 kalori civarındadır."
@@ -83,16 +83,19 @@ Değerler USDA'nın çiğ [yumurta akı](https://fdc.nal.usda.gov/food-details/1
 
 Akı ayırıp sarıyı atmak kaloriyi azaltır, ama sarıyla birlikte başka şeyler de gider. B12 vitamini, D vitamini, kolin ve göz sağlığıyla ilişkilendirilen lutein ile zeaksantinin neredeyse tamamı sarıdadır; ak bunların çoğunu içermez. Lutein ve zeaksantinin göz için önemi [göz sağlığı için besinler](/blog/goz-sagligi-icin-besinler) yazısında ayrıca anlatılıyor.
 
-## 2, 3, 4, 5 ve 10 yumurta kaç kalori?
+## 2, 3, 4, 5, 7 ve 10 yumurta kaç kalori?
 
 Büyük boy (50 g) yumurta üzerinden, yağ eklenmeden:
 
 | Adet | Çiğ ya da suda | Haşlanmış |
 |---|---|---|
+| 1 yumurta | ~72 kcal | ~78 kcal |
 | 2 yumurta | ~143 kcal | ~155 kcal |
 | 3 yumurta | ~215 kcal | ~233 kcal |
 | 4 yumurta | ~286 kcal | ~310 kcal |
 | 5 yumurta | ~358 kcal | ~388 kcal |
+| 6 yumurta | ~429 kcal | ~465 kcal |
+| 7 yumurta | ~500 kcal | ~543 kcal |
 | 10 yumurta | ~715 kcal | ~775 kcal |
 
 Orta boy yumurta kullanıyorsanız her satırdan yaklaşık yüzde 12 düşmek yeterlidir.
@@ -100,6 +103,22 @@ Orta boy yumurta kullanıyorsanız her satırdan yaklaşık yüzde 12 düşmek y
 ## 1 yumurtada kaç gram protein var?
 
 Büyük bir yumurtada yaklaşık **6,3 gram** protein bulunur; haşlamak bu miktarı değiştirmez. Proteinin biraz fazlası aktadır (3,6 g), kalanı sarıdadır (2,7 g). İki yumurtalık bir kahvaltı 12–13 gram protein sağlar. Bunun günlük ihtiyaçla nasıl karşılaştırılacağı yaşa ve kas kütlesine göre değişir; yaşlandıkça hedefin neden yükseldiği [protein ihtiyacı ve yaşlanma](/blog/protein-ihtiyaci-yaslanma) yazısında ele alınıyor.
+
+### Haşlanmış yumurta ve omlet arasındaki protein farkı
+
+Aynı sayıda yumurtada protein farkı yok denecek kadar azdır: iki büyük yumurta haşlansa da sade omlet yapılsa da yaklaşık 12,5–13 gram protein verir. Fark, eşit ağırlıkta karşılaştırınca ortaya çıkar. Omletin tarifine su ya da süt ile yağ girdiği için 100 gramındaki protein seyrelir:
+
+| 100 gramda | Protein | Yağ | Kalori |
+|---|---|---|---|
+| Haşlanmış yumurta | 12,6 g | 10,6 g | 155 kcal |
+| [Omlet](https://fdc.nal.usda.gov/food-details/172185/nutrients) | 10,6 g | 11,7 g | 154 kcal |
+| Sahanda yumurta | 13,6 g | 14,8 g | 196 kcal |
+
+Sahandanın 100 gramda daha proteinli görünmesi, tavada su kaybetmesindendir; yumurta başına yine 6,3 gram civarındadır. Omletin proteinini gerçekten artıran, içine konan peynir, lor ya da ek yumurta akıdır.
+
+### Omlet ile sahanda yumurta arasındaki fark nedir?
+
+Sahanda yumurta tavaya kırılır, akı ve sarısı ayrı kalır. Omlette yumurtalar önce çırpılır, isteğe göre süt ve malzeme eklenir, sonra tek parça pişirilir. Kalori farkını isim değil tava belirler: aynı yağla pişen iki yumurta birbirine yakındır, peynirli ya da sucuklu omlet ise öne geçer.
 
 Yumurta karbonhidrat açısından çok fakirdir (bir yumurtada yarım gramın altında). Bu yüzden düşük karbonhidratlı beslenme planlarında sık yer alır; [ketojenik diyet](/blog/ketojenik-diyet-nedir) yazısında bu yaklaşımın sınırları da var.
 
@@ -148,7 +167,7 @@ Tek başına bir ya da iki yumurta, günlük enerjinin küçük bir kısmıdır.
 
 ## Kaynaklar
 
-- U.S. Department of Agriculture, FoodData Central (SR Legacy): [Egg, whole, raw, fresh](https://fdc.nal.usda.gov/food-details/171287/nutrients); [Egg, whole, cooked, hard-boiled](https://fdc.nal.usda.gov/food-details/173424/nutrients); [Egg, whole, cooked, fried](https://fdc.nal.usda.gov/food-details/173423/nutrients); [Egg, whole, cooked, scrambled](https://fdc.nal.usda.gov/food-details/172187/nutrients); [Egg, white, raw, fresh](https://fdc.nal.usda.gov/food-details/172183/nutrients); [Egg, yolk, raw, fresh](https://fdc.nal.usda.gov/food-details/172184/nutrients); [Butter, salted](https://fdc.nal.usda.gov/food-details/173410/nutrients); [Oil, olive](https://fdc.nal.usda.gov/food-details/171413/nutrients).
+- U.S. Department of Agriculture, FoodData Central (SR Legacy): [Egg, whole, raw, fresh](https://fdc.nal.usda.gov/food-details/171287/nutrients); [Egg, whole, cooked, hard-boiled](https://fdc.nal.usda.gov/food-details/173424/nutrients); [Egg, whole, cooked, fried](https://fdc.nal.usda.gov/food-details/173423/nutrients); [Egg, whole, cooked, omelet](https://fdc.nal.usda.gov/food-details/172185/nutrients); [Egg, whole, cooked, scrambled](https://fdc.nal.usda.gov/food-details/172187/nutrients); [Egg, white, raw, fresh](https://fdc.nal.usda.gov/food-details/172183/nutrients); [Egg, yolk, raw, fresh](https://fdc.nal.usda.gov/food-details/172184/nutrients); [Butter, salted](https://fdc.nal.usda.gov/food-details/173410/nutrients); [Oil, olive](https://fdc.nal.usda.gov/food-details/171413/nutrients).
 - Drouin-Chartier JP ve ark. [Egg consumption and risk of cardiovascular disease: three large prospective US cohort studies, systematic review, and updated meta-analysis](https://pubmed.ncbi.nlm.nih.gov/32132002/). BMJ. 2020;368:m513.
 - American Heart Association. [Are eggs good for you or not?](https://www.heart.org/en/news/2018/08/15/are-eggs-good-for-you-or-not) 2018.
 - Harvard T.H. Chan School of Public Health, The Nutrition Source. [Eggs](https://nutritionsource.hsph.harvard.edu/food-features/eggs/).

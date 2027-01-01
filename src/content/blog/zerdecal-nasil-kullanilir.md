@@ -1,12 +1,12 @@
 ---
 title: "Zerdeçal Nasıl Kullanılır? Ne İşe Yarar, Ne Zaman Kullanılır?"
-seoTitle: "Zerdeçalın Faydaları ve Zararları: Nasıl Kullanılır?"
+seoTitle: "Zerdeçalın Zararları ve Faydaları: Süt, Yoğurt, Kullanım"
 date: 2026-10-30
-updated: 2026-11-29
-description: "Zerdeçalın faydaları ve zararları neler? Kanıtın gerçekte ne gösterdiği, yemekte ve çayda kullanımı, karabiberle emilim ve takviyede karaciğer uyarısı."
+updated: 2027-01-01
+description: "Zerdeçallı süt ve yoğurt zararlı mı, fazlası ne yapar? Zerdeçalın faydalarını, tadını, nasıl içildiğini ve kimlerin dikkat etmesi gerektiğini öğrenin."
 category: "Beslenme"
 image: "/assets/images/generated/articles/zerdecal-nasil-kullanilir.webp"
-readTime: "7 dk"
+readTime: "9 dk"
 takeaways:
   - "Zerdeçal, zencefilgillerden Curcuma longa bitkisinin kökünün (rizom) kurutulup öğütülmesiyle elde edilen sarı bir baharattır; en güvenli ve en yaygın kullanımı yemeğe renk ve tat vermesidir."
   - "Etken bileşeni kurkumin yağda çözünür ve tek başına zor emilir; yemeğe yağ ve karabiber eklenmesi emilimi artırır, ancak bu yemek miktarında sağlığa etkisi gösterilmiş bir şey değildir."
@@ -19,7 +19,7 @@ relatedArticles:
     image: "/assets/images/generated/articles/polifenoller-ve-saglik.webp"
   - slug: "akdeniz-diyeti-nedir"
     category: "Beslenme"
-    title: "Akdeniz Diyeti Nedir? Besinler ve Günlük Sofra Rehberi"
+    title: "Akdeniz Diyeti Nedir? Besin Listesi, Porsiyonlar ve 7 Günlük Örnek"
     image: "/assets/images/generated/articles/akdeniz-diyeti-nedir.webp"
   - slug: "besin-etiketi-nasil-okunur"
     category: "Beslenme"
@@ -39,6 +39,10 @@ Dükkânda göreceğiniz iki şey birbirine karışır:
 - **Kurkumin takviyesi:** Özütlenmiş, çoğu zaman karabiber özütü (piperin) eklenmiş kapsül ya da tabletlerdir. Aynı bitkiden gelir ama aynı şey değildir.
 
 Ticari toz zerdeçalda kurkumin ağırlıkça ortalama yüzde 3 civarındadır; yani bir çay kaşığı baharat, takviye kapsülündeki miktarın çok altında kurkumin içerir.
+
+### Zerdeçal acı mıdır?
+
+Hafif acımsı ve topraksıdır, ama biber gibi yakmaz. Yemeğe az konduğunda acılığı fark edilmez; fazla kaçtığında ya da yağda yakıldığında belirginleşir. Çayda ve sütte tat daha çok öne çıkar, çünkü onu örten başka baharat azdır.
 
 ## Zerdeçal nasıl kullanılır?
 
@@ -66,7 +70,7 @@ Kısacası zerdeçalı baharat olarak sevmek makul; "şunu önler, şunu geçiri
 
 ## Zerdeçal ne zaman kullanılır?
 
-Zerdeçal için tıbbi bir "saat" ya da "mevsim" yoktur. Yemeğin içinde olduğunda öğünle birlikte tüketilir; yağlı bir öğünle birlikte alınması emilim açısından mantıklıdır. Gece çayı ya da sabah aç karnına içilen karışımlara dair uyku, bağışıklık ya da zayıflama iddialarını destekleyen bir kaynak bulamadım. Tolerans kişiden kişiye değişir: bazı insanlarda mide yanması ya da hazımsızlık yapabilir, öyleyse miktarı azaltmak ya da vazgeçmek gerekir.
+Zerdeçal için tıbbi bir "saat" ya da "mevsim" yoktur. Yemeğin içinde olduğunda öğünle birlikte tüketilir; yağlı bir öğünle birlikte alınması emilim açısından mantıklıdır. Gece çayı ya da sabah aç karnına içilen karışımlara dair uyku, bağışıklık ya da zayıflama iddialarını destekleyen bir kaynak bulamadık. Tolerans kişiden kişiye değişir: bazı insanlarda mide yanması ya da hazımsızlık yapabilir, öyleyse miktarı azaltmak ya da vazgeçmek gerekir.
 
 ## Zerdeçalın zararları nelerdir? Güvenli mi?
 
@@ -81,9 +85,38 @@ Zerdeçal için tıbbi bir "saat" ya da "mevsim" yoktur. Yemeğin içinde olduğ
 
 İlaç kullanıyorsanız ya da karaciğer, safra veya mide hastalığınız varsa, bitkisel ürünlerin ilaçlarla etkileşebileceği için takviyeyi bir sağlık profesyoneliyle gözden geçirmek gerekir. Takviyeler piyasaya çıkmadan önce onaylanmaz; içerik ve dozlar ürüne göre farklıdır, etiketi okumak için [besin etiketi yazısı](/blog/besin-etiketi-nasil-okunur) işe yarar.
 
-## Zerdeçal kürü ve "altın süt" tarifleri
+### Zerdeçal fazla tüketilirse ne olur?
 
-Gazete ve internet köşelerinde dolaşan "kür" tarifleri genellikle zerdeçalı bal, sirke ya da sütle karıştırıp günlerce içmeyi öneriyor. Bu karışımların hiçbirinde belirli bir hastalığa karşı etkinlik gösterilmiş değildir ve miktarları standart değildir. Bir bardak sütle çay kaşığı kadar zerdeçal bir içecek olarak sorun çıkarmaz; ama günlerce, her gün, giderek artan miktarda içilen "kür" yerine yemeğe katmak çok daha öngörülebilir bir yoldur.
+İlk belirti çoğunlukla sindirimdendir: mide yanması, bulantı, karın ağrısı, ishal ya da kabızlık. Uzun süre yüksek miktarda, özellikle takviye olarak alındığında üç konu daha önem kazanır:
+
+- **Böbrek taşı:** 11 sağlıklı kişiyle yapılan [çapraz çalışmada](https://pubmed.ncbi.nlm.nih.gov/18469248/) takviye miktarındaki zerdeçal idrarla atılan oksalatı belirgin artırdı; tarçın artırmadı. Taş oluşturmaya yatkın olanlarda risk yükselebilir.
+- **Kanama eğilimi:** [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/turmeric), zerdeçal takviyesinin varfarin gibi kan sulandırıcılarla birlikte kanama riskini artırabileceğini yazar.
+- **Demir eksikliği:** Aynı kaynak, yüksek doz takviye kullanan 66 yaşındaki bir erkekte gelişen ve takviye kesilince düzelen demir eksikliği anemisini aktarır. Bu tek bir olgudur, genel bir oran vermez.
+
+## Zerdeçallı sütün zararları neler?
+
+Arada bir içilen, içinde yarım ya da bir çay kaşığı zerdeçal olan bir bardak süt çoğu sağlıklı yetişkinde sorun yaratmaz. Sıkıntı genellikle miktardan, sütün kendisinden ya da kullanılan ilaçtan çıkar:
+
+| Kimde? | Neden dikkat gerekir? |
+|---|---|
+| Reflü ya da hassas mide | Zerdeçal ve karabiber yanmayı, bulantıyı artırabilir |
+| Laktoz intoleransı | Sütün laktozu gaz, şişkinlik ve ishal yapar; bunun zerdeçalla ilgisi yoktur |
+| Süt alerjisi | Zerdeçal eklemek sütü güvenli hale getirmez |
+| Böbrek taşı öyküsü | Zerdeçalın oksalatı kolay çözünür; her gün içmek farklı değerlendirilir |
+| Kan sulandırıcı ya da takrolimus kullanımı | Yoğun zerdeçal alımında etkileşim olasılığı vardır |
+| Gebelik | Yemekteki miktar ile takviye aynı değildir; yoğun "kür" tariflerinden kaçınılır |
+
+Miktarı kafada canlandırmak için basit bir hesap: 3 gram zerdeçalda (silme bir tatlı kaşığı kadar), %3 kurkuminle yaklaşık 90 mg kurkumin bulunur. Yukarıdaki üst sınır 70 kiloluk biri için günde 210 mg'dır. Yani bir bardak bu sınırın altında kalır, günde birkaç bardak ya da yanına eklenen bir kapsül sınırı aşabilir.
+
+### Zerdeçallı yoğurdun zararı var mı?
+
+Zerdeçallı yoğurdun kendine özgü, kanıtlanmış bir zararı yoktur; aynı miktar kuralı geçerlidir. Mide hassasiyeti olanlarda bir tutamla başlamak daha rahattır. Yoğurda zerdeçal katmanın zayıflattığı ya da bağırsağı "temizlediği" iddiasını destekleyen bir çalışmaya ulaşamadık. Cilde sürülen zerdeçallı yoğurt ise geçici sarı leke bırakabilir ve bazı kişilerde kaşıntı ya da kurdeşen yapabilir.
+
+### Kurkuma nasıl içilir?
+
+Kurkuma zerdeçalın diğer adıdır. Bir su bardağı süte yarım çay kaşığı kadar toz katıp kısık ateşte birkaç dakika karıştırmak yaygın tariftir; sütün yağı kurkuminin çözünmesine yardım eder, karabiber isteğe bağlıdır. Suyla demlenen çayda toz dibe çöker, içerken karıştırmak gerekir. Bu bir içecek tarifidir, tedavi dozu değildir.
+
+"Şu kadar gün iç" diyen kürlerin belirli bir hastalığa karşı etkisi gösterilmemiştir ve miktarları standart değildir.
 
 ## Zerdeçal ve kurkumin ne zaman bırakılmalı?
 
@@ -98,7 +131,7 @@ Gazete ve internet köşelerinde dolaşan "kür" tarifleri genellikle zerdeçal�
 
 **Zerdeçal her gün yenebilir mi?** Yemek baharatı olarak olağan miktarlarda yenir. Yoğunlaştırılmış takviyede toplam kurkumin alımına dikkat edilir.
 
-**Zerdeçal zayıflatır mı?** Bunu gösteren yeterli bir kanıt bulamadım; NCCIH de diğer iddialar için kanıtı yetersiz bulur.
+**Zerdeçal zayıflatır mı?** Bunu gösteren yeterli bir kanıt bulamadık; NCCIH de diğer iddialar için kanıtı yetersiz bulur.
 
 **Karabiber şart mı?** Şart değil. Karabiber piperini kurkumin emilimini artırır, ama günlük yemekteki karabiberin klinik bir fark yarattığı gösterilmedi.
 
@@ -110,5 +143,7 @@ Zerdeçalı Akdeniz tipi sofrada yer alan baharatlardan biri olarak düşünmek 
 
 - [NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric)
 - [Hewlings SJ, Kalman DS. Curcumin: A Review of Its Effects on Human Health. Foods, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5664031/)
+- [Tang M ve ark. Effect of cinnamon and turmeric on urinary oxalate excretion. Am J Clin Nutr, 2008](https://pubmed.ncbi.nlm.nih.gov/18469248/)
+- [Memorial Sloan Kettering Cancer Center: Turmeric](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/turmeric)
 - [BfR: Curcumin in food supplements: Acceptable daily intake may be exceeded (Görüş 040/2021)](https://www.bfr.bund.de/cm/349/curcumin-in-food-supplements-acceptable-daily-intake-may-be-exceeded.pdf)
 - [Turmeric (köken, iklim ve işleme bilgisi için)](https://en.wikipedia.org/wiki/Turmeric)

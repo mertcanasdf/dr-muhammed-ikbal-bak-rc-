@@ -4068,8 +4068,15 @@
       "commit": "bc7097a793e097079461b5dea6a6d79298532780",
       "parent": "5a236f039bbcf0efc84290a5cfa2427bee9f1750",
       "preparedAt": "2026-12-30T10:11:07.072Z",
-      "status": "pushed_waiting_manual_pull",
-      "pushedAt": "2026-12-30T10:11:09.917Z"
+      "status": "live_verified",
+      "pushedAt": "2026-12-30T10:11:09.917Z",
+      "liveVerifiedAt": "2027-01-01T06:16:09.410Z",
+      "indexNow": {
+        "status": "submitted",
+        "httpStatus": 200,
+        "urlCount": 1,
+        "note": "Kabul, indekslenme veya Google sıralaması garantisi değildir."
+      }
     },
     {
       "day": "2026-12-31",
@@ -4147,6 +4154,27 @@
       "preparedAt": "2026-12-31T14:09:33.159Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2026-12-31T14:09:36.118Z"
+    },
+    {
+      "day": "2027-01-01",
+      "slug": "gidi-liposuction-nedir",
+      "sourceArticleSha256": "50f3a1462ef114048b5965ee67c0950b2114c6b333177d0d7b2ac0dca725b31f",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/gidi-liposuction-nedir",
+        "htmlTitle": "Gıdı Liposuction Nedir, Ne Zaman İyileşir ve Oturur?",
+        "metaDescription": "Gıdı liposuction nedir, ne zaman iyileşir? Ödemin kaç haftada indiğini, sonucun ne zaman oturduğunu, masaj ve korse kanıtını, olası riskleri öğrenin.",
+        "headline": "Gıdı Liposuction Nedir? İyileşme, Ödem, Masaj ve Sonucun Oturma Süresi",
+        "datePublished": "2027-01-01",
+        "dateModified": "2027-01-01",
+        "wordCount": 1297,
+        "bodyTextSha256": "17606f2604c54a657ec1ff0d3fd5e36c0c878818e299d5166511d2d4cbc357b3",
+        "htmlSha256": "1ae3bf53e87cfd5b4b76565ff03b052eb094723bc40d0d76f837d4a1140f92d0"
+      },
+      "commit": "154788cc18a76163aada72e8e1f467fb19a959ce",
+      "parent": "bcac6d0b45736f7515ff7e972f4ae4b468f8128b",
+      "preparedAt": "2027-01-01T06:15:34.567Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2027-01-01T06:15:38.831Z"
     }
   ],
   "ctrChanges": [

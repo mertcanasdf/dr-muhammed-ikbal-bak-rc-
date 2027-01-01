@@ -1,114 +1,5 @@
 [
   {
-    "day": "2026-10-16",
-    "type": "yazi-genisletme",
-    "slug": "d3-k2-birlikte-kullanilir-mi",
-    "status": "completed",
-    "action": "improve",
-    "commit": "c556545a7fbfffca18d0f03d5076936ae6a9ecd4",
-    "publicationStatus": "live_verified",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-16\\research.json",
-    "beforeWords": 211,
-    "afterWords": 990,
-    "completedAt": "2026-10-16T07:20:08.495Z"
-  },
-  {
-    "day": "2026-10-17",
-    "type": "yeni-yazi",
-    "slug": "emeklilikte-sosyal-baglar",
-    "status": "completed",
-    "action": "new",
-    "commit": "749187a16acc06db5a1f2e0ab7e3c2eb5c79095d",
-    "publicationStatus": "live_verified",
-    "planEntryId": "day-13",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-17\\research.json",
-    "wordCount": 959,
-    "completedAt": "2026-10-17T07:16:25.000Z"
-  },
-  {
-    "day": "2026-10-18",
-    "type": "yazi-genisletme",
-    "slug": "ciltte-kollajen-kaybi",
-    "status": "completed",
-    "action": "improve",
-    "commit": "a8ef599045139b289bf28114427505f95f57cca7",
-    "publicationStatus": "pushed_waiting_manual_pull",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-18\\research.json",
-    "beforeWords": 211,
-    "afterWords": 913,
-    "completedAt": "2026-10-18T07:11:13.931Z"
-  },
-  {
-    "day": "2026-10-19",
-    "type": "sorgu-optimizasyonu",
-    "slug": "otofaji-nedir",
-    "status": "completed",
-    "action": "improve",
-    "commit": "998f747d69aaa9f43cb9db4b80dfd02af7c64554",
-    "publicationStatus": "pushed_waiting_manual_pull",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-19\\research.json",
-    "queueId": "2026-10-18-otofaji-sure-sorgulari",
-    "beforeWords": 549,
-    "afterWords": 906,
-    "completedAt": "2026-10-19T07:10:03.858Z"
-  },
-  {
-    "day": "2026-10-20",
-    "type": "ctr-iyilestirme",
-    "slug": "kas-gucu-kas-kutlesi-farki",
-    "status": "completed",
-    "action": "metadata",
-    "commit": "c5ae72e93c580e82f9091a21dc341d1da467bc90",
-    "publicationStatus": "pushed_waiting_manual_pull",
-    "queueId": "2026-10-18-kas-gucu-ctr",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-20\\research.json",
-    "beforeWords": 880,
-    "afterWords": 880,
-    "completedAt": "2026-10-20T07:09:19.158Z",
-    "ctrChange": {
-      "before": {
-        "title": "Kas Gücü ve Kas Kütlesi Farkı: Ölçümler Size Ne Söyler?",
-        "seoTitle": "Kas Gücü ve Kas Kütlesi Farkı: Ölçümleri Doğru Okumak",
-        "description": "Kas gücü ve kas kütlesi farkını öğrenin. Tartı, kavrama ve günlük işlev ölçümlerinin sınırlarını karşılaştırın; görüşmeye hazırlık tablosunu kullanın.",
-        "date": "2026-10-06",
-        "updated": null
-      },
-      "after": {
-        "title": "Kas Gücü ve Kas Kütlesi Farkı: Ölçümler Size Ne Söyler?",
-        "seoTitle": "Kas Gücü ve Kas Kütlesi Farkı Nedir? Ölçümler Ne Söyler?",
-        "description": "Kas kütlesi miktarı, kas gücü kuvvet üretimini anlatır. Kavrama ve sandalyeden kalkma ölçümlerinin neyi gösterdiğini, sınırlarıyla öğrenin.",
-        "date": "2026-10-06",
-        "updated": null
-      },
-      "baseline": {
-        "fetchedAt": "2026-10-20T02:36:52.259Z",
-        "start": "2026-09-20",
-        "end": "2026-10-17",
-        "rows": 1,
-        "impressions": 80,
-        "clicks": 0,
-        "ctr": 0,
-        "averagePosition": 7.4,
-        "queryRows": [
-          {
-            "query": "kas gücü",
-            "page": "https://www.muhammedikbalbakirci.com/blog/kas-gucu-kas-kutlesi-farki",
-            "clicks": 0,
-            "impressions": 1,
-            "ctr": 0,
-            "position": 19
-          }
-        ]
-      },
-      "followUp": {
-        "firstReview": "2026-11-03",
-        "secondReview": "2026-11-17",
-        "earliestNewCtrEditUnder30DayRule": "2026-11-19",
-        "method": "Aynı canonical URL ve sorgular; benzer uzunluktaki yayın öncesi/sonrası dönem, tıklama/gösterim/CTR ve konum birlikte. Küçük örneklemde sonuç çıkarma; Google snippet yeniden yazabilir."
-      }
-    }
-  },
-  {
     "day": "2026-10-21",
     "type": "sorgu-optimizasyonu",
     "slug": "vardiyali-calisanlarda-uyku-duzeni",
@@ -2990,6 +2881,38 @@
     "type": "yeni-yazi",
     "slug": "vitiligo-olmayan-beyaz-lekeler-nedir",
     "topic": "güneş lekesi vitiligo olmayan beyaz lekeler nedir",
+    "by": "codex",
+    "durum": "tamam"
+  },
+  {
+    "day": "2027-01-01",
+    "type": "sorgu-optimizasyonu",
+    "slug": "selulit-nasil-gecer",
+    "by": "claude"
+  },
+  {
+    "day": "2027-01-01",
+    "type": "sorgu-optimizasyonu",
+    "slug": "zerdecal-nasil-kullanilir",
+    "by": "claude"
+  },
+  {
+    "day": "2027-01-01",
+    "type": "sorgu-optimizasyonu",
+    "slug": "akdeniz-diyeti-nedir",
+    "by": "claude"
+  },
+  {
+    "day": "2027-01-01",
+    "type": "sorgu-optimizasyonu",
+    "slug": "yumurta-kac-kalori",
+    "by": "claude"
+  },
+  {
+    "day": "2027-01-01",
+    "type": "yeni-yazi",
+    "slug": "gidi-liposuction-nedir",
+    "topic": "gıdı liposuction nedir",
     "by": "codex",
     "durum": "tamam"
   }

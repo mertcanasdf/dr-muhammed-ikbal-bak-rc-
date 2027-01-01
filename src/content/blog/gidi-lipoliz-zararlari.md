@@ -116,7 +116,7 @@ Bir ölçüde. İşlem bölgedeki yağın tamamını yok etmez, bu yüzden belir
 
 Önce çene altı elle muayene edilir: yeterli yağ var mı, dolgunluk büyümüş tiroit ya da lenf bezinden mi geliyor? İğneli yöntemde bölge işaretlenir, uyuşturucu ya da soğuk uygulanabilir ve madde aralıklı noktalardan yağın ortasına verilir. Çene kemiğinin kenarındaki sinir bölgesinden bilerek uzak durulur. FDA belgesi seansları en az bir ay arayla ve en fazla altı ile sınırlar.
 
-Lazerli yöntem yerel uyuşturma ile, küçük bir girişten yapılır. Enjeksiyondan daha girişimsel, klasik liposuctiona daha yakın bir işlemdir.
+Lazerli yöntem yerel uyuşturma ile, küçük bir girişten yapılır. Enjeksiyondan daha girişimsel, klasik [gıdı liposuction](/blog/gidi-liposuction-nedir) işlemine daha yakındır.
 
 ## Gıdı eritme kimlere yapılmaz?
 

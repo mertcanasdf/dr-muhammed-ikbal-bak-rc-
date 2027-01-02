@@ -97,7 +97,7 @@ Hassas cilt tanısı, başka cilt hastalıkları dışlandıktan sonra konur. De
 
 ### Cilt bariyeri kaç günde onarılır?
 
-Okuduğumuz kaynaklar bir gün sayısı vermiyor. Süre, bozulmanın nedenine ve tetikleyicinin gerçekten kesilip kesilmediğine bağlıdır. Sade rutine rağmen yakınma sürüyorsa AAD dermatoloji değerlendirmesi önerir.
+Tek seferlik hafif tahrişte günler, uzun süredir yıpranmış ciltte aylar sürebilir. Süre, bozulmanın nedenine ve tetikleyicinin gerçekten kesilip kesilmediğine bağlıdır; çalışmaların ölçtüğü rakamları [cilt bariyeri ne kadar sürede düzelir](/blog/cilt-bariyeri-ne-kadar-surede-duzelir) yazısında topladık. Sade rutine rağmen yakınma sürüyorsa AAD dermatoloji değerlendirmesi önerir.
 
 ### Hassas cilt bir hastalık mı?
 

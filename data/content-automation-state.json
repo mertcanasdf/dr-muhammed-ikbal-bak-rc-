@@ -4175,6 +4175,27 @@
       "preparedAt": "2027-01-01T06:15:34.567Z",
       "status": "pushed_waiting_manual_pull",
       "pushedAt": "2027-01-01T06:15:38.831Z"
+    },
+    {
+      "day": "2027-01-02",
+      "slug": "cilt-bariyeri-ne-kadar-surede-duzelir",
+      "sourceArticleSha256": "c122cf8fb728d3f59e31179948e0af49970e54ae946e62ae0e35ba111d68457f",
+      "expected": {
+        "canonical": "https://www.muhammedikbalbakirci.com/blog/cilt-bariyeri-ne-kadar-surede-duzelir",
+        "htmlTitle": "Cilt Bariyeri Ne Kadar Sürede Düzelir, İyileşir?",
+        "metaDescription": "Cilt bariyeri ne kadar sürede düzelir? Tek seferlik tahrişte günler, uzun süren hasarda aylar. Çalışmaların ölçtüğü süreleri ve geciktiren nedenleri görün.",
+        "headline": "Cilt Bariyeri Ne Kadar Sürede Düzelir? Hafif ve Uzun Süren Hasarda Süreler",
+        "datePublished": "2027-01-02",
+        "dateModified": "2027-01-02",
+        "wordCount": 1014,
+        "bodyTextSha256": "9b2c1012014dcf6837dda31cf41c89e7f91ec46810d6f376b72abbbb75b046f0",
+        "htmlSha256": "9e402f5e03f062babb8f5fde21a6f7eb1b8d1cd70f518e6c8c39a4d92ffd611c"
+      },
+      "commit": "0595921d36fe52351d078d057bd13d8df6f0cc87",
+      "parent": "e6d372c411988c2acc363db36499a0c7d5ebc01e",
+      "preparedAt": "2027-01-02T06:15:10.543Z",
+      "status": "pushed_waiting_manual_pull",
+      "pushedAt": "2027-01-02T06:15:13.292Z"
     }
   ],
   "ctrChanges": [

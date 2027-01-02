@@ -1,65 +1,5 @@
 [
   {
-    "day": "2026-10-21",
-    "type": "sorgu-optimizasyonu",
-    "slug": "vardiyali-calisanlarda-uyku-duzeni",
-    "status": "completed",
-    "action": "improve",
-    "commit": "c746144f1624013e960fdc9ed8e9fc6a30acf2b2",
-    "publicationStatus": "pushed_waiting_manual_pull",
-    "queueId": "2026-10-18-vardiya-gece-calisan-sorgulari",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-21\\research.json",
-    "beforeWords": 904,
-    "afterWords": 1226,
-    "completedAt": "2026-10-21T07:08:22.523Z"
-  },
-  {
-    "day": "2026-10-22",
-    "type": "yazi-genisletme",
-    "slug": "kavrama-gucu-ve-saglik",
-    "status": "completed",
-    "action": "improve",
-    "commit": "03774898ca169f6a4286c857e03a151b670d0b6c",
-    "publicationStatus": "pushed_waiting_manual_pull",
-    "queueId": "2026-10-20-kavrama-gucu-genisletme",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-22\\research.json",
-    "beforeWords": 288,
-    "afterWords": 913,
-    "completedAt": "2026-10-22T07:12:10.963Z"
-  },
-  {
-    "day": "2026-10-23",
-    "type": "yeni-yazi",
-    "slug": "probiyotik-eksikligi-belirtileri",
-    "topic": "probiyotik eksikliği belirtileri",
-    "by": "codex",
-    "status": "completed",
-    "action": "new",
-    "commit": "3b19fd98e3e3a95956a8d54a543bc298029eb3f2",
-    "publicationStatus": "pushed_waiting_manual_pull",
-    "researchPath": "C:\\Users\\mertc\\Documents\\Codex\\2026-10-06\\c-users-mertc-onedrive-desktop-muhammed\\outputs\\keyword-research\\2026-10-23\\research.json",
-    "wordCount": 1199,
-    "completedAt": "2026-10-23T07:13:48.944Z"
-  },
-  {
-    "day": "2026-10-23",
-    "type": "yazi-genisletme",
-    "slug": "dijital-tukenmislik",
-    "by": "claude"
-  },
-  {
-    "day": "2026-10-23",
-    "type": "sorgu-optimizasyonu",
-    "slug": "omega-3-ne-ise-yarar",
-    "by": "claude"
-  },
-  {
-    "day": "2026-10-23",
-    "type": "sorgu-optimizasyonu",
-    "slug": "omega-3-ne-ise-yarar",
-    "by": "claude"
-  },
-  {
     "day": "2026-10-23",
     "type": "ctr-iyilestirme",
     "slug": "omega-3-ne-ise-yarar",
@@ -2913,6 +2853,46 @@
     "type": "yeni-yazi",
     "slug": "gidi-liposuction-nedir",
     "topic": "gıdı liposuction nedir",
+    "by": "codex",
+    "durum": "tamam"
+  },
+  {
+    "day": "2027-01-02",
+    "type": "sorgu-optimizasyonu",
+    "slug": "cilt-bariyeri-nasil-guclendirilir",
+    "by": "claude"
+  },
+  {
+    "day": "2027-01-02",
+    "type": "sorgu-optimizasyonu",
+    "slug": "uyku-gunlugu-nasil-tutulur",
+    "by": "claude"
+  },
+  {
+    "day": "2027-01-02",
+    "type": "sorgu-optimizasyonu",
+    "slug": "soguk-dus-faydalari",
+    "by": "claude"
+  },
+  {
+    "day": "2027-01-02",
+    "type": "sorgu-optimizasyonu",
+    "slug": "dijital-detoks-nedir",
+    "by": "claude"
+  },
+  {
+    "day": "2027-01-02",
+    "type": "yeni-yazi",
+    "slug": null,
+    "topic": "selülit nasıl yok edilir",
+    "by": "codex",
+    "durum": "atlandi"
+  },
+  {
+    "day": "2027-01-02",
+    "type": "yeni-yazi",
+    "slug": "cilt-bariyeri-ne-kadar-surede-duzelir",
+    "topic": "cilt bariyeri ne kadar sürede düzelir",
     "by": "codex",
     "durum": "tamam"
   }

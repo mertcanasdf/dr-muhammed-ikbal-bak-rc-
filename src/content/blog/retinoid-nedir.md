@@ -87,7 +87,7 @@ MedlinePlus, tretinoin kullanırken yüksek alkollü, mentollü ya da parfümlü
 
 Şiddetli yanma, su toplama, çatlama, şişlik ya da yaygın döküntü olursa ürün bırakılır. Yüzde, dudakta, dilde veya boğazda şişlik ya da nefes darlığı alerjik tepki belirtisi olabilir; bu durumda acil yardım gerekir (Türkiye'de 112).
 
-Bariyeri zayıflamış ciltte neyin işe yaradığını [cilt bariyeri rehberinde](/blog/cilt-bariyeri-nasil-guclendirilir), nemlendirici bileşenlerinin görevlerini [seramid, humektan ve oklüzif yazısında](/blog/nemlendirici-icerikleri-seramid-humektan) bulabilirsiniz.
+Bariyeri zayıflamış ciltte neyin işe yaradığını [cilt bariyeri rehberinde](/blog/cilt-bariyeri-nasil-guclendirilir), nemlendirici bileşenlerinin görevlerini [seramid, humektan ve oklüzif yazısında](/blog/nemlendirici-icerikleri-seramid-humektan) bulabilirsiniz. Retinoide ara verdikten sonra toparlanmanın neden birkaç günden aylara uzayabildiğini ise [cilt bariyerinin iyileşme süresi](/blog/cilt-bariyeri-ne-kadar-surede-duzelir) yazısı açıklıyor.
 
 ## Retinoid ve güneş koruması
 
